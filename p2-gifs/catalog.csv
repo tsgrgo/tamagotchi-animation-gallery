@@ -1,0 +1,632 @@
+﻿path,group,name,detail,frames,ms,character,action,source
+actions/0-egg-and-ending/0-egg.gif,Actions,Egg,Poses 0 / 0 · Pattern 0 · Motion 0,1,5070,0,0,0A00 / 0B00
+actions/0-egg-and-ending/1-rocking-egg.gif,Actions,Rocking egg,Poses 0 / 1 · Pattern 0 · Motion 0,8,4950,0,1,0A01 / 0B01
+actions/0-egg-and-ending/2-hatch.gif,Actions,Hatch,Poses 1 / 2 · Pattern 1 · Motion 10,7,5090,0,2,0A02 / 0B02
+actions/0-egg-and-ending/3-spirit.gif,Actions,Spirit,Poses 3 / 3 · Pattern 0 · Motion 0,1,5070,0,3,0A03 / 0B03
+actions/0-egg-and-ending/4-grave.gif,Actions,Grave,Poses 4 / 4 · Pattern 0 · Motion 0,1,5070,0,4,0A04 / 0B04
+poses/0-egg-and-ending/0-egg.gif,Poses,Egg,Top and bottom · 43 / 44,1,500,0,0,0C0C / 0D10
+poses/0-egg-and-ending/1-egg-alternate.gif,Poses,Egg alternate,Top and bottom · 45 / 46,1,500,0,1,0C0D / 0D11
+poses/0-egg-and-ending/2-broken-shell.gif,Poses,Broken shell,Top and bottom · 47 / 48,1,500,0,2,0C0E / 0D12
+poses/0-egg-and-ending/3-spirit.gif,Poses,Spirit,Top and bottom · 49 / 4A,1,500,0,3,0C0F / 0D13
+poses/0-egg-and-ending/4-grave.gif,Poses,Grave,Top and bottom · 4B / 4C,1,500,0,4,0C10 / 0D14
+actions/1-shirobabytchi/0-still.gif,Actions,Still,Poses 0 / 0 · Pattern 0 · Motion 0,1,4650,1,0,0A10 / 0B10
+actions/1-shirobabytchi/1-idle.gif,Actions,Idle,Poses 5 / 1 · Pattern 0 · Motion 2,36,17250,1,1,0A11 / 0B11
+actions/1-shirobabytchi/2-eat.gif,Actions,Eat,Poses 2 / 1 · Pattern 0 · Motion 0,8,5250,1,2,0A12 / 0B12
+actions/1-shirobabytchi/3-sleep.gif,Actions,Sleep,Poses 3 / 3 · Pattern 0 · Motion 3,2,2950,1,3,0A13 / 0B13
+actions/1-shirobabytchi/4-droppings.gif,Actions,Droppings,Poses 3 / 4 · Pattern 1 · Motion 1,6,5010,1,4,0A14 / 0B14
+actions/1-shirobabytchi/5-higher-or-lower.gif,Actions,Higher or lower,Poses 5 / 4 · Pattern 2 · Motion 0,16,5850,1,5,0A15 / 0B15
+actions/1-shirobabytchi/6-refuse.gif,Actions,Refuse,Poses 0 / 0 · Pattern 5 · Motion 0,8,4950,1,6,0A16 / 0B16
+actions/1-shirobabytchi/7-happy.gif,Actions,Happy,Poses 1 / 4 · Pattern 0 · Motion 0,8,4970,1,7,0A17 / 0B17
+actions/1-shirobabytchi/8-upset.gif,Actions,Upset,Poses 1 / 6 · Pattern 0 · Motion 0,8,5250,1,8,0A18 / 0B18
+actions/1-shirobabytchi/9-sick.gif,Actions,Sick,Poses 3 / 1 · Pattern 0 · Motion 0,8,7440,1,9,0A19 / 0B19
+actions/1-shirobabytchi/A-ending.gif,Actions,Ending,Poses 3 / 3 · Pattern 0 · Motion 0,1,4980,1,A,0A1A / 0B1A
+poses/1-shirobabytchi/0-pose-0.gif,Poses,Pose 0,Top and bottom · 7F / 00,1,500,1,0,0C11 / 0D15
+poses/1-shirobabytchi/1-pose-1.gif,Poses,Pose 1,Top and bottom · 7F / 01,1,500,1,1,0C12 / 0D16
+poses/1-shirobabytchi/2-pose-2.gif,Poses,Pose 2,Top and bottom · 7F / 02,1,500,1,2,0C13 / 0D17
+poses/1-shirobabytchi/3-pose-3.gif,Poses,Pose 3,Top and bottom · 7F / 03,1,500,1,3,0C14 / 0D18
+poses/1-shirobabytchi/4-pose-4.gif,Poses,Pose 4,Top and bottom · 7F / 04,1,500,1,4,0C15 / 0D19
+poses/1-shirobabytchi/5-pose-5.gif,Poses,Pose 5,Top and bottom · 7F / 05,1,500,1,5,0C16 / 0D1A
+poses/1-shirobabytchi/6-pose-6.gif,Poses,Pose 6,Top and bottom · 7F / 06,1,500,1,6,0C17 / 0D1B
+actions/2-tonmarutchi/0-still.gif,Actions,Still,Poses 0 / 0 · Pattern 0 · Motion 0,1,5120,2,0,0A20 / 0B20
+actions/2-tonmarutchi/1-idle.gif,Actions,Idle,Poses 5 / 1 · Pattern 0 · Motion 4,28,14700,2,1,0A21 / 0B21
+actions/2-tonmarutchi/2-eat.gif,Actions,Eat,Poses 3 / 4 · Pattern 0 · Motion 0,8,5640,2,2,0A22 / 0B22
+actions/2-tonmarutchi/3-sleep.gif,Actions,Sleep,Poses 6 / 7 · Pattern 0 · Motion 0,8,6530,2,3,0A23 / 0B23
+actions/2-tonmarutchi/4-droppings.gif,Actions,Droppings,Poses 8 / 9 · Pattern 1 · Motion 1,6,5420,2,4,0A24 / 0B24
+actions/2-tonmarutchi/5-higher-or-lower.gif,Actions,Higher or lower,Poses 5 / 2 · Pattern 2 · Motion 0,16,6310,2,5,0A25 / 0B25
+actions/2-tonmarutchi/6-refuse.gif,Actions,Refuse,Poses 0 / A · Pattern 0 · Motion 0,8,5400,2,6,0A26 / 0B26
+actions/2-tonmarutchi/7-happy.gif,Actions,Happy,Poses 2 / 9 · Pattern 0 · Motion 0,8,5390,2,7,0A27 / 0B27
+actions/2-tonmarutchi/8-upset.gif,Actions,Upset,Poses 7 / 3 · Pattern 3 · Motion 0,8,5940,2,8,0A28 / 0B28
+actions/2-tonmarutchi/9-sick.gif,Actions,Sick,Poses 7 / 6 · Pattern 0 · Motion 0,8,7770,2,9,0A29 / 0B29
+actions/2-tonmarutchi/A-ending.gif,Actions,Ending,Poses 7 / 7 · Pattern 0 · Motion 0,1,5390,2,A,0A2A / 0B2A
+poses/2-tonmarutchi/0-pose-0.gif,Poses,Pose 0,Top and bottom · 07 / 08,1,500,2,0,0C18 / 0D1C
+poses/2-tonmarutchi/1-pose-1.gif,Poses,Pose 1,Top and bottom · 0B / 0D,1,500,2,1,0C19 / 0D1D
+poses/2-tonmarutchi/2-pose-2.gif,Poses,Pose 2,Top and bottom · 0B / 08,1,500,2,2,0C1A / 0D1E
+poses/2-tonmarutchi/3-pose-3.gif,Poses,Pose 3,Top and bottom · 0C / 0D,1,500,2,3,0C1B / 0D1F
+poses/2-tonmarutchi/4-pose-4.gif,Poses,Pose 4,Top and bottom · 0E / 0D,1,500,2,4,0C1C / 0D20
+poses/2-tonmarutchi/5-pose-5.gif,Poses,Pose 5,Top and bottom · 09 / 08,1,500,2,5,0C1D / 0D21
+poses/2-tonmarutchi/6-pose-6.gif,Poses,Pose 6,Top and bottom · 0A / 08,1,500,2,6,0C1E / 0D22
+poses/2-tonmarutchi/7-pose-7.gif,Poses,Pose 7,Top and bottom · 0A / 0D,1,500,2,7,0C1F / 0D23
+poses/2-tonmarutchi/8-pose-8.gif,Poses,Pose 8,Top and bottom · 07 / 0D,1,500,2,8,0C20 / 0D24
+poses/2-tonmarutchi/9-pose-9.gif,Poses,Pose 9,Top and bottom · 0F / 0D,1,500,2,9,0C21 / 0D25
+poses/2-tonmarutchi/A-pose-a.gif,Poses,Pose A,Top and bottom · 87 / 08,1,500,2,A,0C22 / 0D26
+actions/3-tongaritchi/0-still.gif,Actions,Still,Poses 0 / 0 · Pattern 0 · Motion 0,1,5120,3,0,0A30 / 0B30
+actions/3-tongaritchi/1-idle.gif,Actions,Idle,Poses 1 / 2 · Pattern 0 · Motion 0,8,7810,3,1,0A31 / 0B31
+actions/3-tongaritchi/2-eat.gif,Actions,Eat,Poses 3 / 0 · Pattern 7 · Motion 0,4,7830,3,2,0A32 / 0B32
+actions/3-tongaritchi/3-sleep.gif,Actions,Sleep,Poses 5 / 5 · Pattern 1 · Motion 5,19,26870,3,3,0A33 / 0B33
+actions/3-tongaritchi/4-droppings.gif,Actions,Droppings,Poses B / 7 · Pattern 1 · Motion 1,6,5420,3,4,0A34 / 0B34
+actions/3-tongaritchi/5-higher-or-lower.gif,Actions,Higher or lower,Poses 8 / 9 · Pattern 2 · Motion 0,16,6610,3,5,0A35 / 0B35
+actions/3-tongaritchi/6-refuse.gif,Actions,Refuse,Poses 6 / 6 · Pattern 5 · Motion 0,8,5720,3,6,0A36 / 0B36
+actions/3-tongaritchi/7-happy.gif,Actions,Happy,Poses 2 / A · Pattern 0 · Motion 0,8,5700,3,7,0A37 / 0B37
+actions/3-tongaritchi/8-upset.gif,Actions,Upset,Poses 4 / C · Pattern 6 · Motion 0,8,6080,3,8,0A38 / 0B38
+actions/3-tongaritchi/9-sick.gif,Actions,Sick,Poses 4 / 4 · Pattern 5 · Motion 0,8,8370,3,9,0A39 / 0B39
+actions/3-tongaritchi/A-ending.gif,Actions,Ending,Poses 4 / 4 · Pattern 0 · Motion 0,1,5390,3,A,0A3A / 0B3A
+poses/3-tongaritchi/0-pose-0.gif,Poses,Pose 0,Top and bottom · 0E / 11,1,500,3,0,0C23 / 0D27
+poses/3-tongaritchi/1-pose-1.gif,Poses,Pose 1,Top and bottom · 09 / 10,1,500,3,1,0C24 / 0D28
+poses/3-tongaritchi/2-pose-2.gif,Poses,Pose 2,Top and bottom · 0B / 90,1,500,3,2,0C25 / 0D29
+poses/3-tongaritchi/3-pose-3.gif,Poses,Pose 3,Top and bottom · 0C / 11,1,500,3,3,0C26 / 0D2A
+poses/3-tongaritchi/4-pose-4.gif,Poses,Pose 4,Top and bottom · 0A / 10,1,500,3,4,0C27 / 0D2B
+poses/3-tongaritchi/5-pose-5.gif,Poses,Pose 5,Top and bottom · 0A / 23,1,500,3,5,0C28 / 0D2C
+poses/3-tongaritchi/6-pose-6.gif,Poses,Pose 6,Top and bottom · 07 / 10,1,500,3,6,0C29 / 0D2D
+poses/3-tongaritchi/7-pose-7.gif,Poses,Pose 7,Top and bottom · 0F / 10,1,500,3,7,0C2A / 0D2E
+poses/3-tongaritchi/8-pose-8.gif,Poses,Pose 8,Top and bottom · 09 / 11,1,500,3,8,0C2B / 0D2F
+poses/3-tongaritchi/9-pose-9.gif,Poses,Pose 9,Top and bottom · 0B / 91,1,500,3,9,0C2C / 0D30
+poses/3-tongaritchi/A-pose-a.gif,Poses,Pose A,Top and bottom · 0F / 12,1,500,3,A,0C2D / 0D31
+poses/3-tongaritchi/B-pose-b.gif,Poses,Pose B,Top and bottom · 07 / 11,1,500,3,B,0C2E / 0D32
+poses/3-tongaritchi/C-pose-c.gif,Poses,Pose C,Top and bottom · 0C / 90,1,500,3,C,0C2F / 0D33
+actions/4-hashitamatchi/0-still.gif,Actions,Still,Poses 0 / 0 · Pattern 0 · Motion 0,1,5120,4,0,0A40 / 0B40
+actions/4-hashitamatchi/1-idle.gif,Actions,Idle,Poses 0 / 1 · Pattern 0 · Motion 6,16,8150,4,1,0A41 / 0B41
+actions/4-hashitamatchi/2-eat.gif,Actions,Eat,Poses 2 / 0 · Pattern 0 · Motion 0,8,5640,4,2,0A42 / 0B42
+actions/4-hashitamatchi/3-sleep.gif,Actions,Sleep,Poses 3 / 4 · Pattern 0 · Motion 0,8,7090,4,3,0A43 / 0B43
+actions/4-hashitamatchi/4-droppings.gif,Actions,Droppings,Poses 5 / 2 · Pattern 1 · Motion 1,6,5420,4,4,0A44 / 0B44
+actions/4-hashitamatchi/5-higher-or-lower.gif,Actions,Higher or lower,Poses 6 / 6 · Pattern 4 · Motion 0,16,6890,4,5,0A45 / 0B45
+actions/4-hashitamatchi/6-refuse.gif,Actions,Refuse,Poses 5 / 5 · Pattern 5 · Motion 0,8,5720,4,6,0A46 / 0B46
+actions/4-hashitamatchi/7-happy.gif,Actions,Happy,Poses 6 / 2 · Pattern 0 · Motion 0,8,5390,4,7,0A47 / 0B47
+actions/4-hashitamatchi/8-upset.gif,Actions,Upset,Poses 5 / 7 · Pattern 0 · Motion 0,8,5660,4,8,0A48 / 0B48
+actions/4-hashitamatchi/9-sick.gif,Actions,Sick,Poses 7 / 5 · Pattern 0 · Motion 0,8,7770,4,9,0A49 / 0B49
+actions/4-hashitamatchi/A-ending.gif,Actions,Ending,Poses 7 / 7 · Pattern 0 · Motion 0,1,5390,4,A,0A4A / 0B4A
+poses/4-hashitamatchi/0-pose-0.gif,Poses,Pose 0,Top and bottom · 13 / 08,1,500,4,0,0C30 / 0D34
+poses/4-hashitamatchi/1-pose-1.gif,Poses,Pose 1,Top and bottom · 14 / 0D,1,500,4,1,0C31 / 0D35
+poses/4-hashitamatchi/2-pose-2.gif,Poses,Pose 2,Top and bottom · 15 / 0D,1,500,4,2,0C32 / 0D36
+poses/4-hashitamatchi/3-pose-3.gif,Poses,Pose 3,Top and bottom · 96 / 08,1,500,4,3,0C33 / 0D37
+poses/4-hashitamatchi/4-pose-4.gif,Poses,Pose 4,Top and bottom · 96 / 0D,1,500,4,4,0C34 / 0D38
+poses/4-hashitamatchi/5-pose-5.gif,Poses,Pose 5,Top and bottom · 16 / 08,1,500,4,5,0C35 / 0D39
+poses/4-hashitamatchi/6-pose-6.gif,Poses,Pose 6,Top and bottom · 14 / 08,1,500,4,6,0C36 / 0D3A
+poses/4-hashitamatchi/7-pose-7.gif,Poses,Pose 7,Top and bottom · 16 / 0D,1,500,4,7,0C37 / 0D3B
+actions/5-mimitchi/0-still.gif,Actions,Still,Poses 0 / 0 · Pattern 0 · Motion 0,1,5120,5,0,0A50 / 0B50
+actions/5-mimitchi/1-idle.gif,Actions,Idle,Poses 1 / 1 · Pattern 5 · Motion 0,8,8110,5,1,0A51 / 0B51
+actions/5-mimitchi/2-eat.gif,Actions,Eat,Poses 2 / 0 · Pattern 7 · Motion 0,4,7830,5,2,0A52 / 0B52
+actions/5-mimitchi/3-sleep.gif,Actions,Sleep,Poses 3 / 3 · Pattern 0 · Motion 0,1,6530,5,3,0A53 / 0B53
+actions/5-mimitchi/4-droppings.gif,Actions,Droppings,Poses 4 / 2 · Pattern 1 · Motion 1,6,5420,5,4,0A54 / 0B54
+actions/5-mimitchi/5-higher-or-lower.gif,Actions,Higher or lower,Poses 1 / 5 · Pattern 2 · Motion 0,16,6610,5,5,0A55 / 0B55
+actions/5-mimitchi/6-refuse.gif,Actions,Refuse,Poses 6 / 7 · Pattern 0 · Motion 0,8,5400,5,6,0A56 / 0B56
+actions/5-mimitchi/7-happy.gif,Actions,Happy,Poses 1 / 8 · Pattern 0 · Motion 0,8,5390,5,7,0A57 / 0B57
+actions/5-mimitchi/8-upset.gif,Actions,Upset,Poses 6 / 7 · Pattern 0 · Motion 0,8,5940,5,8,0A58 / 0B58
+actions/5-mimitchi/9-sick.gif,Actions,Sick,Poses 6 / 7 · Pattern 0 · Motion 0,8,8050,5,9,0A59 / 0B59
+actions/5-mimitchi/A-ending.gif,Actions,Ending,Poses 6 / 6 · Pattern 0 · Motion 0,1,5390,5,A,0A5A / 0B5A
+poses/5-mimitchi/0-pose-0.gif,Poses,Pose 0,Top and bottom · 17 / 20,1,500,5,0,0C38 / 0D3C
+poses/5-mimitchi/1-pose-1.gif,Poses,Pose 1,Top and bottom · 19 / 22,1,500,5,1,0C39 / 0D3D
+poses/5-mimitchi/2-pose-2.gif,Poses,Pose 2,Top and bottom · 18 / 21,1,500,5,2,0C3A / 0D3E
+poses/5-mimitchi/3-pose-3.gif,Poses,Pose 3,Top and bottom · 1A / 23,1,500,5,3,0C3B / 0D3F
+poses/5-mimitchi/4-pose-4.gif,Poses,Pose 4,Top and bottom · 1A / 20,1,500,5,4,0C3C / 0D40
+poses/5-mimitchi/5-pose-5.gif,Poses,Pose 5,Top and bottom · 19 / A2,1,500,5,5,0C3D / 0D41
+poses/5-mimitchi/6-pose-6.gif,Poses,Pose 6,Top and bottom · 1A / 22,1,500,5,6,0C3E / 0D42
+poses/5-mimitchi/7-pose-7.gif,Poses,Pose 7,Top and bottom · 9A / 22,1,500,5,7,0C3F / 0D43
+poses/5-mimitchi/8-pose-8.gif,Poses,Pose 8,Top and bottom · 18 / 12,1,500,5,8,0C40 / 0D44
+actions/6-pochitchi/0-still.gif,Actions,Still,Poses 0 / 0 · Pattern 0 · Motion 0,1,5120,6,0,0A60 / 0B60
+actions/6-pochitchi/1-idle.gif,Actions,Idle,Poses 1 / 2 · Pattern 0 · Motion 7,12,6090,6,1,0A61 / 0B61
+actions/6-pochitchi/2-eat.gif,Actions,Eat,Poses 3 / 0 · Pattern 7 · Motion 0,4,7830,6,2,0A62 / 0B62
+actions/6-pochitchi/3-sleep.gif,Actions,Sleep,Poses 4 / 4 · Pattern 0 · Motion 8,3,10080,6,3,0A63 / 0B63
+actions/6-pochitchi/4-droppings.gif,Actions,Droppings,Poses 5 / 3 · Pattern 1 · Motion 1,6,5700,6,4,0A64 / 0B64
+actions/6-pochitchi/5-higher-or-lower.gif,Actions,Higher or lower,Poses 1 / 1 · Pattern 4 · Motion 0,16,6890,6,5,0A65 / 0B65
+actions/6-pochitchi/6-refuse.gif,Actions,Refuse,Poses 5 / 8 · Pattern 0 · Motion 0,8,5410,6,6,0A66 / 0B66
+actions/6-pochitchi/7-happy.gif,Actions,Happy,Poses 0 / 6 · Pattern 0 · Motion 0,8,5390,6,7,0A67 / 0B67
+actions/6-pochitchi/8-upset.gif,Actions,Upset,Poses 5 / 7 · Pattern 0 · Motion 0,8,6240,6,8,0A68 / 0B68
+actions/6-pochitchi/9-sick.gif,Actions,Sick,Poses 5 / 7 · Pattern 0 · Motion 0,8,8370,6,9,0A69 / 0B69
+actions/6-pochitchi/A-ending.gif,Actions,Ending,Poses 5 / 5 · Pattern 0 · Motion 0,1,5990,6,A,0A6A / 0B6A
+poses/6-pochitchi/0-pose-0.gif,Poses,Pose 0,Top and bottom · 25 / 20,1,500,6,0,0C41 / 0D45
+poses/6-pochitchi/1-pose-1.gif,Poses,Pose 1,Top and bottom · 24 / 22,1,500,6,1,0C42 / 0D46
+poses/6-pochitchi/2-pose-2.gif,Poses,Pose 2,Top and bottom · 28 / 29,1,500,6,2,0C43 / 0D47
+poses/6-pochitchi/3-pose-3.gif,Poses,Pose 3,Top and bottom · 26 / 21,1,500,6,3,0C44 / 0D48
+poses/6-pochitchi/4-pose-4.gif,Poses,Pose 4,Top and bottom · 27 / 23,1,500,6,4,0C45 / 0D49
+poses/6-pochitchi/5-pose-5.gif,Poses,Pose 5,Top and bottom · A7 / 20,1,500,6,5,0C46 / 0D4A
+poses/6-pochitchi/6-pose-6.gif,Poses,Pose 6,Top and bottom · 26 / 12,1,500,6,6,0C47 / 0D4B
+poses/6-pochitchi/7-pose-7.gif,Poses,Pose 7,Top and bottom · A7 / 21,1,500,6,7,0C48 / 0D4C
+poses/6-pochitchi/8-pose-8.gif,Poses,Pose 8,Top and bottom · 27 / 20,1,500,6,8,0C49 / 0D4D
+actions/7-zuccitchi/0-still.gif,Actions,Still,Poses 0 / 0 · Pattern 0 · Motion 0,1,5120,7,0,0A70 / 0B70
+actions/7-zuccitchi/1-idle.gif,Actions,Idle,Poses 0 / 1 · Pattern 0 · Motion 7,12,6090,7,1,0A71 / 0B71
+actions/7-zuccitchi/2-eat.gif,Actions,Eat,Poses 2 / 3 · Pattern 7 · Motion 0,4,7830,7,2,0A72 / 0B72
+actions/7-zuccitchi/3-sleep.gif,Actions,Sleep,Poses 5 / 5 · Pattern 0 · Motion 5,8,11770,7,3,0A73 / 0B73
+actions/7-zuccitchi/4-droppings.gif,Actions,Droppings,Poses 6 / 2 · Pattern 1 · Motion 1,6,5420,7,4,0A74 / 0B74
+actions/7-zuccitchi/5-higher-or-lower.gif,Actions,Higher or lower,Poses 7 / 7 · Pattern 4 · Motion 0,16,6890,7,5,0A75 / 0B75
+actions/7-zuccitchi/6-refuse.gif,Actions,Refuse,Poses 8 / 9 · Pattern 0 · Motion 0,8,5400,7,6,0A76 / 0B76
+actions/7-zuccitchi/7-happy.gif,Actions,Happy,Poses 7 / 4 · Pattern 0 · Motion 0,8,5390,7,7,0A77 / 0B77
+actions/7-zuccitchi/8-upset.gif,Actions,Upset,Poses 6 / 2 · Pattern 0 · Motion 0,8,5660,7,8,0A78 / 0B78
+actions/7-zuccitchi/9-sick.gif,Actions,Sick,Poses 6 / 6 · Pattern 5 · Motion 0,8,8370,7,9,0A79 / 0B79
+actions/7-zuccitchi/A-ending.gif,Actions,Ending,Poses 6 / 6 · Pattern 0 · Motion 0,1,5390,7,A,0A7A / 0B7A
+poses/7-zuccitchi/0-pose-0.gif,Poses,Pose 0,Top and bottom · 2A / 30,1,500,7,0,0C4A / 0D4E
+poses/7-zuccitchi/1-pose-1.gif,Poses,Pose 1,Top and bottom · 2A / 31,1,500,7,1,0C4B / 0D4F
+poses/7-zuccitchi/2-pose-2.gif,Poses,Pose 2,Top and bottom · 2B / 31,1,500,7,2,0C4C / 0D50
+poses/7-zuccitchi/3-pose-3.gif,Poses,Pose 3,Top and bottom · 2C / 30,1,500,7,3,0C4D / 0D51
+poses/7-zuccitchi/4-pose-4.gif,Poses,Pose 4,Top and bottom · 2B / 30,1,500,7,4,0C4E / 0D52
+poses/7-zuccitchi/5-pose-5.gif,Poses,Pose 5,Top and bottom · 2D / 23,1,500,7,5,0C4F / 0D53
+poses/7-zuccitchi/6-pose-6.gif,Poses,Pose 6,Top and bottom · 2D / 30,1,500,7,6,0C50 / 0D54
+poses/7-zuccitchi/7-pose-7.gif,Poses,Pose 7,Top and bottom · 2E / 30,1,500,7,7,0C51 / 0D55
+poses/7-zuccitchi/8-pose-8.gif,Poses,Pose 8,Top and bottom · 2F / 30,1,500,7,8,0C52 / 0D56
+poses/7-zuccitchi/9-pose-9.gif,Poses,Pose 9,Top and bottom · AF / 30,1,500,7,9,0C53 / 0D57
+actions/8-hashizoutchi/0-still.gif,Actions,Still,Poses 0 / 0 · Pattern 0 · Motion 0,1,5120,8,0,0A80 / 0B80
+actions/8-hashizoutchi/1-idle.gif,Actions,Idle,Poses 0 / 1 · Pattern 0 · Motion 4,28,14700,8,1,0A81 / 0B81
+actions/8-hashizoutchi/2-eat.gif,Actions,Eat,Poses 2 / 0 · Pattern 7 · Motion 0,4,7830,8,2,0A82 / 0B82
+actions/8-hashizoutchi/3-sleep.gif,Actions,Sleep,Poses 3 / 3 · Pattern 0 · Motion 5,8,12800,8,3,0A83 / 0B83
+actions/8-hashizoutchi/4-droppings.gif,Actions,Droppings,Poses 4 / 2 · Pattern 1 · Motion 1,6,5420,8,4,0A84 / 0B84
+actions/8-hashizoutchi/5-higher-or-lower.gif,Actions,Higher or lower,Poses 6 / 7 · Pattern 2 · Motion 0,16,6890,8,5,0A85 / 0B85
+actions/8-hashizoutchi/6-refuse.gif,Actions,Refuse,Poses 4 / 5 · Pattern 0 · Motion 0,8,5400,8,6,0A86 / 0B86
+actions/8-hashizoutchi/7-happy.gif,Actions,Happy,Poses 0 / 8 · Pattern 0 · Motion 0,8,5390,8,7,0A87 / 0B87
+actions/8-hashizoutchi/8-upset.gif,Actions,Upset,Poses 4 / 9 · Pattern 0 · Motion 0,8,5660,8,8,0A88 / 0B88
+actions/8-hashizoutchi/9-sick.gif,Actions,Sick,Poses 4 / 9 · Pattern 0 · Motion 0,8,7770,8,9,0A89 / 0B89
+actions/8-hashizoutchi/A-ending.gif,Actions,Ending,Poses 4 / 4 · Pattern 0 · Motion 0,1,5390,8,A,0A8A / 0B8A
+poses/8-hashizoutchi/0-pose-0.gif,Poses,Pose 0,Top and bottom · 13 / 20,1,500,8,0,0C54 / 0D58
+poses/8-hashizoutchi/1-pose-1.gif,Poses,Pose 1,Top and bottom · 14 / 21,1,500,8,1,0C55 / 0D59
+poses/8-hashizoutchi/2-pose-2.gif,Poses,Pose 2,Top and bottom · 15 / 21,1,500,8,2,0C56 / 0D5A
+poses/8-hashizoutchi/3-pose-3.gif,Poses,Pose 3,Top and bottom · 96 / 23,1,500,8,3,0C57 / 0D5B
+poses/8-hashizoutchi/4-pose-4.gif,Poses,Pose 4,Top and bottom · 16 / 20,1,500,8,4,0C58 / 0D5C
+poses/8-hashizoutchi/5-pose-5.gif,Poses,Pose 5,Top and bottom · 96 / 20,1,500,8,5,0C59 / 0D5D
+poses/8-hashizoutchi/6-pose-6.gif,Poses,Pose 6,Top and bottom · 32 / 22,1,500,8,6,0C5A / 0D5E
+poses/8-hashizoutchi/7-pose-7.gif,Poses,Pose 7,Top and bottom · B2 / A2,1,500,8,7,0C5B / 0D5F
+poses/8-hashizoutchi/8-pose-8.gif,Poses,Pose 8,Top and bottom · 15 / 12,1,500,8,8,0C5C / 0D60
+poses/8-hashizoutchi/9-pose-9.gif,Poses,Pose 9,Top and bottom · 16 / 21,1,500,8,9,0C5D / 0D61
+actions/9-kusatchi/0-still.gif,Actions,Still,Poses 0 / 0 · Pattern 0 · Motion 0,1,5120,9,0,0A90 / 0B90
+actions/9-kusatchi/1-idle.gif,Actions,Idle,Poses 0 / 1 · Pattern 0 · Motion 6,16,8150,9,1,0A91 / 0B91
+actions/9-kusatchi/2-eat.gif,Actions,Eat,Poses 2 / 3 · Pattern 0 · Motion 0,8,5640,9,2,0A92 / 0B92
+actions/9-kusatchi/3-sleep.gif,Actions,Sleep,Poses 4 / 4 · Pattern 0 · Motion 8,3,10960,9,3,0A93 / 0B93
+actions/9-kusatchi/4-droppings.gif,Actions,Droppings,Poses 5 / 2 · Pattern 1 · Motion 1,6,5420,9,4,0A94 / 0B94
+actions/9-kusatchi/5-higher-or-lower.gif,Actions,Higher or lower,Poses 7 / 8 · Pattern 2 · Motion 0,16,6610,9,5,0A95 / 0B95
+actions/9-kusatchi/6-refuse.gif,Actions,Refuse,Poses 5 / 6 · Pattern 0 · Motion 0,8,5400,9,6,0A96 / 0B96
+actions/9-kusatchi/7-happy.gif,Actions,Happy,Poses 9 / 2 · Pattern 0 · Motion 0,8,5990,9,7,0A97 / 0B97
+actions/9-kusatchi/8-upset.gif,Actions,Upset,Poses A / A · Pattern 0 · Motion 0,1,5660,9,8,0A98 / 0B98
+actions/9-kusatchi/9-sick.gif,Actions,Sick,Poses A / 4 · Pattern 0 · Motion 0,8,8050,9,9,0A99 / 0B99
+actions/9-kusatchi/A-ending.gif,Actions,Ending,Poses A / A · Pattern 0 · Motion 0,1,5390,9,A,0A9A / 0B9A
+poses/9-kusatchi/0-pose-0.gif,Poses,Pose 0,Top and bottom · 13 / 33,1,500,9,0,0C5E / 0D62
+poses/9-kusatchi/1-pose-1.gif,Poses,Pose 1,Top and bottom · 14 / 34,1,500,9,1,0C5F / 0D63
+poses/9-kusatchi/2-pose-2.gif,Poses,Pose 2,Top and bottom · 15 / 34,1,500,9,2,0C60 / 0D64
+poses/9-kusatchi/3-pose-3.gif,Poses,Pose 3,Top and bottom · 13 / 35,1,500,9,3,0C61 / 0D65
+poses/9-kusatchi/4-pose-4.gif,Poses,Pose 4,Top and bottom · 96 / 35,1,500,9,4,0C62 / 0D66
+poses/9-kusatchi/5-pose-5.gif,Poses,Pose 5,Top and bottom · 16 / 33,1,500,9,5,0C63 / 0D67
+poses/9-kusatchi/6-pose-6.gif,Poses,Pose 6,Top and bottom · 96 / 33,1,500,9,6,0C64 / 0D68
+poses/9-kusatchi/7-pose-7.gif,Poses,Pose 7,Top and bottom · 14 / 35,1,500,9,7,0C65 / 0D69
+poses/9-kusatchi/8-pose-8.gif,Poses,Pose 8,Top and bottom · 94 / 35,1,500,9,8,0C66 / 0D6A
+poses/9-kusatchi/9-pose-9.gif,Poses,Pose 9,Top and bottom · 94 / B3,1,500,9,9,0C67 / 0D6B
+poses/9-kusatchi/A-pose-a.gif,Poses,Pose A,Top and bottom · 16 / 35,1,500,9,A,0C68 / 0D6C
+actions/A-takotchi/0-still.gif,Actions,Still,Poses 0 / 0 · Pattern 0 · Motion 0,1,5120,A,0,0AA0 / 0BA0
+actions/A-takotchi/1-idle.gif,Actions,Idle,Poses 0 / 1 · Pattern 0 · Motion 0,8,7810,A,1,0AA1 / 0BA1
+actions/A-takotchi/2-eat.gif,Actions,Eat,Poses 2 / 0 · Pattern 7 · Motion 0,4,7940,A,2,0AA2 / 0BA2
+actions/A-takotchi/3-sleep.gif,Actions,Sleep,Poses 3 / 3 · Pattern 0 · Motion 5,8,11770,A,3,0AA3 / 0BA3
+actions/A-takotchi/4-droppings.gif,Actions,Droppings,Poses 4 / 2 · Pattern 1 · Motion 1,6,5770,A,4,0AA4 / 0BA4
+actions/A-takotchi/5-higher-or-lower.gif,Actions,Higher or lower,Poses 2 / 2 · Pattern 4 · Motion 0,16,6910,A,5,0AA5 / 0BA5
+actions/A-takotchi/6-refuse.gif,Actions,Refuse,Poses 4 / 5 · Pattern 0 · Motion 0,8,5400,A,6,0AA6 / 0BA6
+actions/A-takotchi/7-happy.gif,Actions,Happy,Poses 2 / 2 · Pattern 5 · Motion 0,8,5990,A,7,0AA7 / 0BA7
+actions/A-takotchi/8-upset.gif,Actions,Upset,Poses 4 / 6 · Pattern 0 · Motion 0,8,5660,A,8,0AA8 / 0BA8
+actions/A-takotchi/9-sick.gif,Actions,Sick,Poses 4 / 5 · Pattern 5 · Motion 0,8,8050,A,9,0AA9 / 0BA9
+actions/A-takotchi/A-ending.gif,Actions,Ending,Poses 4 / 4 · Pattern 0 · Motion 0,1,5390,A,A,0AAA / 0BAA
+poses/A-takotchi/0-pose-0.gif,Poses,Pose 0,Top and bottom · 36 / 30,1,500,A,0,0C69 / 0D6D
+poses/A-takotchi/1-pose-1.gif,Poses,Pose 1,Top and bottom · 36 / B0,1,500,A,1,0C6A / 0D6E
+poses/A-takotchi/2-pose-2.gif,Poses,Pose 2,Top and bottom · 37 / B0,1,500,A,2,0C6B / 0D6F
+poses/A-takotchi/3-pose-3.gif,Poses,Pose 3,Top and bottom · 38 / 23,1,500,A,3,0C6C / 0D70
+poses/A-takotchi/4-pose-4.gif,Poses,Pose 4,Top and bottom · 38 / 30,1,500,A,4,0C6D / 0D71
+poses/A-takotchi/5-pose-5.gif,Poses,Pose 5,Top and bottom · B8 / 30,1,500,A,5,0C6E / 0D72
+poses/A-takotchi/6-pose-6.gif,Poses,Pose 6,Top and bottom · 38 / 31,1,500,A,6,0C6F / 0D73
+actions/B-sekitoritchi/0-still.gif,Actions,Still,Poses 0 / 0 · Pattern 0 · Motion 0,1,5120,B,0,0AB0 / 0BB0
+actions/B-sekitoritchi/1-idle.gif,Actions,Idle,Poses 0 / 1 · Pattern 0 · Motion 9,8,8110,B,1,0AB1 / 0BB1
+actions/B-sekitoritchi/2-eat.gif,Actions,Eat,Poses 2 / 0 · Pattern 7 · Motion 0,4,7830,B,2,0AB2 / 0BB2
+actions/B-sekitoritchi/3-sleep.gif,Actions,Sleep,Poses 3 / 3 · Pattern 0 · Motion 5,8,11770,B,3,0AB3 / 0BB3
+actions/B-sekitoritchi/4-droppings.gif,Actions,Droppings,Poses 1 / 2 · Pattern 1 · Motion 1,6,5420,B,4,0AB4 / 0BB4
+actions/B-sekitoritchi/5-higher-or-lower.gif,Actions,Higher or lower,Poses 4 / 4 · Pattern 4 · Motion 0,16,6890,B,5,0AB5 / 0BB5
+actions/B-sekitoritchi/6-refuse.gif,Actions,Refuse,Poses 5 / 5 · Pattern 5 · Motion 0,8,5720,B,6,0AB6 / 0BB6
+actions/B-sekitoritchi/7-happy.gif,Actions,Happy,Poses 4 / 4 · Pattern 5 · Motion 0,8,5990,B,7,0AB7 / 0BB7
+actions/B-sekitoritchi/8-upset.gif,Actions,Upset,Poses 1 / 5 · Pattern 0 · Motion 0,8,5660,B,8,0AB8 / 0BB8
+actions/B-sekitoritchi/9-sick.gif,Actions,Sick,Poses 1 / 1 · Pattern 5 · Motion 0,8,8370,B,9,0AB9 / 0BB9
+actions/B-sekitoritchi/A-ending.gif,Actions,Ending,Poses 1 / 1 · Pattern 0 · Motion 0,1,5390,B,A,0ABA / 0BBA
+poses/B-sekitoritchi/0-pose-0.gif,Poses,Pose 0,Top and bottom · 39 / 3E,1,500,B,0,0C70 / 0D74
+poses/B-sekitoritchi/1-pose-1.gif,Poses,Pose 1,Top and bottom · 3B / 3F,1,500,B,1,0C71 / 0D75
+poses/B-sekitoritchi/2-pose-2.gif,Poses,Pose 2,Top and bottom · 3C / 3E,1,500,B,2,0C72 / 0D76
+poses/B-sekitoritchi/3-pose-3.gif,Poses,Pose 3,Top and bottom · 3A / 23,1,500,B,3,0C73 / 0D77
+poses/B-sekitoritchi/4-pose-4.gif,Poses,Pose 4,Top and bottom · 3D / 3E,1,500,B,4,0C74 / 0D78
+poses/B-sekitoritchi/5-pose-5.gif,Poses,Pose 5,Top and bottom · 3A / 3E,1,500,B,5,0C75 / 0D79
+motions/motion-0.gif,Motions,Motion 0,Tonmarutchi · pose 0 · fixed facing,1,7520,,,099B
+motions/motion-1.gif,Motions,Motion 1,Tonmarutchi · pose 0 · fixed facing,6,7570,,,099E
+motions/motion-2.gif,Motions,Motion 2,Tonmarutchi · pose 0 · fixed facing,9,4530,,,09B1
+motions/motion-3.gif,Motions,Motion 3,Tonmarutchi · pose 0 · fixed facing,2,3740,,,09BE
+motions/motion-4.gif,Motions,Motion 4,Tonmarutchi · pose 0 · fixed facing,14,7210,,,09C3
+motions/motion-5.gif,Motions,Motion 5,Tonmarutchi · pose 0 · fixed facing,1,3280,,,09CE
+motions/motion-6.gif,Motions,Motion 6,Tonmarutchi · pose 0 · fixed facing,16,8150,,,09D3
+motions/motion-7.gif,Motions,Motion 7,Tonmarutchi · pose 0 · fixed facing,12,6090,,,09DC
+motions/motion-8.gif,Motions,Motion 8,Tonmarutchi · pose 0 · fixed facing,1,11670,,,09E5
+motions/motion-9.gif,Motions,Motion 9,Tonmarutchi · pose 0 · fixed facing,1,8110,,,09EC
+motions/motion-10.gif,Motions,Motion 10,Tonmarutchi · pose 0 · fixed facing,7,7570,,,09F1
+patterns/pattern-0.gif,Patterns,Pattern 0,Tonmarutchi · idle poses · fixed position,2,1820,,,0BCA
+patterns/pattern-1.gif,Patterns,Pattern 1,Tonmarutchi · idle poses · fixed position,2,7490,,,0BCD
+patterns/pattern-2.gif,Patterns,Pattern 2,Tonmarutchi · idle poses · fixed position,2,870,,,0BD0
+patterns/pattern-3.gif,Patterns,Pattern 3,Tonmarutchi · idle poses · fixed position,4,3870,,,0BD3
+patterns/pattern-4.gif,Patterns,Pattern 4,Tonmarutchi · idle poses · fixed position,2,950,,,0BD8
+patterns/pattern-5.gif,Patterns,Pattern 5,Tonmarutchi · idle poses · fixed position,2,1960,,,0BDB
+patterns/pattern-6.gif,Patterns,Pattern 6,Tonmarutchi · idle poses · fixed position,4,3790,,,0BDE
+patterns/pattern-7.gif,Patterns,Pattern 7,Tonmarutchi · idle poses · fixed position,4,3720,,,0BE3
+effects/effect-0-hidden.gif,Effects,Effect 0 · Hidden,Isolated overlay,1,1260,,,0E0E
+effects/effect-1-lights-out.gif,Effects,Effect 1 · Lights out,Isolated overlay,2,1320,,,0E11
+effects/effect-2-droppings.gif,Effects,Effect 2 · Droppings,Isolated overlay,3,4000,,,0E16
+effects/effect-3-tears.gif,Effects,Effect 3 · Tears,Isolated overlay,2,1320,,,0E1F
+effects/effect-4-skull.gif,Effects,Effect 4 · Skull,Isolated overlay,2,1260,,,0E24
+effects/effect-5-skull.gif,Effects,Effect 5 · Skull,Isolated overlay,2,1260,,,0E24
+effects/effect-6-sparkle.gif,Effects,Effect 6 · Sparkle,Isolated overlay,2,1260,,,0E29
+effects/effect-7-bottle.gif,Effects,Effect 7 · Bottle,Isolated overlay,1,1320,,,0E2E
+effects/effect-8-meal.gif,Effects,Effect 8 · Meal,Isolated overlay,5,4910,,,0E31
+effects/effect-9-meal-short.gif,Effects,Effect 9 · Meal · short,Isolated overlay,4,2060,,,0E3C
+effects/effect-10-snack.gif,Effects,Effect 10 · Snack,Isolated overlay,5,4760,,,0E45
+effects/effect-11-snack-short.gif,Effects,Effect 11 · Snack · short,Isolated overlay,4,2610,,,0E4E
+effects/effect-12-meal-held.gif,Effects,Effect 12 · Meal · held,Isolated overlay,2,1680,,,0E55
+strips/strip-00.gif,Strips,Strip 00,16 × 8 pixels,1,500,,,1030
+strips/strip-01.gif,Strips,Strip 01,16 × 8 pixels,1,500,,,1040
+strips/strip-02.gif,Strips,Strip 02,16 × 8 pixels,1,500,,,1050
+strips/strip-03.gif,Strips,Strip 03,16 × 8 pixels,1,500,,,1060
+strips/strip-04.gif,Strips,Strip 04,16 × 8 pixels,1,500,,,1070
+strips/strip-05.gif,Strips,Strip 05,16 × 8 pixels,1,500,,,1080
+strips/strip-06.gif,Strips,Strip 06,16 × 8 pixels,1,500,,,1090
+strips/strip-07.gif,Strips,Strip 07,16 × 8 pixels,1,500,,,10A0
+strips/strip-08.gif,Strips,Strip 08,16 × 8 pixels,1,500,,,10B0
+strips/strip-09.gif,Strips,Strip 09,16 × 8 pixels,1,500,,,10C0
+strips/strip-0a.gif,Strips,Strip 0A,16 × 8 pixels,1,500,,,10D0
+strips/strip-0b.gif,Strips,Strip 0B,16 × 8 pixels,1,500,,,10E0
+strips/strip-0c.gif,Strips,Strip 0C,16 × 8 pixels,1,500,,,10F0
+strips/strip-0d.gif,Strips,Strip 0D,16 × 8 pixels,1,500,,,1100
+strips/strip-0e.gif,Strips,Strip 0E,16 × 8 pixels,1,500,,,1110
+strips/strip-0f.gif,Strips,Strip 0F,16 × 8 pixels,1,500,,,1120
+strips/strip-10.gif,Strips,Strip 10,16 × 8 pixels,1,500,,,1130
+strips/strip-11.gif,Strips,Strip 11,16 × 8 pixels,1,500,,,1140
+strips/strip-12.gif,Strips,Strip 12,16 × 8 pixels,1,500,,,1150
+strips/strip-13.gif,Strips,Strip 13,16 × 8 pixels,1,500,,,1160
+strips/strip-14.gif,Strips,Strip 14,16 × 8 pixels,1,500,,,1170
+strips/strip-15.gif,Strips,Strip 15,16 × 8 pixels,1,500,,,1180
+strips/strip-16.gif,Strips,Strip 16,16 × 8 pixels,1,500,,,1190
+strips/strip-17.gif,Strips,Strip 17,16 × 8 pixels,1,500,,,11A0
+strips/strip-18.gif,Strips,Strip 18,16 × 8 pixels,1,500,,,11B0
+strips/strip-19.gif,Strips,Strip 19,16 × 8 pixels,1,500,,,11C0
+strips/strip-1a.gif,Strips,Strip 1A,16 × 8 pixels,1,500,,,11D0
+strips/strip-20.gif,Strips,Strip 20,16 × 8 pixels,1,500,,,1230
+strips/strip-21.gif,Strips,Strip 21,16 × 8 pixels,1,500,,,1240
+strips/strip-22.gif,Strips,Strip 22,16 × 8 pixels,1,500,,,1250
+strips/strip-23.gif,Strips,Strip 23,16 × 8 pixels,1,500,,,1260
+strips/strip-24.gif,Strips,Strip 24,16 × 8 pixels,1,500,,,1270
+strips/strip-25.gif,Strips,Strip 25,16 × 8 pixels,1,500,,,1280
+strips/strip-26.gif,Strips,Strip 26,16 × 8 pixels,1,500,,,1290
+strips/strip-27.gif,Strips,Strip 27,16 × 8 pixels,1,500,,,12A0
+strips/strip-28.gif,Strips,Strip 28,16 × 8 pixels,1,500,,,12B0
+strips/strip-29.gif,Strips,Strip 29,16 × 8 pixels,1,500,,,12C0
+strips/strip-2a.gif,Strips,Strip 2A,16 × 8 pixels,1,500,,,12D0
+strips/strip-2b.gif,Strips,Strip 2B,16 × 8 pixels,1,500,,,12E0
+strips/strip-2c.gif,Strips,Strip 2C,16 × 8 pixels,1,500,,,12F0
+strips/strip-2d.gif,Strips,Strip 2D,16 × 8 pixels,1,500,,,1300
+strips/strip-2e.gif,Strips,Strip 2E,16 × 8 pixels,1,500,,,1310
+strips/strip-2f.gif,Strips,Strip 2F,16 × 8 pixels,1,500,,,1320
+strips/strip-30.gif,Strips,Strip 30,16 × 8 pixels,1,500,,,1330
+strips/strip-31.gif,Strips,Strip 31,16 × 8 pixels,1,500,,,1340
+strips/strip-32.gif,Strips,Strip 32,16 × 8 pixels,1,500,,,1350
+strips/strip-33.gif,Strips,Strip 33,16 × 8 pixels,1,500,,,1360
+strips/strip-34.gif,Strips,Strip 34,16 × 8 pixels,1,500,,,1370
+strips/strip-35.gif,Strips,Strip 35,16 × 8 pixels,1,500,,,1380
+strips/strip-36.gif,Strips,Strip 36,16 × 8 pixels,1,500,,,1390
+strips/strip-37.gif,Strips,Strip 37,16 × 8 pixels,1,500,,,13A0
+strips/strip-38.gif,Strips,Strip 38,16 × 8 pixels,1,500,,,13B0
+strips/strip-39.gif,Strips,Strip 39,16 × 8 pixels,1,500,,,13C0
+strips/strip-3a.gif,Strips,Strip 3A,16 × 8 pixels,1,500,,,13D0
+strips/strip-3b.gif,Strips,Strip 3B,16 × 8 pixels,1,500,,,13E0
+strips/strip-3c.gif,Strips,Strip 3C,16 × 8 pixels,1,500,,,13F0
+strips/strip-3d.gif,Strips,Strip 3D,16 × 8 pixels,1,500,,,1400
+strips/strip-3e.gif,Strips,Strip 3E,16 × 8 pixels,1,500,,,1410
+strips/strip-3f.gif,Strips,Strip 3F,16 × 8 pixels,1,500,,,1420
+strips/strip-43.gif,Strips,Strip 43,16 × 8 pixels,1,500,,,1460
+strips/strip-44.gif,Strips,Strip 44,16 × 8 pixels,1,500,,,1470
+strips/strip-45.gif,Strips,Strip 45,16 × 8 pixels,1,500,,,1480
+strips/strip-46.gif,Strips,Strip 46,16 × 8 pixels,1,500,,,1490
+strips/strip-47.gif,Strips,Strip 47,16 × 8 pixels,1,500,,,14A0
+strips/strip-48.gif,Strips,Strip 48,16 × 8 pixels,1,500,,,14B0
+strips/strip-49.gif,Strips,Strip 49,16 × 8 pixels,1,500,,,14C0
+strips/strip-4a.gif,Strips,Strip 4A,16 × 8 pixels,1,500,,,14D0
+strips/strip-4b.gif,Strips,Strip 4B,16 × 8 pixels,1,500,,,14E0
+strips/strip-4c.gif,Strips,Strip 4C,16 × 8 pixels,1,500,,,14F0
+tiles/tile-00.gif,Tiles,Tile 00,8 × 8 pixels,1,500,,,1600
+tiles/tile-01.gif,Tiles,Tile 01,8 × 8 pixels,1,500,,,1608
+tiles/tile-02.gif,Tiles,Tile 02,8 × 8 pixels,1,500,,,1610
+tiles/tile-03.gif,Tiles,Tile 03,8 × 8 pixels,1,500,,,1618
+tiles/tile-04.gif,Tiles,Tile 04,8 × 8 pixels,1,500,,,1620
+tiles/tile-05.gif,Tiles,Tile 05,8 × 8 pixels,1,500,,,1628
+tiles/tile-06.gif,Tiles,Tile 06,8 × 8 pixels,1,500,,,1630
+tiles/tile-07.gif,Tiles,Tile 07,8 × 8 pixels,1,500,,,1638
+tiles/tile-08.gif,Tiles,Tile 08,8 × 8 pixels,1,500,,,1640
+tiles/tile-09.gif,Tiles,Tile 09,8 × 8 pixels,1,500,,,1648
+tiles/tile-0a.gif,Tiles,Tile 0A,8 × 8 pixels,1,500,,,1650
+tiles/tile-0b.gif,Tiles,Tile 0B,8 × 8 pixels,1,500,,,1658
+tiles/tile-0c.gif,Tiles,Tile 0C,8 × 8 pixels,1,500,,,1660
+tiles/tile-0d.gif,Tiles,Tile 0D,8 × 8 pixels,1,500,,,1668
+tiles/tile-0e.gif,Tiles,Tile 0E,8 × 8 pixels,1,500,,,1670
+tiles/tile-0f.gif,Tiles,Tile 0F,8 × 8 pixels,1,500,,,1678
+tiles/tile-10.gif,Tiles,Tile 10,8 × 8 pixels,1,500,,,1680
+tiles/tile-11.gif,Tiles,Tile 11,8 × 8 pixels,1,500,,,1688
+tiles/tile-12.gif,Tiles,Tile 12,8 × 8 pixels,1,500,,,1690
+tiles/tile-13.gif,Tiles,Tile 13,8 × 8 pixels,1,500,,,1698
+tiles/tile-14.gif,Tiles,Tile 14,8 × 8 pixels,1,500,,,16A0
+tiles/tile-15.gif,Tiles,Tile 15,8 × 8 pixels,1,500,,,16A8
+tiles/tile-16.gif,Tiles,Tile 16,8 × 8 pixels,1,500,,,16B0
+tiles/tile-17.gif,Tiles,Tile 17,8 × 8 pixels,1,500,,,16B8
+tiles/tile-18.gif,Tiles,Tile 18,8 × 8 pixels,1,500,,,16C0
+tiles/tile-19.gif,Tiles,Tile 19,8 × 8 pixels,1,500,,,16C8
+tiles/tile-1a.gif,Tiles,Tile 1A,8 × 8 pixels,1,500,,,16D0
+tiles/tile-1b.gif,Tiles,Tile 1B,8 × 8 pixels,1,500,,,16D8
+tiles/tile-1c.gif,Tiles,Tile 1C,8 × 8 pixels,1,500,,,16E0
+tiles/tile-1d.gif,Tiles,Tile 1D,8 × 8 pixels,1,500,,,16E8
+tiles/tile-1e.gif,Tiles,Tile 1E,8 × 8 pixels,1,500,,,16F0
+tiles/tile-1f.gif,Tiles,Tile 1F,8 × 8 pixels,1,500,,,16F8
+tiles/tile-20.gif,Tiles,Tile 20,8 × 8 pixels,1,500,,,1700
+tiles/tile-21.gif,Tiles,Tile 21,8 × 8 pixels,1,500,,,1708
+tiles/tile-22.gif,Tiles,Tile 22,8 × 8 pixels,1,500,,,1710
+tiles/tile-23.gif,Tiles,Tile 23,8 × 8 pixels,1,500,,,1718
+tiles/tile-24.gif,Tiles,Tile 24,8 × 8 pixels,1,500,,,1720
+tiles/tile-25.gif,Tiles,Tile 25,8 × 8 pixels,1,500,,,1728
+tiles/tile-26.gif,Tiles,Tile 26,8 × 8 pixels,1,500,,,1730
+tiles/tile-27.gif,Tiles,Tile 27,8 × 8 pixels,1,500,,,1738
+tiles/tile-28.gif,Tiles,Tile 28,8 × 8 pixels,1,500,,,1740
+tiles/tile-29.gif,Tiles,Tile 29,8 × 8 pixels,1,500,,,1748
+tiles/tile-2a.gif,Tiles,Tile 2A,8 × 8 pixels,1,500,,,1750
+tiles/tile-2b.gif,Tiles,Tile 2B,8 × 8 pixels,1,500,,,1758
+tiles/tile-2c.gif,Tiles,Tile 2C,8 × 8 pixels,1,500,,,1760
+tiles/tile-2d.gif,Tiles,Tile 2D,8 × 8 pixels,1,500,,,1768
+tiles/tile-2e.gif,Tiles,Tile 2E,8 × 8 pixels,1,500,,,1770
+tiles/tile-2f.gif,Tiles,Tile 2F,8 × 8 pixels,1,500,,,1778
+tiles/tile-30.gif,Tiles,Tile 30,8 × 8 pixels,1,500,,,1780
+tiles/tile-31.gif,Tiles,Tile 31,8 × 8 pixels,1,500,,,1788
+tiles/tile-32.gif,Tiles,Tile 32,8 × 8 pixels,1,500,,,1790
+tiles/tile-33.gif,Tiles,Tile 33,8 × 8 pixels,1,500,,,1798
+tiles/tile-34.gif,Tiles,Tile 34,8 × 8 pixels,1,500,,,17A0
+tiles/tile-35.gif,Tiles,Tile 35,8 × 8 pixels,1,500,,,17A8
+tiles/tile-36.gif,Tiles,Tile 36,8 × 8 pixels,1,500,,,17B0
+tiles/tile-37.gif,Tiles,Tile 37,8 × 8 pixels,1,500,,,17B8
+tiles/tile-38.gif,Tiles,Tile 38,8 × 8 pixels,1,500,,,17C0
+tiles/tile-39.gif,Tiles,Tile 39,8 × 8 pixels,1,500,,,17C8
+tiles/tile-3a.gif,Tiles,Tile 3A,8 × 8 pixels,1,500,,,17D0
+tiles/tile-3b.gif,Tiles,Tile 3B,8 × 8 pixels,1,500,,,17D8
+tiles/tile-3c.gif,Tiles,Tile 3C,8 × 8 pixels,1,500,,,17E0
+tiles/tile-3d.gif,Tiles,Tile 3D,8 × 8 pixels,1,500,,,17E8
+tiles/tile-3e.gif,Tiles,Tile 3E,8 × 8 pixels,1,500,,,17F0
+tiles/tile-3f.gif,Tiles,Tile 3F,8 × 8 pixels,1,500,,,17F8
+tiles/clock-glyph-00.gif,Tiles,Clock glyph 00,4 × 8 pixels,1,500,,,1500
+tiles/clock-glyph-01.gif,Tiles,Clock glyph 01,4 × 8 pixels,1,500,,,1504
+tiles/clock-glyph-02.gif,Tiles,Clock glyph 02,4 × 8 pixels,1,500,,,1508
+tiles/clock-glyph-03.gif,Tiles,Clock glyph 03,4 × 8 pixels,1,500,,,150C
+tiles/clock-glyph-04.gif,Tiles,Clock glyph 04,4 × 8 pixels,1,500,,,1510
+tiles/clock-glyph-05.gif,Tiles,Clock glyph 05,4 × 8 pixels,1,500,,,1514
+tiles/clock-glyph-06.gif,Tiles,Clock glyph 06,4 × 8 pixels,1,500,,,1518
+tiles/clock-glyph-07.gif,Tiles,Clock glyph 07,4 × 8 pixels,1,500,,,151C
+tiles/clock-glyph-08.gif,Tiles,Clock glyph 08,4 × 8 pixels,1,500,,,1520
+tiles/clock-glyph-09.gif,Tiles,Clock glyph 09,4 × 8 pixels,1,500,,,1524
+tiles/clock-glyph-0a.gif,Tiles,Clock glyph 0A,3 × 8 pixels,1,500,,,1528
+tiles/clock-glyph-0b.gif,Tiles,Clock glyph 0B,3 × 8 pixels,1,500,,,152C
+tiles/clock-glyph-0c.gif,Tiles,Clock glyph 0C,3 × 8 pixels,1,500,,,1530
+tiles/clock-glyph-0d.gif,Tiles,Clock glyph 0D,3 × 8 pixels,1,500,,,1534
+tiles/clock-glyph-0e.gif,Tiles,Clock glyph 0E,3 × 8 pixels,1,500,,,1538
+tiles/clock-glyph-0f.gif,Tiles,Clock glyph 0F,3 × 8 pixels,1,500,,,153C
+tiles/clock-glyph-10.gif,Tiles,Clock glyph 10,3 × 8 pixels,1,500,,,1540
+tiles/clock-glyph-11.gif,Tiles,Clock glyph 11,3 × 8 pixels,1,500,,,1544
+tiles/clock-glyph-12.gif,Tiles,Clock glyph 12,3 × 8 pixels,1,500,,,1548
+tiles/clock-glyph-13.gif,Tiles,Clock glyph 13,3 × 8 pixels,1,500,,,154C
+tiles/clock-glyph-14.gif,Tiles,Clock glyph 14,3 × 8 pixels,1,500,,,1550
+tiles/clock-glyph-15.gif,Tiles,Clock glyph 15,3 × 8 pixels,1,500,,,1554
+tiles/cleaning-wave-00.gif,Tiles,Cleaning wave 00,8 × 8 pixels,1,500,,,0D91
+scenes/startup.gif,Scenes,Startup,Egg before clock setup,4,2400,,,0984
+scenes/clock-setup.gif,Scenes,Clock setup,Changing the hour and minutes,6,2520,,,0553
+scenes/hatching.gif,Scenes,Hatching,"Egg, shell opening and Shirobabytchi",20,11410,,,0FEC
+scenes/lcd-test.gif,Scenes,LCD test,All segments and both checkerboard phases,3,2400,,,0257
+scenes/food-menu.gif,Scenes,Food menu,Selecting the second option,2,2660,,,0710 / 0E5A
+scenes/light-switch.gif,Scenes,Light switch,Selecting the second option,2,2410,,,0ABE / 0E5A
+scenes/status-pages.gif,Scenes,Status pages,"Age and weight, discipline, hunger and mood",4,2060,,,0814
+scenes/clock-scroll.gif,Scenes,Clock scroll,Clock display and return,39,8910,,,04E7 / 0508
+scenes/droppings-accumulating.gif,Scenes,Droppings accumulating,All eight display positions,30,25890,,,0432
+scenes/bedtime.gif,Scenes,Bedtime,"Lights on, lights out and waking up",16,11350,,,030C / 0400
+scenes/screen-wipe.gif,Scenes,Screen wipe,Transition used during evolution,10,3890,,,0906
+scenes/game-timeout.gif,Scenes,Game timeout,No guess made,53,16730,,,0606
+scenes/game-won.gif,Scenes,Game won,Higher or lower · 5 correct out of 5,81,47950,,,0606 / 067D
+scenes/game-lost.gif,Scenes,Game lost,Higher or lower · 0 correct out of 5,75,45640,,,0606 / 067D
+gameplay/1-shirobabytchi/walking.gif,Gameplay,Walking,32 consecutive draws in the main loop,32,15340,1,,0517 / 0052
+gameplay/1-shirobabytchi/meal.gif,Gameplay,Meal,Action 2 · Effect 8,9,4950,1,,0727 / 0739
+gameplay/1-shirobabytchi/snack.gif,Gameplay,Snack,Action 2 · Effect 10,9,4710,1,,0727 / 0739
+gameplay/1-shirobabytchi/refuse-a-meal.gif,Gameplay,Refuse a meal,Already full,8,4780,1,,0727
+gameplay/1-shirobabytchi/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,14,8050,1,,0329
+gameplay/1-shirobabytchi/clean-up.gif,Gameplay,Clean up,"Three droppings, cleaning sweep and celebration",28,9590,1,,0D7B
+gameplay/1-shirobabytchi/sleep.gif,Gameplay,Sleep,Sleeping with the blinking status overlay,8,6000,1,,0596 / 0400
+gameplay/1-shirobabytchi/lights-out.gif,Gameplay,Lights out,Sleeping with the blinking status overlay,8,7290,1,,0596 / 0400
+gameplay/1-shirobabytchi/illness-and-treatment.gif,Gameplay,Illness and treatment,Skull and medicine response,10,7570,1,,01D9
+gameplay/1-shirobabytchi/discipline.gif,Gameplay,Discipline,Respond to a false call,8,4930,1,,0ADA
+gameplay/1-shirobabytchi/happy.gif,Gameplay,Happy,Reaction after a game round,8,4780,1,,06AA
+gameplay/1-shirobabytchi/upset.gif,Gameplay,Upset,Reaction after a game round,8,5030,1,,06AF
+gameplay/1-shirobabytchi/guess-lower.gif,Gameplay,Guess lower,"Opening, 5 and the reveal of 2",21,4870,1,,0606 / 064C
+gameplay/1-shirobabytchi/guess-higher.gif,Gameplay,Guess higher,"Opening, 5 and the reveal of 8",21,4870,1,,0606 / 064C
+gameplay/1-shirobabytchi/early-ending.gif,Gameplay,Early ending,"Full sequence, grave and age display · flashing transition",141,68880,1,,0374
+gameplay/1-shirobabytchi/late-ending.gif,Gameplay,Late ending,"Full sequence, grave and age display · flashing transition",149,72990,1,,0374
+gameplay/2-tonmarutchi/walking.gif,Gameplay,Walking,32 consecutive draws in the main loop,32,16700,2,,0517 / 0052
+gameplay/2-tonmarutchi/meal.gif,Gameplay,Meal,Action 2 · Effect 8,8,4920,2,,0727 / 0739
+gameplay/2-tonmarutchi/snack.gif,Gameplay,Snack,Action 2 · Effect 10,8,4720,2,,0727 / 0739
+gameplay/2-tonmarutchi/refuse-a-meal.gif,Gameplay,Refuse a meal,Already full,8,4760,2,,0727
+gameplay/2-tonmarutchi/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,13,7950,2,,0329
+gameplay/2-tonmarutchi/clean-up.gif,Gameplay,Clean up,"Three droppings, cleaning sweep and celebration",28,9730,2,,0D7B
+gameplay/2-tonmarutchi/sleep.gif,Gameplay,Sleep,Sleeping with the blinking status overlay,8,6530,2,,0596 / 0400
+gameplay/2-tonmarutchi/lights-out.gif,Gameplay,Lights out,Sleeping with the blinking status overlay,8,7800,2,,0596 / 0400
+gameplay/2-tonmarutchi/illness-and-treatment.gif,Gameplay,Illness and treatment,Skull and medicine response,11,8930,2,,01D9
+gameplay/2-tonmarutchi/discipline.gif,Gameplay,Discipline,Respond to a false call,7,5060,2,,0ADA
+gameplay/2-tonmarutchi/happy.gif,Gameplay,Happy,Reaction after a game round,7,4800,2,,06AA
+gameplay/2-tonmarutchi/upset.gif,Gameplay,Upset,Reaction after a game round,7,4790,2,,06AF
+gameplay/2-tonmarutchi/guess-lower.gif,Gameplay,Guess lower,"Opening, 5 and the reveal of 2",21,5050,2,,0606 / 064C
+gameplay/2-tonmarutchi/guess-higher.gif,Gameplay,Guess higher,"Opening, 5 and the reveal of 8",21,5050,2,,0606 / 064C
+gameplay/2-tonmarutchi/early-ending.gif,Gameplay,Early ending,"Full sequence, grave and age display · flashing transition",132,68930,2,,0374
+gameplay/2-tonmarutchi/late-ending.gif,Gameplay,Late ending,"Full sequence, grave and age display · flashing transition",140,73170,2,,0374
+gameplay/3-tongaritchi/walking.gif,Gameplay,Walking,32 consecutive draws in the main loop,16,15910,3,,0517 / 0052
+gameplay/3-tongaritchi/meal.gif,Gameplay,Meal,Action 2 · Effect 9,5,4950,3,,0727 / 0739
+gameplay/3-tongaritchi/snack.gif,Gameplay,Snack,Action 2 · Effect 11,5,4940,3,,0727 / 0739
+gameplay/3-tongaritchi/refuse-a-meal.gif,Gameplay,Refuse a meal,Already full,8,4990,3,,0727
+gameplay/3-tongaritchi/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,13,7950,3,,0329
+gameplay/3-tongaritchi/clean-up.gif,Gameplay,Clean up,"Three droppings, cleaning sweep and celebration",27,9720,3,,0D7B
+gameplay/3-tongaritchi/sleep.gif,Gameplay,Sleep,Sleeping with the blinking status overlay,10,6580,3,,0596 / 0400
+gameplay/3-tongaritchi/lights-out.gif,Gameplay,Lights out,Sleeping with the blinking status overlay,8,7870,3,,0596 / 0400
+gameplay/3-tongaritchi/illness-and-treatment.gif,Gameplay,Illness and treatment,Skull and medicine response,10,8650,3,,01D9
+gameplay/3-tongaritchi/discipline.gif,Gameplay,Discipline,Respond to a false call,7,4890,3,,0ADA
+gameplay/3-tongaritchi/happy.gif,Gameplay,Happy,Reaction after a game round,7,4720,3,,06AA
+gameplay/3-tongaritchi/upset.gif,Gameplay,Upset,Reaction after a game round,7,4980,3,,06AF
+gameplay/3-tongaritchi/guess-lower.gif,Gameplay,Guess lower,"Opening, 5 and the reveal of 2",21,5080,3,,0606 / 064C
+gameplay/3-tongaritchi/guess-higher.gif,Gameplay,Guess higher,"Opening, 5 and the reveal of 8",21,5080,3,,0606 / 064C
+gameplay/3-tongaritchi/early-ending.gif,Gameplay,Early ending,"Full sequence, grave and age display · flashing transition",132,68930,3,,0374
+gameplay/3-tongaritchi/late-ending.gif,Gameplay,Late ending,"Full sequence, grave and age display · flashing transition",140,73170,3,,0374
+gameplay/4-hashitamatchi/walking.gif,Gameplay,Walking,32 consecutive draws in the main loop,32,16590,4,,0517 / 0052
+gameplay/4-hashitamatchi/meal.gif,Gameplay,Meal,Action 2 · Effect 8,8,4920,4,,0727 / 0739
+gameplay/4-hashitamatchi/snack.gif,Gameplay,Snack,Action 2 · Effect 10,8,4720,4,,0727 / 0739
+gameplay/4-hashitamatchi/refuse-a-meal.gif,Gameplay,Refuse a meal,Already full,8,4990,4,,0727
+gameplay/4-hashitamatchi/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,13,7950,4,,0329
+gameplay/4-hashitamatchi/clean-up.gif,Gameplay,Clean up,"Three droppings, cleaning sweep and celebration",28,9730,4,,0D7B
+gameplay/4-hashitamatchi/sleep.gif,Gameplay,Sleep,Sleeping with the blinking status overlay,8,7090,4,,0596 / 0400
+gameplay/4-hashitamatchi/lights-out.gif,Gameplay,Lights out,Sleeping with the blinking status overlay,8,8420,4,,0596 / 0400
+gameplay/4-hashitamatchi/illness-and-treatment.gif,Gameplay,Illness and treatment,Skull and medicine response,11,8800,4,,01D9
+gameplay/4-hashitamatchi/discipline.gif,Gameplay,Discipline,Respond to a false call,7,4920,4,,0ADA
+gameplay/4-hashitamatchi/happy.gif,Gameplay,Happy,Reaction after a game round,7,4800,4,,06AA
+gameplay/4-hashitamatchi/upset.gif,Gameplay,Upset,Reaction after a game round,7,5010,4,,06AF
+gameplay/4-hashitamatchi/guess-lower.gif,Gameplay,Guess lower,"Opening, 5 and the reveal of 2",21,5100,4,,0606 / 064C
+gameplay/4-hashitamatchi/guess-higher.gif,Gameplay,Guess higher,"Opening, 5 and the reveal of 8",21,5100,4,,0606 / 064C
+gameplay/4-hashitamatchi/early-ending.gif,Gameplay,Early ending,"Full sequence, grave and age display · flashing transition",132,68930,4,,0374
+gameplay/4-hashitamatchi/late-ending.gif,Gameplay,Late ending,"Full sequence, grave and age display · flashing transition",140,73170,4,,0374
+gameplay/5-mimitchi/walking.gif,Gameplay,Walking,32 consecutive draws in the main loop,16,16510,5,,0517 / 0052
+gameplay/5-mimitchi/meal.gif,Gameplay,Meal,Action 2 · Effect 9,5,4950,5,,0727 / 0739
+gameplay/5-mimitchi/snack.gif,Gameplay,Snack,Action 2 · Effect 11,5,4940,5,,0727 / 0739
+gameplay/5-mimitchi/refuse-a-meal.gif,Gameplay,Refuse a meal,Already full,8,4760,5,,0727
+gameplay/5-mimitchi/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,13,7950,5,,0329
+gameplay/5-mimitchi/clean-up.gif,Gameplay,Clean up,"Three droppings, cleaning sweep and celebration",27,9420,5,,0D7B
+gameplay/5-mimitchi/sleep.gif,Gameplay,Sleep,Sleeping with the blinking status overlay,8,6530,5,,0596 / 0400
+gameplay/5-mimitchi/lights-out.gif,Gameplay,Lights out,Sleeping with the blinking status overlay,8,7800,5,,0596 / 0400
+gameplay/5-mimitchi/illness-and-treatment.gif,Gameplay,Illness and treatment,Skull and medicine response,11,8810,5,,01D9
+gameplay/5-mimitchi/discipline.gif,Gameplay,Discipline,Respond to a false call,7,4760,5,,0ADA
+gameplay/5-mimitchi/happy.gif,Gameplay,Happy,Reaction after a game round,7,4800,5,,06AA
+gameplay/5-mimitchi/upset.gif,Gameplay,Upset,Reaction after a game round,7,4910,5,,06AF
+gameplay/5-mimitchi/guess-lower.gif,Gameplay,Guess lower,"Opening, 5 and the reveal of 2",21,5080,5,,0606 / 064C
+gameplay/5-mimitchi/guess-higher.gif,Gameplay,Guess higher,"Opening, 5 and the reveal of 8",21,5080,5,,0606 / 064C
+gameplay/5-mimitchi/early-ending.gif,Gameplay,Early ending,"Full sequence, grave and age display · flashing transition",132,68930,5,,0374
+gameplay/5-mimitchi/late-ending.gif,Gameplay,Late ending,"Full sequence, grave and age display · flashing transition",140,73170,5,,0374
+gameplay/6-pochitchi/walking.gif,Gameplay,Walking,32 consecutive draws in the main loop,32,16680,6,,0517 / 0052
+gameplay/6-pochitchi/meal.gif,Gameplay,Meal,Action 2 · Effect 9,5,4950,6,,0727 / 0739
+gameplay/6-pochitchi/snack.gif,Gameplay,Snack,Action 2 · Effect 11,5,4940,6,,0727 / 0739
+gameplay/6-pochitchi/refuse-a-meal.gif,Gameplay,Refuse a meal,Already full,8,4790,6,,0727
+gameplay/6-pochitchi/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,12,7820,6,,0329
+gameplay/6-pochitchi/clean-up.gif,Gameplay,Clean up,"Three droppings, cleaning sweep and celebration",28,9730,6,,0D7B
+gameplay/6-pochitchi/sleep.gif,Gameplay,Sleep,Sleeping with the blinking status overlay,8,6670,6,,0596 / 0400
+gameplay/6-pochitchi/lights-out.gif,Gameplay,Lights out,Sleeping with the blinking status overlay,8,7960,6,,0596 / 0400
+gameplay/6-pochitchi/illness-and-treatment.gif,Gameplay,Illness and treatment,Skull and medicine response,10,8800,6,,01D9
+gameplay/6-pochitchi/discipline.gif,Gameplay,Discipline,Respond to a false call,7,5060,6,,0ADA
+gameplay/6-pochitchi/happy.gif,Gameplay,Happy,Reaction after a game round,7,4800,6,,06AA
+gameplay/6-pochitchi/upset.gif,Gameplay,Upset,Reaction after a game round,6,4700,6,,06AF
+gameplay/6-pochitchi/guess-lower.gif,Gameplay,Guess lower,"Opening, 5 and the reveal of 2",21,5100,6,,0606 / 064C
+gameplay/6-pochitchi/guess-higher.gif,Gameplay,Guess higher,"Opening, 5 and the reveal of 8",21,5100,6,,0606 / 064C
+gameplay/6-pochitchi/early-ending.gif,Gameplay,Early ending,"Full sequence, grave and age display · flashing transition",129,68950,6,,0374
+gameplay/6-pochitchi/late-ending.gif,Gameplay,Late ending,"Full sequence, grave and age display · flashing transition",137,73230,6,,0374
+gameplay/7-zuccitchi/walking.gif,Gameplay,Walking,32 consecutive draws in the main loop,32,16680,7,,0517 / 0052
+gameplay/7-zuccitchi/meal.gif,Gameplay,Meal,Action 2 · Effect 9,5,4950,7,,0727 / 0739
+gameplay/7-zuccitchi/snack.gif,Gameplay,Snack,Action 2 · Effect 11,5,4940,7,,0727 / 0739
+gameplay/7-zuccitchi/refuse-a-meal.gif,Gameplay,Refuse a meal,Already full,8,4760,7,,0727
+gameplay/7-zuccitchi/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,13,7950,7,,0329
+gameplay/7-zuccitchi/clean-up.gif,Gameplay,Clean up,"Three droppings, cleaning sweep and celebration",28,9730,7,,0D7B
+gameplay/7-zuccitchi/sleep.gif,Gameplay,Sleep,Sleeping with the blinking status overlay,10,6610,7,,0596 / 0400
+gameplay/7-zuccitchi/lights-out.gif,Gameplay,Lights out,Sleeping with the blinking status overlay,8,7900,7,,0596 / 0400
+gameplay/7-zuccitchi/illness-and-treatment.gif,Gameplay,Illness and treatment,Skull and medicine response,11,8750,7,,01D9
+gameplay/7-zuccitchi/discipline.gif,Gameplay,Discipline,Respond to a false call,7,4920,7,,0ADA
+gameplay/7-zuccitchi/happy.gif,Gameplay,Happy,Reaction after a game round,7,4800,7,,06AA
+gameplay/7-zuccitchi/upset.gif,Gameplay,Upset,Reaction after a game round,7,5010,7,,06AF
+gameplay/7-zuccitchi/guess-lower.gif,Gameplay,Guess lower,"Opening, 5 and the reveal of 2",21,5100,7,,0606 / 064C
+gameplay/7-zuccitchi/guess-higher.gif,Gameplay,Guess higher,"Opening, 5 and the reveal of 8",21,5100,7,,0606 / 064C
+gameplay/7-zuccitchi/early-ending.gif,Gameplay,Early ending,"Full sequence, grave and age display · flashing transition",132,68930,7,,0374
+gameplay/7-zuccitchi/late-ending.gif,Gameplay,Late ending,"Full sequence, grave and age display · flashing transition",140,73170,7,,0374
+gameplay/8-hashizoutchi/walking.gif,Gameplay,Walking,32 consecutive draws in the main loop,32,16700,8,,0517 / 0052
+gameplay/8-hashizoutchi/meal.gif,Gameplay,Meal,Action 2 · Effect 9,5,4950,8,,0727 / 0739
+gameplay/8-hashizoutchi/snack.gif,Gameplay,Snack,Action 2 · Effect 11,5,4940,8,,0727 / 0739
+gameplay/8-hashizoutchi/refuse-a-meal.gif,Gameplay,Refuse a meal,Already full,8,4760,8,,0727
+gameplay/8-hashizoutchi/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,13,7950,8,,0329
+gameplay/8-hashizoutchi/clean-up.gif,Gameplay,Clean up,"Three droppings, cleaning sweep and celebration",28,9730,8,,0D7B
+gameplay/8-hashizoutchi/sleep.gif,Gameplay,Sleep,Sleeping with the blinking status overlay,10,7190,8,,0596 / 0400
+gameplay/8-hashizoutchi/lights-out.gif,Gameplay,Lights out,Sleeping with the blinking status overlay,8,8500,8,,0596 / 0400
+gameplay/8-hashizoutchi/illness-and-treatment.gif,Gameplay,Illness and treatment,Skull and medicine response,11,8800,8,,01D9
+gameplay/8-hashizoutchi/discipline.gif,Gameplay,Discipline,Respond to a false call,7,4920,8,,0ADA
+gameplay/8-hashizoutchi/happy.gif,Gameplay,Happy,Reaction after a game round,7,4800,8,,06AA
+gameplay/8-hashizoutchi/upset.gif,Gameplay,Upset,Reaction after a game round,7,5010,8,,06AF
+gameplay/8-hashizoutchi/guess-lower.gif,Gameplay,Guess lower,"Opening, 5 and the reveal of 2",21,5100,8,,0606 / 064C
+gameplay/8-hashizoutchi/guess-higher.gif,Gameplay,Guess higher,"Opening, 5 and the reveal of 8",21,5100,8,,0606 / 064C
+gameplay/8-hashizoutchi/early-ending.gif,Gameplay,Early ending,"Full sequence, grave and age display · flashing transition",132,68930,8,,0374
+gameplay/8-hashizoutchi/late-ending.gif,Gameplay,Late ending,"Full sequence, grave and age display · flashing transition",140,73170,8,,0374
+gameplay/9-kusatchi/walking.gif,Gameplay,Walking,32 consecutive draws in the main loop,32,16590,9,,0517 / 0052
+gameplay/9-kusatchi/meal.gif,Gameplay,Meal,Action 2 · Effect 8,8,4920,9,,0727 / 0739
+gameplay/9-kusatchi/snack.gif,Gameplay,Snack,Action 2 · Effect 10,8,4720,9,,0727 / 0739
+gameplay/9-kusatchi/refuse-a-meal.gif,Gameplay,Refuse a meal,Already full,8,4760,9,,0727
+gameplay/9-kusatchi/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,13,7950,9,,0329
+gameplay/9-kusatchi/clean-up.gif,Gameplay,Clean up,"Three droppings, cleaning sweep and celebration",27,9610,9,,0D7B
+gameplay/9-kusatchi/sleep.gif,Gameplay,Sleep,Sleeping with the blinking status overlay,8,7250,9,,0596 / 0400
+gameplay/9-kusatchi/lights-out.gif,Gameplay,Lights out,Sleeping with the blinking status overlay,8,8560,9,,0596 / 0400
+gameplay/9-kusatchi/illness-and-treatment.gif,Gameplay,Illness and treatment,Skull and medicine response,11,8930,9,,01D9
+gameplay/9-kusatchi/discipline.gif,Gameplay,Discipline,Respond to a false call,7,4920,9,,0ADA
+gameplay/9-kusatchi/happy.gif,Gameplay,Happy,Reaction after a game round,7,5010,9,,06AA
+gameplay/9-kusatchi/upset.gif,Gameplay,Upset,Reaction after a game round,7,5010,9,,06AF
+gameplay/9-kusatchi/guess-lower.gif,Gameplay,Guess lower,"Opening, 5 and the reveal of 2",21,5080,9,,0606 / 064C
+gameplay/9-kusatchi/guess-higher.gif,Gameplay,Guess higher,"Opening, 5 and the reveal of 8",21,5080,9,,0606 / 064C
+gameplay/9-kusatchi/early-ending.gif,Gameplay,Early ending,"Full sequence, grave and age display · flashing transition",132,68930,9,,0374
+gameplay/9-kusatchi/late-ending.gif,Gameplay,Late ending,"Full sequence, grave and age display · flashing transition",140,73170,9,,0374
+gameplay/A-takotchi/walking.gif,Gameplay,Walking,32 consecutive draws in the main loop,16,15910,A,,0517 / 0052
+gameplay/A-takotchi/meal.gif,Gameplay,Meal,Action 2 · Effect 9,5,4680,A,,0727 / 0739
+gameplay/A-takotchi/snack.gif,Gameplay,Snack,Action 2 · Effect 11,5,4660,A,,0727 / 0739
+gameplay/A-takotchi/refuse-a-meal.gif,Gameplay,Refuse a meal,Already full,8,4760,A,,0727
+gameplay/A-takotchi/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,12,8150,A,,0329
+gameplay/A-takotchi/clean-up.gif,Gameplay,Clean up,"Three droppings, cleaning sweep and celebration",27,9590,A,,0D7B
+gameplay/A-takotchi/sleep.gif,Gameplay,Sleep,Sleeping with the blinking status overlay,10,6610,A,,0596 / 0400
+gameplay/A-takotchi/lights-out.gif,Gameplay,Lights out,Sleeping with the blinking status overlay,8,7900,A,,0596 / 0400
+gameplay/A-takotchi/illness-and-treatment.gif,Gameplay,Illness and treatment,Skull and medicine response,11,8930,A,,01D9
+gameplay/A-takotchi/discipline.gif,Gameplay,Discipline,Respond to a false call,7,4920,A,,0ADA
+gameplay/A-takotchi/happy.gif,Gameplay,Happy,Reaction after a game round,7,4960,A,,06AA
+gameplay/A-takotchi/upset.gif,Gameplay,Upset,Reaction after a game round,7,5010,A,,06AF
+gameplay/A-takotchi/guess-lower.gif,Gameplay,Guess lower,"Opening, 5 and the reveal of 2",21,5140,A,,0606 / 064C
+gameplay/A-takotchi/guess-higher.gif,Gameplay,Guess higher,"Opening, 5 and the reveal of 8",21,5140,A,,0606 / 064C
+gameplay/A-takotchi/early-ending.gif,Gameplay,Early ending,"Full sequence, grave and age display · flashing transition",132,68930,A,,0374
+gameplay/A-takotchi/late-ending.gif,Gameplay,Late ending,"Full sequence, grave and age display · flashing transition",140,73390,A,,0374
+gameplay/B-sekitoritchi/walking.gif,Gameplay,Walking,32 consecutive draws in the main loop,16,16510,B,,0517 / 0052
+gameplay/B-sekitoritchi/meal.gif,Gameplay,Meal,Action 2 · Effect 9,5,4950,B,,0727 / 0739
+gameplay/B-sekitoritchi/snack.gif,Gameplay,Snack,Action 2 · Effect 11,5,4940,B,,0727 / 0739
+gameplay/B-sekitoritchi/refuse-a-meal.gif,Gameplay,Refuse a meal,Already full,8,4990,B,,0727
+gameplay/B-sekitoritchi/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,13,7950,B,,0329
+gameplay/B-sekitoritchi/clean-up.gif,Gameplay,Clean up,"Three droppings, cleaning sweep and celebration",27,9400,B,,0D7B
+gameplay/B-sekitoritchi/sleep.gif,Gameplay,Sleep,Sleeping with the blinking status overlay,10,6610,B,,0596 / 0400
+gameplay/B-sekitoritchi/lights-out.gif,Gameplay,Lights out,Sleeping with the blinking status overlay,8,7900,B,,0596 / 0400
+gameplay/B-sekitoritchi/illness-and-treatment.gif,Gameplay,Illness and treatment,Skull and medicine response,11,8750,B,,01D9
+gameplay/B-sekitoritchi/discipline.gif,Gameplay,Discipline,Respond to a false call,7,4920,B,,0ADA
+gameplay/B-sekitoritchi/happy.gif,Gameplay,Happy,Reaction after a game round,7,4920,B,,06AA
+gameplay/B-sekitoritchi/upset.gif,Gameplay,Upset,Reaction after a game round,7,5010,B,,06AF
+gameplay/B-sekitoritchi/guess-lower.gif,Gameplay,Guess lower,"Opening, 5 and the reveal of 2",21,5100,B,,0606 / 064C
+gameplay/B-sekitoritchi/guess-higher.gif,Gameplay,Guess higher,"Opening, 5 and the reveal of 8",21,5100,B,,0606 / 064C
+gameplay/B-sekitoritchi/early-ending.gif,Gameplay,Early ending,"Full sequence, grave and age display · flashing transition",132,68930,B,,0374
+gameplay/B-sekitoritchi/late-ending.gif,Gameplay,Late ending,"Full sequence, grave and age display · flashing transition",140,73170,B,,0374
+evolution/stage-0-route-1.gif,Evolution,Stage 0 · Route 1,Shirobabytchi → Tonmarutchi · Care misses 0 · Discipline misses 0,34,12750,,,034B / 0D99
+evolution/stage-1-route-1.gif,Evolution,Stage 1 · Route 1,Tonmarutchi → Hashitamatchi · Care misses 3 · Discipline misses 3,33,12740,,,034B / 0D9B
+evolution/stage-1-route-2.gif,Evolution,Stage 1 · Route 2,Tonmarutchi → Hashitamatchi · Care misses 3 · Discipline misses 0,33,12740,,,034B / 0D9D
+evolution/stage-1-route-3.gif,Evolution,Stage 1 · Route 3,Tonmarutchi → Tongaritchi · Care misses 0 · Discipline misses 3,29,12870,,,034B / 0D9F
+evolution/stage-1-route-4.gif,Evolution,Stage 1 · Route 4,Tonmarutchi → Tongaritchi · Care misses 0 · Discipline misses 0,29,12870,,,034B / 0DA1
+evolution/stage-2-route-1.gif,Evolution,Stage 2 · Route 1,Tongaritchi → Takotchi · Care misses 3 · Discipline misses 4,26,12780,,,034B / 0DA3
+evolution/stage-2-route-2.gif,Evolution,Stage 2 · Route 2,Tongaritchi → Kusatchi · Care misses 3 · Discipline misses 2,30,12660,,,034B / 0DA5
+evolution/stage-2-route-3.gif,Evolution,Stage 2 · Route 3,Tongaritchi → Hashizoutchi · Care misses 3 · Discipline misses 0,31,13040,,,034B / 0DA7
+evolution/stage-2-route-4.gif,Evolution,Stage 2 · Route 4,Tongaritchi → Zuccitchi · Care misses 0 · Discipline misses 2,30,12730,,,034B / 0DA9
+evolution/stage-2-route-5.gif,Evolution,Stage 2 · Route 5,Tongaritchi → Pochitchi · Care misses 0 · Discipline misses 1,30,12740,,,034B / 0DAB
+evolution/stage-2-route-6.gif,Evolution,Stage 2 · Route 6,Tongaritchi → Mimitchi · Care misses 0 · Discipline misses 0,26,13010,,,034B / 0DAD
+evolution/stage-3-route-1.gif,Evolution,Stage 3 · Route 1,Tongaritchi → Takotchi · Care misses 4 · Discipline misses 8,26,12780,,,034B / 0DAF
+evolution/stage-3-route-2.gif,Evolution,Stage 3 · Route 2,Tongaritchi → Kusatchi · Care misses 4 · Discipline misses 0,30,12660,,,034B / 0DB1
+evolution/stage-3-route-3.gif,Evolution,Stage 3 · Route 3,Tongaritchi → Zuccitchi · Care misses 0 · Discipline misses 2,30,12750,,,034B / 0DB3
+evolution/stage-3-route-4.gif,Evolution,Stage 3 · Route 4,Tongaritchi → Pochitchi · Care misses 0 · Discipline misses 0,30,12750,,,034B / 0DB5
+evolution/stage-4-route-1.gif,Evolution,Stage 4 · Route 1,Hashitamatchi → Takotchi · Care misses 0 · Discipline misses 3,29,12810,,,034B / 0DB7
+evolution/stage-4-route-2.gif,Evolution,Stage 4 · Route 2,Hashitamatchi → Kusatchi · Care misses 0 · Discipline misses 2,33,12680,,,034B / 0DB9
+evolution/stage-4-route-3.gif,Evolution,Stage 4 · Route 3,Hashitamatchi → Hashizoutchi · Care misses 0 · Discipline misses 0,34,13070,,,034B / 0DBB
+evolution/stage-5-route-1.gif,Evolution,Stage 5 · Route 1,Hashitamatchi → Takotchi · Care misses 0 · Discipline misses 6,29,12810,,,034B / 0DBD
+evolution/stage-5-route-2.gif,Evolution,Stage 5 · Route 2,Hashitamatchi → Kusatchi · Care misses 0 · Discipline misses 0,33,12680,,,034B / 0DBF
+evolution/stage-6-route-1.gif,Evolution,Stage 6 · Route 1,Zuccitchi → Sekitoritchi · Care misses 0 · Discipline misses 0,29,12930,,,034B / 0DC1

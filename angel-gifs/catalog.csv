@@ -1,0 +1,447 @@
+﻿path,group,name,detail,frames,ms,character,action,source
+characters/0-special-art/0-still.gif,Actions,Still,Slots 03 / 03 · Pattern 1 · Motion 0,8,4000,0,0,0D00 / 1C00
+characters/0-special-art/1-idle.gif,Actions,Idle,Slots 03 / 03 · Pattern 1 · Motion 8,8,4000,0,1,0D01 / 1C01
+characters/0-special-art/2-eat.gif,Actions,Eat,Slots 03 / 03 · Pattern 1 · Motion 0,8,4000,0,2,0D02 / 1C02
+characters/0-special-art/3-sleep.gif,Actions,Sleep,Slots 00 / 00 · Pattern 1 · Motion 0,8,4000,0,3,0D03 / 1C03
+characters/0-special-art/4-droppings.gif,Actions,Droppings,Slots 04 / 05 · Pattern 0 · Motion 0,8,4000,0,4,0D04 / 1C04
+characters/0-special-art/5-game.gif,Actions,Game,Slots 06 / 07 · Pattern 0 · Motion 0,8,4000,0,5,0D05 / 1C05
+characters/0-special-art/6-refuse.gif,Actions,Refuse,Slots 00 / 00 · Pattern 0 · Motion 0,1,4000,0,6,0D06 / 1C06
+characters/0-special-art/7-reaction-1.gif,Actions,Reaction 1,Slots 01 / 01 · Pattern 0 · Motion 0,1,4000,0,7,0D07 / 1C07
+characters/0-special-art/8-reaction-2.gif,Actions,Reaction 2,Slots 02 / 02 · Pattern 0 · Motion 0,1,4000,0,8,0D08 / 1C08
+characters/0-special-art/9-sick.gif,Actions,Sick,Slots 00 / 00 · Pattern 0 · Motion 0,1,4000,0,9,0D09 / 1C09
+characters/0-special-art/A-attention-1.gif,Actions,Attention 1,Slots 00 / 00 · Pattern 0 · Motion 0,1,4000,0,A,0D0A / 1C0A
+characters/0-special-art/B-attention-2.gif,Actions,Attention 2,Slots 00 / 00 · Pattern 0 · Motion 0,1,4000,0,B,0D0B / 1C0B
+characters/0-special-art/C-ending.gif,Actions,Ending,Slots 04 / 05 · Pattern 0 · Motion 0,8,4000,0,C,0D0C / 1C0C
+characters/0-special-art/D-candy.gif,Actions,Candy,Slots 00 / 00 · Pattern 0 · Motion 0,1,4000,0,D,0D0D / 1C0D
+characters/1-ghost-jr/0-still.gif,Actions,Still,Slots 10 / 10 · Pattern 0 · Motion 0,1,4000,1,0,0D0E / 1C0E
+characters/1-ghost-jr/1-idle.gif,Actions,Idle,Slots 10 / 13 · Pattern 4 · Motion 7,10,3000,1,1,0D0F / 1C0F
+characters/1-ghost-jr/2-eat.gif,Actions,Eat,Slots 18 / 14 · Pattern 0 · Motion 0,8,4000,1,2,0D10 / 1C10
+characters/1-ghost-jr/3-sleep.gif,Actions,Sleep,Slots 12 / 15 · Pattern 0 · Motion 0,8,4000,1,3,0D11 / 1C11
+characters/1-ghost-jr/4-droppings.gif,Actions,Droppings,Slots 15 / 18 · Pattern 3 · Motion 1,6,4000,1,4,0D12 / 1C12
+characters/1-ghost-jr/5-game.gif,Actions,Game,Slots 10 / 13 · Pattern 4 · Motion 0,8,4000,1,5,0D13 / 1C13
+characters/1-ghost-jr/6-refuse.gif,Actions,Refuse,Slots 17 / 17 · Pattern 1 · Motion 0,8,4000,1,6,0D14 / 1C14
+characters/1-ghost-jr/7-reaction-1.gif,Actions,Reaction 1,Slots 13 / 11 · Pattern 0 · Motion 0,8,4000,1,7,0D15 / 1C15
+characters/1-ghost-jr/8-reaction-2.gif,Actions,Reaction 2,Slots 15 / 18 · Pattern 2 · Motion 0,8,4000,1,8,0D16 / 1C16
+characters/1-ghost-jr/9-sick.gif,Actions,Sick,Slots 16 / 16 · Pattern 1 · Motion 0,8,4000,1,9,0D17 / 1C17
+characters/1-ghost-jr/A-attention-1.gif,Actions,Attention 1,Slots 10 / 10 · Pattern 0 · Motion 0,1,4000,1,A,0D18 / 1C18
+characters/1-ghost-jr/B-attention-2.gif,Actions,Attention 2,Slots 19 / 19 · Pattern 0 · Motion 0,1,4000,1,B,0D19 / 1C19
+characters/1-ghost-jr/C-ending.gif,Actions,Ending,Slots 10 / 10 · Pattern 0 · Motion 0,1,4000,1,C,0D1A / 1C1A
+characters/1-ghost-jr/D-candy.gif,Actions,Candy,Slots 15 / 15 · Pattern 0 · Motion 2,1,2000,1,D,0D1B / 1C1B
+characters/2-marutchi-angel/0-still.gif,Actions,Still,Slots 1B / 1B · Pattern 0 · Motion 0,1,4000,2,0,0D1C / 1C1C
+characters/2-marutchi-angel/1-idle.gif,Actions,Idle,Slots 1A / 1D · Pattern 2 · Motion 3,4,2000,2,1,0D1D / 1C1D
+characters/2-marutchi-angel/2-eat.gif,Actions,Eat,Slots 1E / 1A · Pattern 0 · Motion 0,8,4000,2,2,0D1E / 1C1E
+characters/2-marutchi-angel/3-sleep.gif,Actions,Sleep,Slots 21 / 22 · Pattern 0 · Motion 0,8,4000,2,3,0D1F / 1C1F
+characters/2-marutchi-angel/4-droppings.gif,Actions,Droppings,Slots 1B / 1F · Pattern 3 · Motion 1,6,4000,2,4,0D20 / 1C20
+characters/2-marutchi-angel/5-game.gif,Actions,Game,Slots 1A / 1D · Pattern 4 · Motion 0,8,4000,2,5,0D21 / 1C21
+characters/2-marutchi-angel/6-refuse.gif,Actions,Refuse,Slots 1B / 1B · Pattern 1 · Motion 0,8,4000,2,6,0D22 / 1C22
+characters/2-marutchi-angel/7-reaction-1.gif,Actions,Reaction 1,Slots 1A / 20 · Pattern 0 · Motion 0,8,4000,2,7,0D23 / 1C23
+characters/2-marutchi-angel/8-reaction-2.gif,Actions,Reaction 2,Slots 1B / 1C · Pattern 0 · Motion 0,8,4000,2,8,0D24 / 1C24
+characters/2-marutchi-angel/9-sick.gif,Actions,Sick,Slots 1B / 1B · Pattern 0 · Motion 0,1,4000,2,9,0D25 / 1C25
+characters/2-marutchi-angel/A-attention-1.gif,Actions,Attention 1,Slots 1F / 20 · Pattern 2 · Motion 0,8,4000,2,A,0D26 / 1C26
+characters/2-marutchi-angel/B-attention-2.gif,Actions,Attention 2,Slots 1F / 1F · Pattern 1 · Motion 0,8,4000,2,B,0D27 / 1C27
+characters/2-marutchi-angel/C-ending.gif,Actions,Ending,Slots 1B / 1A · Pattern 0 · Motion 0,8,4000,2,C,0D28 / 1C28
+characters/2-marutchi-angel/D-candy.gif,Actions,Candy,Slots 1B / 1B · Pattern 0 · Motion 2,1,2000,2,D,0D29 / 1C29
+characters/3-tamatchi-angel/0-still.gif,Actions,Still,Slots 23 / 23 · Pattern 0 · Motion 0,1,4000,3,0,0D2A / 1C2A
+characters/3-tamatchi-angel/1-idle.gif,Actions,Idle,Slots 23 / 24 · Pattern 0 · Motion 6,48,15000,3,1,0D2B / 1C2B
+characters/3-tamatchi-angel/2-eat.gif,Actions,Eat,Slots 25 / 24 · Pattern 0 · Motion 0,8,4000,3,2,0D2C / 1C2C
+characters/3-tamatchi-angel/3-sleep.gif,Actions,Sleep,Slots 2A / 2B · Pattern 0 · Motion 0,8,4000,3,3,0D2D / 1C2D
+characters/3-tamatchi-angel/4-droppings.gif,Actions,Droppings,Slots 26 / 25 · Pattern 3 · Motion 1,6,4000,3,4,0D2E / 1C2E
+characters/3-tamatchi-angel/5-game.gif,Actions,Game,Slots 23 / 24 · Pattern 4 · Motion 0,8,4000,3,5,0D2F / 1C2F
+characters/3-tamatchi-angel/6-refuse.gif,Actions,Refuse,Slots 26 / 26 · Pattern 1 · Motion 0,8,4000,3,6,0D30 / 1C30
+characters/3-tamatchi-angel/7-reaction-1.gif,Actions,Reaction 1,Slots 24 / 27 · Pattern 0 · Motion 0,8,4000,3,7,0D31 / 1C31
+characters/3-tamatchi-angel/8-reaction-2.gif,Actions,Reaction 2,Slots 26 / 28 · Pattern 2 · Motion 0,8,4000,3,8,0D32 / 1C32
+characters/3-tamatchi-angel/9-sick.gif,Actions,Sick,Slots 26 / 26 · Pattern 0 · Motion 0,1,4000,3,9,0D33 / 1C33
+characters/3-tamatchi-angel/A-attention-1.gif,Actions,Attention 1,Slots 29 / 23 · Pattern 0 · Motion 0,8,4000,3,A,0D34 / 1C34
+characters/3-tamatchi-angel/B-attention-2.gif,Actions,Attention 2,Slots 2C / 2C · Pattern 1 · Motion 0,8,4000,3,B,0D35 / 1C35
+characters/3-tamatchi-angel/C-ending.gif,Actions,Ending,Slots 24 / 26 · Pattern 0 · Motion 0,8,4000,3,C,0D36 / 1C36
+characters/3-tamatchi-angel/D-candy.gif,Actions,Candy,Slots 28 / 28 · Pattern 0 · Motion 2,1,2000,3,D,0D37 / 1C37
+characters/4-takotchi-angel/0-still.gif,Actions,Still,Slots 2D / 2D · Pattern 0 · Motion 0,1,4000,4,0,0D38 / 1C38
+characters/4-takotchi-angel/1-idle.gif,Actions,Idle,Slots 2D / 2E · Pattern 5 · Motion 5,8,2000,4,1,0D39 / 1C39
+characters/4-takotchi-angel/2-eat.gif,Actions,Eat,Slots 2F / 2D · Pattern 0 · Motion 0,8,4000,4,2,0D3A / 1C3A
+characters/4-takotchi-angel/3-sleep.gif,Actions,Sleep,Slots 31 / 32 · Pattern 0 · Motion 0,8,4000,4,3,0D3B / 1C3B
+characters/4-takotchi-angel/4-droppings.gif,Actions,Droppings,Slots 30 / 34 · Pattern 3 · Motion 1,6,4000,4,4,0D3C / 1C3C
+characters/4-takotchi-angel/5-game.gif,Actions,Game,Slots 2D / 2E · Pattern 4 · Motion 0,8,4000,4,5,0D3D / 1C3D
+characters/4-takotchi-angel/6-refuse.gif,Actions,Refuse,Slots 33 / 33 · Pattern 1 · Motion 0,8,4000,4,6,0D3E / 1C3E
+characters/4-takotchi-angel/7-reaction-1.gif,Actions,Reaction 1,Slots 2F / 34 · Pattern 0 · Motion 0,8,4000,4,7,0D3F / 1C3F
+characters/4-takotchi-angel/8-reaction-2.gif,Actions,Reaction 2,Slots 30 / 33 · Pattern 2 · Motion 0,8,4000,4,8,0D40 / 1C40
+characters/4-takotchi-angel/9-sick.gif,Actions,Sick,Slots 30 / 30 · Pattern 0 · Motion 0,1,4000,4,9,0D41 / 1C41
+characters/4-takotchi-angel/A-attention-1.gif,Actions,Attention 1,Slots 35 / 35 · Pattern 1 · Motion 0,8,4000,4,A,0D42 / 1C42
+characters/4-takotchi-angel/B-attention-2.gif,Actions,Attention 2,Slots 36 / 36 · Pattern 0 · Motion 0,1,4000,4,B,0D43 / 1C43
+characters/4-takotchi-angel/C-ending.gif,Actions,Ending,Slots 2D / 2E · Pattern 0 · Motion 0,8,4000,4,C,0D44 / 1C44
+characters/4-takotchi-angel/D-candy.gif,Actions,Candy,Slots 34 / 34 · Pattern 0 · Motion 2,1,2000,4,D,0D45 / 1C45
+characters/5-twin-angels/0-still.gif,Actions,Still,Slots 37 / 37 · Pattern 0 · Motion 0,1,4000,5,0,0D46 / 1C46
+characters/5-twin-angels/1-idle.gif,Actions,Idle,Slots 38 / 38 · Pattern 0 · Motion 5,8,2000,5,1,0D47 / 1C47
+characters/5-twin-angels/2-eat.gif,Actions,Eat,Slots 3B / 3A · Pattern 0 · Motion 0,8,4000,5,2,0D48 / 1C48
+characters/5-twin-angels/3-sleep.gif,Actions,Sleep,Slots 3D / 3E · Pattern 0 · Motion 0,8,4000,5,3,0D49 / 1C49
+characters/5-twin-angels/4-droppings.gif,Actions,Droppings,Slots 3A / 3B · Pattern 3 · Motion 1,6,4000,5,4,0D4A / 1C4A
+characters/5-twin-angels/5-game.gif,Actions,Game,Slots 38 / 38 · Pattern 1 · Motion 0,8,4000,5,5,0D4B / 1C4B
+characters/5-twin-angels/6-refuse.gif,Actions,Refuse,Slots 3A / 3A · Pattern 1 · Motion 0,8,4000,5,6,0D4C / 1C4C
+characters/5-twin-angels/7-reaction-1.gif,Actions,Reaction 1,Slots 40 / 40 · Pattern 1 · Motion 0,8,4000,5,7,0D4D / 1C4D
+characters/5-twin-angels/8-reaction-2.gif,Actions,Reaction 2,Slots 3F / 3F · Pattern 1 · Motion 0,8,4000,5,8,0D4E / 1C4E
+characters/5-twin-angels/9-sick.gif,Actions,Sick,Slots 37 / 37 · Pattern 0 · Motion 0,1,4000,5,9,0D4F / 1C4F
+characters/5-twin-angels/A-attention-1.gif,Actions,Attention 1,Slots 3C / 3C · Pattern 1 · Motion 0,8,4000,5,A,0D50 / 1C50
+characters/5-twin-angels/B-attention-2.gif,Actions,Attention 2,Slots 39 / 39 · Pattern 0 · Motion 0,1,4000,5,B,0D51 / 1C51
+characters/5-twin-angels/C-ending.gif,Actions,Ending,Slots 37 / 39 · Pattern 0 · Motion 0,8,4000,5,C,0D52 / 1C52
+characters/5-twin-angels/D-candy.gif,Actions,Candy,Slots 3A / 3A · Pattern 0 · Motion 2,1,2000,5,D,0D53 / 1C53
+characters/6-chestnut-angel/0-still.gif,Actions,Still,Slots 41 / 41 · Pattern 0 · Motion 0,1,4000,6,0,0D54 / 1C54
+characters/6-chestnut-angel/1-idle.gif,Actions,Idle,Slots 41 / 4C · Pattern 1 · Motion 5,8,2000,6,1,0D55 / 1C55
+characters/6-chestnut-angel/2-eat.gif,Actions,Eat,Slots 45 / 41 · Pattern 0 · Motion 0,8,4000,6,2,0D56 / 1C56
+characters/6-chestnut-angel/3-sleep.gif,Actions,Sleep,Slots 49 / 4A · Pattern 0 · Motion 0,8,4000,6,3,0D57 / 1C57
+characters/6-chestnut-angel/4-droppings.gif,Actions,Droppings,Slots 47 / 48 · Pattern 3 · Motion 1,6,4000,6,4,0D58 / 1C58
+characters/6-chestnut-angel/5-game.gif,Actions,Game,Slots 41 / 42 · Pattern 4 · Motion 0,8,4000,6,5,0D59 / 1C59
+characters/6-chestnut-angel/6-refuse.gif,Actions,Refuse,Slots 44 / 44 · Pattern 1 · Motion 0,8,4000,6,6,0D5A / 1C5A
+characters/6-chestnut-angel/7-reaction-1.gif,Actions,Reaction 1,Slots 42 / 4C · Pattern 0 · Motion 0,8,4000,6,7,0D5B / 1C5B
+characters/6-chestnut-angel/8-reaction-2.gif,Actions,Reaction 2,Slots 44 / 4B · Pattern 2 · Motion 0,8,4000,6,8,0D5C / 1C5C
+characters/6-chestnut-angel/9-sick.gif,Actions,Sick,Slots 43 / 43 · Pattern 0 · Motion 0,1,4000,6,9,0D5D / 1C5D
+characters/6-chestnut-angel/A-attention-1.gif,Actions,Attention 1,Slots 4D / 46 · Pattern 0 · Motion 0,8,4000,6,A,0D5E / 1C5E
+characters/6-chestnut-angel/B-attention-2.gif,Actions,Attention 2,Slots 50 / 50 · Pattern 0 · Motion 0,1,4000,6,B,0D5F / 1C5F
+characters/6-chestnut-angel/C-ending.gif,Actions,Ending,Slots 4E / 4F · Pattern 0 · Motion 0,8,4000,6,C,0D60 / 1C60
+characters/6-chestnut-angel/D-candy.gif,Actions,Candy,Slots 44 / 44 · Pattern 0 · Motion 2,1,2000,6,D,0D61 / 1C61
+characters/7-ginjirotchi-angel/0-still.gif,Actions,Still,Slots 52 / 52 · Pattern 0 · Motion 0,1,4000,7,0,0D62 / 1C62
+characters/7-ginjirotchi-angel/1-idle.gif,Actions,Idle,Slots 5E / 5F · Pattern 1 · Motion 4,28,7000,7,1,0D63 / 1C63
+characters/7-ginjirotchi-angel/2-eat.gif,Actions,Eat,Slots 55 / 52 · Pattern 0 · Motion 0,8,4000,7,2,0D64 / 1C64
+characters/7-ginjirotchi-angel/3-sleep.gif,Actions,Sleep,Slots 5A / 5B · Pattern 0 · Motion 0,8,4000,7,3,0D65 / 1C65
+characters/7-ginjirotchi-angel/4-droppings.gif,Actions,Droppings,Slots 58 / 59 · Pattern 3 · Motion 1,6,4000,7,4,0D66 / 1C66
+characters/7-ginjirotchi-angel/5-game.gif,Actions,Game,Slots 52 / 51 · Pattern 4 · Motion 0,8,4000,7,5,0D67 / 1C67
+characters/7-ginjirotchi-angel/6-refuse.gif,Actions,Refuse,Slots 53 / 53 · Pattern 1 · Motion 0,8,4000,7,6,0D68 / 1C68
+characters/7-ginjirotchi-angel/7-reaction-1.gif,Actions,Reaction 1,Slots 52 / 5E · Pattern 0 · Motion 0,8,4000,7,7,0D69 / 1C69
+characters/7-ginjirotchi-angel/8-reaction-2.gif,Actions,Reaction 2,Slots 54 / 56 · Pattern 0 · Motion 0,8,4000,7,8,0D6A / 1C6A
+characters/7-ginjirotchi-angel/9-sick.gif,Actions,Sick,Slots 53 / 53 · Pattern 0 · Motion 0,1,4000,7,9,0D6B / 1C6B
+characters/7-ginjirotchi-angel/A-attention-1.gif,Actions,Attention 1,Slots 5E / 5F · Pattern 1 · Motion 0,8,4000,7,A,0D6C / 1C6C
+characters/7-ginjirotchi-angel/B-attention-2.gif,Actions,Attention 2,Slots 57 / 57 · Pattern 0 · Motion 0,1,4000,7,B,0D6D / 1C6D
+characters/7-ginjirotchi-angel/C-ending.gif,Actions,Ending,Slots 5C / 5D · Pattern 0 · Motion 0,8,4000,7,C,0D6E / 1C6E
+characters/7-ginjirotchi-angel/D-candy.gif,Actions,Candy,Slots 53 / 53 · Pattern 0 · Motion 2,1,2000,7,D,0D6F / 1C6F
+characters/8-chubby-angel/0-still.gif,Actions,Still,Slots 60 / 60 · Pattern 0 · Motion 0,1,4000,8,0,0D70 / 1C70
+characters/8-chubby-angel/1-idle.gif,Actions,Idle,Slots 60 / 61 · Pattern 0 · Motion 7,10,3000,8,1,0D71 / 1C71
+characters/8-chubby-angel/2-eat.gif,Actions,Eat,Slots 63 / 62 · Pattern 0 · Motion 0,8,4000,8,2,0D72 / 1C72
+characters/8-chubby-angel/3-sleep.gif,Actions,Sleep,Slots 66 / 67 · Pattern 0 · Motion 0,8,4000,8,3,0D73 / 1C73
+characters/8-chubby-angel/4-droppings.gif,Actions,Droppings,Slots 61 / 63 · Pattern 3 · Motion 1,6,4000,8,4,0D74 / 1C74
+characters/8-chubby-angel/5-game.gif,Actions,Game,Slots 60 / 62 · Pattern 4 · Motion 0,8,4000,8,5,0D75 / 1C75
+characters/8-chubby-angel/6-refuse.gif,Actions,Refuse,Slots 61 / 61 · Pattern 1 · Motion 0,8,4000,8,6,0D76 / 1C76
+characters/8-chubby-angel/7-reaction-1.gif,Actions,Reaction 1,Slots 60 / 64 · Pattern 0 · Motion 0,8,4000,8,7,0D77 / 1C77
+characters/8-chubby-angel/8-reaction-2.gif,Actions,Reaction 2,Slots 61 / 65 · Pattern 2 · Motion 0,8,4000,8,8,0D78 / 1C78
+characters/8-chubby-angel/9-sick.gif,Actions,Sick,Slots 6A / 6A · Pattern 0 · Motion 0,1,4000,8,9,0D79 / 1C79
+characters/8-chubby-angel/A-attention-1.gif,Actions,Attention 1,Slots 68 / 69 · Pattern 0 · Motion 0,8,4000,8,A,0D7A / 1C7A
+characters/8-chubby-angel/B-attention-2.gif,Actions,Attention 2,Slots 6B / 6B · Pattern 0 · Motion 0,1,4000,8,B,0D7B / 1C7B
+characters/8-chubby-angel/C-ending.gif,Actions,Ending,Slots 6C / 6D · Pattern 0 · Motion 0,8,4000,8,C,0D7C / 1C7C
+characters/8-chubby-angel/D-candy.gif,Actions,Candy,Slots 61 / 61 · Pattern 0 · Motion 2,1,2000,8,D,0D7D / 1C7D
+characters/9-tarakotchi-angel/0-still.gif,Actions,Still,Slots 6E / 6E · Pattern 0 · Motion 0,1,4000,9,0,0D7E / 1C7E
+characters/9-tarakotchi-angel/1-idle.gif,Actions,Idle,Slots 6E / 6F · Pattern 2 · Motion 3,4,2000,9,1,0D7F / 1C7F
+characters/9-tarakotchi-angel/2-eat.gif,Actions,Eat,Slots 72 / 6F · Pattern 0 · Motion 0,8,4000,9,2,0D80 / 1C80
+characters/9-tarakotchi-angel/3-sleep.gif,Actions,Sleep,Slots 74 / 75 · Pattern 0 · Motion 0,8,4000,9,3,0D81 / 1C81
+characters/9-tarakotchi-angel/4-droppings.gif,Actions,Droppings,Slots 70 / 72 · Pattern 3 · Motion 1,6,4000,9,4,0D82 / 1C82
+characters/9-tarakotchi-angel/5-game.gif,Actions,Game,Slots 6E / 6F · Pattern 4 · Motion 0,8,4000,9,5,0D83 / 1C83
+characters/9-tarakotchi-angel/6-refuse.gif,Actions,Refuse,Slots 70 / 70 · Pattern 1 · Motion 0,8,4000,9,6,0D84 / 1C84
+characters/9-tarakotchi-angel/7-reaction-1.gif,Actions,Reaction 1,Slots 6E / 72 · Pattern 0 · Motion 0,8,4000,9,7,0D85 / 1C85
+characters/9-tarakotchi-angel/8-reaction-2.gif,Actions,Reaction 2,Slots 70 / 73 · Pattern 2 · Motion 0,8,4000,9,8,0D86 / 1C86
+characters/9-tarakotchi-angel/9-sick.gif,Actions,Sick,Slots 70 / 70 · Pattern 0 · Motion 0,1,4000,9,9,0D87 / 1C87
+characters/9-tarakotchi-angel/A-attention-1.gif,Actions,Attention 1,Slots 76 / 77 · Pattern 0 · Motion 0,8,4000,9,A,0D88 / 1C88
+characters/9-tarakotchi-angel/B-attention-2.gif,Actions,Attention 2,Slots 70 / 6E · Pattern 0 · Motion 0,8,4000,9,B,0D89 / 1C89
+characters/9-tarakotchi-angel/C-ending.gif,Actions,Ending,Slots 70 / 71 · Pattern 0 · Motion 0,8,4000,9,C,0D8A / 1C8A
+characters/9-tarakotchi-angel/D-candy.gif,Actions,Candy,Slots 70 / 70 · Pattern 0 · Motion 2,1,2000,9,D,0D8B / 1C8B
+characters/A-oyajitchi-angel/0-still.gif,Actions,Still,Slots 78 / 78 · Pattern 0 · Motion 0,1,4000,A,0,0D8C / 1C8C
+characters/A-oyajitchi-angel/1-idle.gif,Actions,Idle,Slots 78 / 7A · Pattern 0 · Motion 5,8,2000,A,1,0D8D / 1C8D
+characters/A-oyajitchi-angel/2-eat.gif,Actions,Eat,Slots 7B / 78 · Pattern 0 · Motion 0,8,4000,A,2,0D8E / 1C8E
+characters/A-oyajitchi-angel/3-sleep.gif,Actions,Sleep,Slots 7C / 7D · Pattern 0 · Motion 0,8,4000,A,3,0D8F / 1C8F
+characters/A-oyajitchi-angel/4-droppings.gif,Actions,Droppings,Slots 7A / 7B · Pattern 3 · Motion 1,6,4000,A,4,0D90 / 1C90
+characters/A-oyajitchi-angel/5-game.gif,Actions,Game,Slots 78 / 7A · Pattern 4 · Motion 0,8,4000,A,5,0D91 / 1C91
+characters/A-oyajitchi-angel/6-refuse.gif,Actions,Refuse,Slots 7A / 7A · Pattern 1 · Motion 0,8,4000,A,6,0D92 / 1C92
+characters/A-oyajitchi-angel/7-reaction-1.gif,Actions,Reaction 1,Slots 78 / 7B · Pattern 2 · Motion 0,8,4000,A,7,0D93 / 1C93
+characters/A-oyajitchi-angel/8-reaction-2.gif,Actions,Reaction 2,Slots 7A / 7B · Pattern 2 · Motion 0,8,4000,A,8,0D94 / 1C94
+characters/A-oyajitchi-angel/9-sick.gif,Actions,Sick,Slots 7A / 7A · Pattern 0 · Motion 0,1,4000,A,9,0D95 / 1C95
+characters/A-oyajitchi-angel/A-attention-1.gif,Actions,Attention 1,Slots 7E / 7E · Pattern 1 · Motion 0,8,4000,A,A,0D96 / 1C96
+characters/A-oyajitchi-angel/B-attention-2.gif,Actions,Attention 2,Slots 79 / 79 · Pattern 0 · Motion 0,1,4000,A,B,0D97 / 1C97
+characters/A-oyajitchi-angel/C-ending.gif,Actions,Ending,Slots 78 / 7B · Pattern 0 · Motion 0,8,4000,A,C,0D98 / 1C98
+characters/A-oyajitchi-angel/D-candy.gif,Actions,Candy,Slots 7A / 7A · Pattern 0 · Motion 2,1,2000,A,D,0D99 / 1C99
+characters/B-shogun-angel/0-still.gif,Actions,Still,Slots 7F / 7F · Pattern 0 · Motion 0,1,4000,B,0,0D9A / 1C9A
+characters/B-shogun-angel/1-idle.gif,Actions,Idle,Slots 7F / 81 · Pattern 0 · Motion 4,28,7000,B,1,0D9B / 1C9B
+characters/B-shogun-angel/2-eat.gif,Actions,Eat,Slots 84 / 7F · Pattern 0 · Motion 0,8,4000,B,2,0D9C / 1C9C
+characters/B-shogun-angel/3-sleep.gif,Actions,Sleep,Slots 82 / 83 · Pattern 0 · Motion 0,8,4000,B,3,0D9D / 1C9D
+characters/B-shogun-angel/4-droppings.gif,Actions,Droppings,Slots 89 / 88 · Pattern 3 · Motion 1,6,4000,B,4,0D9E / 1C9E
+characters/B-shogun-angel/5-game.gif,Actions,Game,Slots 7F / 81 · Pattern 1 · Motion 0,8,4000,B,5,0D9F / 1C9F
+characters/B-shogun-angel/6-refuse.gif,Actions,Refuse,Slots 85 / 85 · Pattern 1 · Motion 0,8,4000,B,6,0DA0 / 1CA0
+characters/B-shogun-angel/7-reaction-1.gif,Actions,Reaction 1,Slots 81 / 84 · Pattern 0 · Motion 0,8,4000,B,7,0DA1 / 1CA1
+characters/B-shogun-angel/8-reaction-2.gif,Actions,Reaction 2,Slots 81 / 85 · Pattern 0 · Motion 0,8,4000,B,8,0DA2 / 1CA2
+characters/B-shogun-angel/9-sick.gif,Actions,Sick,Slots 80 / 80 · Pattern 0 · Motion 0,1,4000,B,9,0DA3 / 1CA3
+characters/B-shogun-angel/A-attention-1.gif,Actions,Attention 1,Slots 86 / 87 · Pattern 2 · Motion 0,8,4000,B,A,0DA4 / 1CA4
+characters/B-shogun-angel/B-attention-2.gif,Actions,Attention 2,Slots 7F / 80 · Pattern 0 · Motion 0,8,4000,B,B,0DA5 / 1CA5
+characters/B-shogun-angel/C-ending.gif,Actions,Ending,Slots 80 / 84 · Pattern 0 · Motion 0,8,4000,B,C,0DA6 / 1CA6
+characters/B-shogun-angel/D-candy.gif,Actions,Candy,Slots 81 / 81 · Pattern 0 · Motion 2,1,2000,B,D,0DA7 / 1CA7
+characters/C-lucky-unchi-kun/0-still.gif,Actions,Still,Slots 8A / 8A · Pattern 0 · Motion 0,1,4000,C,0,0DA8 / 1CA8
+characters/C-lucky-unchi-kun/1-idle.gif,Actions,Idle,Slots 8A / 8F · Pattern 0 · Motion 0,8,4000,C,1,0DA9 / 1CA9
+characters/C-lucky-unchi-kun/2-eat.gif,Actions,Eat,Slots 92 / 90 · Pattern 0 · Motion 0,8,4000,C,2,0DAA / 1CAA
+characters/C-lucky-unchi-kun/3-sleep.gif,Actions,Sleep,Slots 8D / 8E · Pattern 0 · Motion 0,8,4000,C,3,0DAB / 1CAB
+characters/C-lucky-unchi-kun/4-droppings.gif,Actions,Droppings,Slots 91 / 8B · Pattern 3 · Motion 1,6,4000,C,4,0DAC / 1CAC
+characters/C-lucky-unchi-kun/5-game.gif,Actions,Game,Slots 8A / 8F · Pattern 0 · Motion 0,8,4000,C,5,0DAD / 1CAD
+characters/C-lucky-unchi-kun/6-refuse.gif,Actions,Refuse,Slots 91 / 91 · Pattern 1 · Motion 0,8,4000,C,6,0DAE / 1CAE
+characters/C-lucky-unchi-kun/7-reaction-1.gif,Actions,Reaction 1,Slots 8F / 8B · Pattern 0 · Motion 0,8,4000,C,7,0DAF / 1CAF
+characters/C-lucky-unchi-kun/8-reaction-2.gif,Actions,Reaction 2,Slots 8F / 8C · Pattern 0 · Motion 0,8,4000,C,8,0DB0 / 1CB0
+characters/C-lucky-unchi-kun/9-sick.gif,Actions,Sick,Slots 8C / 8C · Pattern 1 · Motion 0,8,4000,C,9,0DB1 / 1CB1
+characters/C-lucky-unchi-kun/A-attention-1.gif,Actions,Attention 1,Slots 8F / 92 · Pattern 2 · Motion 0,8,4000,C,A,0DB2 / 1CB2
+characters/C-lucky-unchi-kun/B-attention-2.gif,Actions,Attention 2,Slots 93 / 93 · Pattern 0 · Motion 0,1,4000,C,B,0DB3 / 1CB3
+characters/C-lucky-unchi-kun/C-ending.gif,Actions,Ending,Slots 8A / 8C · Pattern 1 · Motion 0,8,4000,C,C,0DB4 / 1CB4
+characters/C-lucky-unchi-kun/D-candy.gif,Actions,Candy,Slots 91 / 91 · Pattern 0 · Motion 2,1,2000,C,D,0DB5 / 1CB5
+tracks/pattern/00.gif,Patterns,Pattern 0,Demo on Marutchi Angel · 1A / 1D,8,4000,,,0B0A
+tracks/pattern/01.gif,Patterns,Pattern 1,Demo on Marutchi Angel · 1A / 1D,8,4000,,,0B0D
+tracks/pattern/02.gif,Patterns,Pattern 2,Demo on Marutchi Angel · 1A / 1D,8,4000,,,0B10
+tracks/pattern/03.gif,Patterns,Pattern 3,Demo on Marutchi Angel · 1A / 1D,2,6000,,,0B15
+tracks/pattern/04.gif,Patterns,Pattern 4,Demo on Marutchi Angel · 1A / 1D,8,4000,,,0B18
+tracks/pattern/05.gif,Patterns,Pattern 5,Demo on Marutchi Angel · 1A / 1D,8,4000,,,0B1B
+tracks/pattern/06.gif,Patterns,Pattern 6,Demo on Marutchi Angel · 1A / 1D,8,4000,,,0B1B
+tracks/pattern/07.gif,Patterns,Pattern 7,Demo on Marutchi Angel · 1A / 1D,8,4000,,,0B1B
+tracks/pattern/08.gif,Patterns,Pattern 8,Demo on Marutchi Angel · 1A / 1D,8,4000,,,0B1B
+tracks/pattern/09.gif,Patterns,Pattern 9,Demo on Marutchi Angel · 1A / 1D,8,4000,,,0B1B
+tracks/motion/00.gif,Motions,Motion 0,Demo on Marutchi Angel · 1A / 1A,1,4000,,,1000
+tracks/motion/01.gif,Motions,Motion 1,Demo on Marutchi Angel · 1A / 1A,6,4000,,,1003
+tracks/motion/02.gif,Motions,Motion 2,Demo on Marutchi Angel · 1A / 1A,1,2000,,,1010
+tracks/motion/03.gif,Motions,Motion 3,Demo on Marutchi Angel · 1A / 1A,3,2000,,,1013
+tracks/motion/04.gif,Motions,Motion 4,Demo on Marutchi Angel · 1A / 1A,28,7000,,,101A
+tracks/motion/05.gif,Motions,Motion 5,Demo on Marutchi Angel · 1A / 1A,8,2000,,,1023
+tracks/motion/06.gif,Motions,Motion 6,Demo on Marutchi Angel · 1A / 1A,36,15000,,,102C
+tracks/motion/07.gif,Motions,Motion 7,Demo on Marutchi Angel · 1A / 1A,8,3000,,,1037
+tracks/motion/08.gif,Motions,Motion 8,Demo on Marutchi Angel · 1A / 1A,1,4000,,,1040
+tracks/motion/09.gif,Motions,Motion 9,Demo on Marutchi Angel · 1A / 1A,1,4000,,,1040
+tracks/motion/10.gif,Motions,Motion 10,Demo on Marutchi Angel · 1A / 1A,1,4000,,,1040
+tracks/effect/00.gif,Effects,Effect 0,"Hidden tile, no overlay",1,1000,,,0E0E
+tracks/effect/01.gif,Effects,Effect 1,Isolated tile overlay,3,3000,,,0E11
+tracks/effect/02.gif,Effects,Effect 2,Isolated tile overlay,3,3000,,,0E11
+tracks/effect/03.gif,Effects,Effect 3,Isolated tile overlay,2,1000,,,0E1A
+tracks/effect/04.gif,Effects,Effect 4,Isolated tile overlay,1,500,,,0E1F
+tracks/effect/05.gif,Effects,Effect 5,Isolated tile overlay,1,500,,,0E1F
+tracks/effect/06.gif,Effects,Effect 6,Isolated tile overlay,2,1000,,,0E22
+tracks/effect/07.gif,Effects,Effect 7,Isolated tile overlay,2,1000,,,0E27
+tracks/effect/08.gif,Effects,Effect 8,Isolated tile overlay,5,3500,,,0E2C
+tracks/effect/09.gif,Effects,Effect 9,Isolated tile overlay,5,3500,,,0E35
+tracks/effect/10.gif,Effects,Effect 10,Isolated tile overlay,5,3500,,,0E35
+tracks/effect/11.gif,Effects,Effect 11,Isolated tile overlay,4,3500,,,0E3E
+tracks/effect/12.gif,Effects,Effect 12,Isolated tile overlay,2,1250,,,0E41
+scenes/startup.gif,Scenes,Startup,Before clock setup,4,3250,,,01F7
+scenes/hatching.gif,Scenes,Hatching,"Startup, wipe and first idle cycle",26,9100,,,0621
+scenes/food-menu.gif,Scenes,Food menu,Selecting the second option,2,1040,,,0721
+scenes/light-switch.gif,Scenes,Light switch,Selecting the second option,2,990,,,09CE
+scenes/status-pages.gif,Scenes,Status pages,"Age, power, deeds, food and mood",4,2980,,,0831
+scenes/clock-scroll.gif,Scenes,Clock scroll,Clock display and return,38,6440,,,0B49
+scenes/low-battery.gif,Scenes,Low battery,Battery warning,2,1000,,,0BDF
+scenes/screen-wipe.gif,Scenes,Screen wipe,Transition used during evolution,17,3350,,,0933
+scenes/lights-out.gif,Scenes,Lights out,Sleep with the lights on and off,6,3770,,,0427
+scenes/droppings-accumulating.gif,Scenes,Droppings accumulating,All eight display positions,30,9970,,,043D
+scenes/outing-1.gif,Scenes,Outing 1,Special mask 1 of 4,8,6960,,,0DCF
+scenes/outing-2.gif,Scenes,Outing 2,Special mask 2 of 4,8,6070,,,0DCF
+scenes/outing-3.gif,Scenes,Outing 3,Special mask 3 of 4,8,6510,,,0DCF
+scenes/outing-4.gif,Scenes,Outing 4,Special mask 4 of 4,8,6330,,,0DCF
+scenes/game-won.gif,Scenes,Game won,Full five-round game,98,34270,,,064C
+scenes/game-lost.gif,Scenes,Game lost,Full five-round game,234,44470,,,064C
+scenes/repeat-ending.gif,Scenes,Repeat ending,Same saved character twice · ID 8,74,12250,,,0382
+scenes/clock-setup.gif,Scenes,Clock setup,Changing the hour and minutes,6,1830,,,0554
+scenes/lcd-test.gif,Scenes,LCD test,Diagnostic display patterns,4,3650,,,023C
+scenes/door-timeout.gif,Scenes,Door timeout,No tap during the attention window,4,7650,,,0A11
+evolution/stage-0-route-1.gif,Evolution,Stage 0 · Route 1,Ghost Jr → Marutchi Angel,44,13560,,,035A
+evolution/stage-1-route-1.gif,Evolution,Stage 1 · Route 1,Marutchi Angel → Takotchi Angel,47,13560,,,035A
+evolution/stage-1-route-2.gif,Evolution,Stage 1 · Route 2,Marutchi Angel → Tamatchi Angel,45,13560,,,035A
+evolution/stage-2-route-1.gif,Evolution,Stage 2 · Route 1,Tamatchi Angel → Ginjirotchi Angel,49,13600,,,035A
+evolution/stage-2-route-2.gif,Evolution,Stage 2 · Route 2,Tamatchi Angel → Chestnut Angel,49,13600,,,035A
+evolution/stage-3-route-1.gif,Evolution,Stage 3 · Route 1,Takotchi Angel → Chubby Angel,48,13610,,,035A
+evolution/stage-3-route-2.gif,Evolution,Stage 3 · Route 2,Takotchi Angel → Tarakotchi Angel,45,13560,,,035A
+evolution/stage-3-route-3.gif,Evolution,Stage 3 · Route 3,Takotchi Angel → Oyajitchi Angel,50,13550,,,035A
+evolution/stage-4-route-1.gif,Evolution,Stage 4 · Route 1,Chestnut Angel → Twin Angels,50,13610,,,035A
+evolution/stage-6-route-1.gif,Evolution,Stage 6 · Route 1,Chubby Angel → Twin Angels,46,12450,,,035A
+evolution/stage-7-route-1.gif,Evolution,Stage 7 · Route 1,Tarakotchi Angel → Cactus Angel,42,13590,,,035A
+evolution/stage-8-route-1.gif,Evolution,Stage 8 · Route 1,Oyajitchi Angel → Shogun Angel,50,13550,,,035A
+evolution/stage-9-route-1.gif,Evolution,Stage 9 · Route 1,Ghost Jr (alternate) → Lucky Unchi-kun,44,13590,,,035A
+evolution/stage-a-route-1.gif,Evolution,Stage A · Route 1,Ghost Jr → Marutchi Angel,44,13560,,,035A
+evolution/stage-b-route-1.gif,Evolution,Stage B · Route 1,Marutchi Angel → Tamatchi Angel,45,13560,,,035A
+gameplay/1-ghost-jr/meal.gif,Gameplay,Meal,Action 2 · Effect 8,6,4350,1,,08BB
+gameplay/1-ghost-jr/candy.gif,Gameplay,Candy,Action 2 · Effect 10,6,4350,1,,08BB
+gameplay/1-ghost-jr/happy.gif,Gameplay,Happy,Action 7 · Effect 6,5,4160,1,,08BB
+gameplay/1-ghost-jr/upset.gif,Gameplay,Upset,Action 8 · Effect 3,5,4330,1,,08BB
+gameplay/1-ghost-jr/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,10,7210,1,,034E
+gameplay/1-ghost-jr/sleep.gif,Gameplay,Sleep,Sleeping with the animated overlay,4,2540,1,,0474
+gameplay/1-ghost-jr/illness-and-treatment.gif,Gameplay,Illness and treatment,Illness overlay and medicine,8,6200,1,,0C7E
+gameplay/1-ghost-jr/cleaning.gif,Gameplay,Cleaning,Three droppings and the cleaning sweep,40,6360,1,,0B5F
+gameplay/1-ghost-jr/prayer.gif,Gameplay,Prayer,Attention sparkles and response,10,7220,1,,0B1E
+gameplay/1-ghost-jr/door.gif,Gameplay,Door,Door and successful tap,3,6440,1,,0A11
+gameplay/1-ghost-jr/bat-chased-away.gif,Gameplay,Bat chased away,Candy encounter,9,7080,1,,0E9E
+gameplay/1-ghost-jr/bat-steals-candy.gif,Gameplay,Bat steals candy,Candy encounter,10,8100,1,,0E9E
+gameplay/1-ghost-jr/jump.gif,Gameplay,Jump,Opening and first jump,30,5340,1,,064C
+gameplay/1-ghost-jr/late-ending.gif,Gameplay,Late ending,Full ending sequence,71,12570,1,,0382
+gameplay/1-ghost-jr/early-ending.gif,Gameplay,Early ending,Full ending sequence,82,25420,1,,0382
+gameplay/2-marutchi-angel/meal.gif,Gameplay,Meal,Action 2 · Effect 8,6,4360,2,,08BB
+gameplay/2-marutchi-angel/candy.gif,Gameplay,Candy,Action 2 · Effect 10,6,4360,2,,08BB
+gameplay/2-marutchi-angel/happy.gif,Gameplay,Happy,Action 7 · Effect 6,5,4150,2,,08BB
+gameplay/2-marutchi-angel/upset.gif,Gameplay,Upset,Action 8 · Effect 3,5,4330,2,,08BB
+gameplay/2-marutchi-angel/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,10,7270,2,,034E
+gameplay/2-marutchi-angel/sleep.gif,Gameplay,Sleep,Sleeping with the animated overlay,4,2540,2,,0474
+gameplay/2-marutchi-angel/illness-and-treatment.gif,Gameplay,Illness and treatment,Illness overlay and medicine,7,6350,2,,0C7E
+gameplay/2-marutchi-angel/cleaning.gif,Gameplay,Cleaning,Three droppings and the cleaning sweep,41,6820,2,,0B5F
+gameplay/2-marutchi-angel/prayer.gif,Gameplay,Prayer,Attention sparkles and response,14,7660,2,,0B1E
+gameplay/2-marutchi-angel/door.gif,Gameplay,Door,Door and successful tap,8,6530,2,,0A11
+gameplay/2-marutchi-angel/bat-chased-away.gif,Gameplay,Bat chased away,Candy encounter,9,7090,2,,0E9E
+gameplay/2-marutchi-angel/bat-steals-candy.gif,Gameplay,Bat steals candy,Candy encounter,10,8100,2,,0E9E
+gameplay/2-marutchi-angel/jump.gif,Gameplay,Jump,Opening and first jump,30,5340,2,,064C
+gameplay/2-marutchi-angel/late-ending.gif,Gameplay,Late ending,Full ending sequence,75,12630,2,,0382
+gameplay/2-marutchi-angel/early-ending.gif,Gameplay,Early ending,Full ending sequence,83,25640,2,,0382
+gameplay/3-tamatchi-angel/meal.gif,Gameplay,Meal,Action 2 · Effect 8,6,4360,3,,08BB
+gameplay/3-tamatchi-angel/candy.gif,Gameplay,Candy,Action 2 · Effect 10,6,4360,3,,08BB
+gameplay/3-tamatchi-angel/happy.gif,Gameplay,Happy,Action 7 · Effect 6,5,4160,3,,08BB
+gameplay/3-tamatchi-angel/upset.gif,Gameplay,Upset,Action 8 · Effect 3,5,4330,3,,08BB
+gameplay/3-tamatchi-angel/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,10,7210,3,,034E
+gameplay/3-tamatchi-angel/sleep.gif,Gameplay,Sleep,Sleeping with the animated overlay,4,2540,3,,0474
+gameplay/3-tamatchi-angel/illness-and-treatment.gif,Gameplay,Illness and treatment,Illness overlay and medicine,7,6210,3,,0C7E
+gameplay/3-tamatchi-angel/cleaning.gif,Gameplay,Cleaning,Three droppings and the cleaning sweep,40,6360,3,,0B5F
+gameplay/3-tamatchi-angel/prayer.gif,Gameplay,Prayer,Attention sparkles and response,13,7220,3,,0B1E
+gameplay/3-tamatchi-angel/door.gif,Gameplay,Door,Door and successful tap,8,6530,3,,0A11
+gameplay/3-tamatchi-angel/bat-chased-away.gif,Gameplay,Bat chased away,Candy encounter,9,7090,3,,0E9E
+gameplay/3-tamatchi-angel/bat-steals-candy.gif,Gameplay,Bat steals candy,Candy encounter,10,8100,3,,0E9E
+gameplay/3-tamatchi-angel/jump.gif,Gameplay,Jump,Opening and first jump,30,5310,3,,064C
+gameplay/3-tamatchi-angel/late-ending.gif,Gameplay,Late ending,Full ending sequence,75,12630,3,,0382
+gameplay/3-tamatchi-angel/early-ending.gif,Gameplay,Early ending,Full ending sequence,83,25380,3,,0382
+gameplay/4-takotchi-angel/meal.gif,Gameplay,Meal,Action 2 · Effect 8,6,4350,4,,08BB
+gameplay/4-takotchi-angel/candy.gif,Gameplay,Candy,Action 2 · Effect 10,6,4350,4,,08BB
+gameplay/4-takotchi-angel/happy.gif,Gameplay,Happy,Action 7 · Effect 6,5,4160,4,,08BB
+gameplay/4-takotchi-angel/upset.gif,Gameplay,Upset,Action 8 · Effect 3,5,4330,4,,08BB
+gameplay/4-takotchi-angel/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,10,7310,4,,034E
+gameplay/4-takotchi-angel/sleep.gif,Gameplay,Sleep,Sleeping with the animated overlay,4,2540,4,,0474
+gameplay/4-takotchi-angel/illness-and-treatment.gif,Gameplay,Illness and treatment,Illness overlay and medicine,7,6220,4,,0C7E
+gameplay/4-takotchi-angel/cleaning.gif,Gameplay,Cleaning,Three droppings and the cleaning sweep,41,6820,4,,0B5F
+gameplay/4-takotchi-angel/prayer.gif,Gameplay,Prayer,Attention sparkles and response,14,7660,4,,0B1E
+gameplay/4-takotchi-angel/door.gif,Gameplay,Door,Door and successful tap,3,6410,4,,0A11
+gameplay/4-takotchi-angel/bat-chased-away.gif,Gameplay,Bat chased away,Candy encounter,9,7090,4,,0E9E
+gameplay/4-takotchi-angel/bat-steals-candy.gif,Gameplay,Bat steals candy,Candy encounter,10,8100,4,,0E9E
+gameplay/4-takotchi-angel/jump.gif,Gameplay,Jump,Opening and first jump,30,5340,4,,064C
+gameplay/4-takotchi-angel/late-ending.gif,Gameplay,Late ending,Full ending sequence,75,12610,4,,0382
+gameplay/4-takotchi-angel/early-ending.gif,Gameplay,Early ending,Full ending sequence,83,25250,4,,0382
+gameplay/5-twin-angels/meal.gif,Gameplay,Meal,Action 2 · Effect 8,6,4350,5,,08BB
+gameplay/5-twin-angels/candy.gif,Gameplay,Candy,Action 2 · Effect 10,6,4350,5,,08BB
+gameplay/5-twin-angels/happy.gif,Gameplay,Happy,Action 7 · Effect 6,5,4160,5,,08BB
+gameplay/5-twin-angels/upset.gif,Gameplay,Upset,Action 8 · Effect 3,5,4330,5,,08BB
+gameplay/5-twin-angels/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,10,7140,5,,034E
+gameplay/5-twin-angels/sleep.gif,Gameplay,Sleep,Sleeping with the animated overlay,4,2540,5,,0474
+gameplay/5-twin-angels/illness-and-treatment.gif,Gameplay,Illness and treatment,Illness overlay and medicine,7,6220,5,,0C7E
+gameplay/5-twin-angels/cleaning.gif,Gameplay,Cleaning,Three droppings and the cleaning sweep,40,6360,5,,0B5F
+gameplay/5-twin-angels/prayer.gif,Gameplay,Prayer,Attention sparkles and response,13,7220,5,,0B1E
+gameplay/5-twin-angels/door.gif,Gameplay,Door,Door and successful tap,3,6480,5,,0A11
+gameplay/5-twin-angels/bat-chased-away.gif,Gameplay,Bat chased away,Candy encounter,9,7060,5,,0E9E
+gameplay/5-twin-angels/bat-steals-candy.gif,Gameplay,Bat steals candy,Candy encounter,10,8500,5,,0E9E
+gameplay/5-twin-angels/jump.gif,Gameplay,Jump,Opening and first jump,30,5340,5,,064C
+gameplay/5-twin-angels/late-ending.gif,Gameplay,Late ending,Full ending sequence,75,12620,5,,0382
+gameplay/5-twin-angels/early-ending.gif,Gameplay,Early ending,Full ending sequence,82,24330,5,,0382
+gameplay/6-chestnut-angel/meal.gif,Gameplay,Meal,Action 2 · Effect 8,6,4350,6,,08BB
+gameplay/6-chestnut-angel/candy.gif,Gameplay,Candy,Action 2 · Effect 10,6,4350,6,,08BB
+gameplay/6-chestnut-angel/happy.gif,Gameplay,Happy,Action 7 · Effect 6,5,4160,6,,08BB
+gameplay/6-chestnut-angel/upset.gif,Gameplay,Upset,Action 8 · Effect 3,5,4330,6,,08BB
+gameplay/6-chestnut-angel/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,10,7140,6,,034E
+gameplay/6-chestnut-angel/sleep.gif,Gameplay,Sleep,Sleeping with the animated overlay,4,2540,6,,0474
+gameplay/6-chestnut-angel/illness-and-treatment.gif,Gameplay,Illness and treatment,Illness overlay and medicine,7,6320,6,,0C7E
+gameplay/6-chestnut-angel/cleaning.gif,Gameplay,Cleaning,Three droppings and the cleaning sweep,40,6360,6,,0B5F
+gameplay/6-chestnut-angel/prayer.gif,Gameplay,Prayer,Attention sparkles and response,13,7220,6,,0B1E
+gameplay/6-chestnut-angel/door.gif,Gameplay,Door,Door and successful tap,3,6310,6,,0A11
+gameplay/6-chestnut-angel/bat-chased-away.gif,Gameplay,Bat chased away,Candy encounter,9,7080,6,,0E9E
+gameplay/6-chestnut-angel/bat-steals-candy.gif,Gameplay,Bat steals candy,Candy encounter,10,8100,6,,0E9E
+gameplay/6-chestnut-angel/jump.gif,Gameplay,Jump,Opening and first jump,30,5340,6,,064C
+gameplay/6-chestnut-angel/late-ending.gif,Gameplay,Late ending,Full ending sequence,74,12260,6,,0382
+gameplay/6-chestnut-angel/early-ending.gif,Gameplay,Early ending,Full ending sequence,83,25700,6,,0382
+gameplay/7-ginjirotchi-angel/meal.gif,Gameplay,Meal,Action 2 · Effect 8,6,4360,7,,08BB
+gameplay/7-ginjirotchi-angel/candy.gif,Gameplay,Candy,Action 2 · Effect 10,6,4360,7,,08BB
+gameplay/7-ginjirotchi-angel/happy.gif,Gameplay,Happy,Action 7 · Effect 6,5,4170,7,,08BB
+gameplay/7-ginjirotchi-angel/upset.gif,Gameplay,Upset,Action 8 · Effect 3,5,4330,7,,08BB
+gameplay/7-ginjirotchi-angel/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,10,7570,7,,034E
+gameplay/7-ginjirotchi-angel/sleep.gif,Gameplay,Sleep,Sleeping with the animated overlay,4,2540,7,,0474
+gameplay/7-ginjirotchi-angel/illness-and-treatment.gif,Gameplay,Illness and treatment,Illness overlay and medicine,7,6220,7,,0C7E
+gameplay/7-ginjirotchi-angel/cleaning.gif,Gameplay,Cleaning,Three droppings and the cleaning sweep,41,6820,7,,0B5F
+gameplay/7-ginjirotchi-angel/prayer.gif,Gameplay,Prayer,Attention sparkles and response,14,7660,7,,0B1E
+gameplay/7-ginjirotchi-angel/door.gif,Gameplay,Door,Door and successful tap,3,6410,7,,0A11
+gameplay/7-ginjirotchi-angel/bat-chased-away.gif,Gameplay,Bat chased away,Candy encounter,9,7060,7,,0E9E
+gameplay/7-ginjirotchi-angel/bat-steals-candy.gif,Gameplay,Bat steals candy,Candy encounter,10,8440,7,,0E9E
+gameplay/7-ginjirotchi-angel/jump.gif,Gameplay,Jump,Opening and first jump,30,5330,7,,064C
+gameplay/7-ginjirotchi-angel/late-ending.gif,Gameplay,Late ending,Full ending sequence,74,12270,7,,0382
+gameplay/7-ginjirotchi-angel/early-ending.gif,Gameplay,Early ending,Full ending sequence,82,24350,7,,0382
+gameplay/8-chubby-angel/meal.gif,Gameplay,Meal,Action 2 · Effect 8,6,4270,8,,08BB
+gameplay/8-chubby-angel/candy.gif,Gameplay,Candy,Action 2 · Effect 10,6,4270,8,,08BB
+gameplay/8-chubby-angel/happy.gif,Gameplay,Happy,Action 7 · Effect 6,5,4160,8,,08BB
+gameplay/8-chubby-angel/upset.gif,Gameplay,Upset,Action 8 · Effect 3,5,4260,8,,08BB
+gameplay/8-chubby-angel/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,10,7350,8,,034E
+gameplay/8-chubby-angel/sleep.gif,Gameplay,Sleep,Sleeping with the animated overlay,4,2540,8,,0474
+gameplay/8-chubby-angel/illness-and-treatment.gif,Gameplay,Illness and treatment,Illness overlay and medicine,7,6200,8,,0C7E
+gameplay/8-chubby-angel/cleaning.gif,Gameplay,Cleaning,Three droppings and the cleaning sweep,40,6370,8,,0B5F
+gameplay/8-chubby-angel/prayer.gif,Gameplay,Prayer,Attention sparkles and response,13,7220,8,,0B1E
+gameplay/8-chubby-angel/door.gif,Gameplay,Door,Door and successful tap,3,6410,8,,0A11
+gameplay/8-chubby-angel/bat-chased-away.gif,Gameplay,Bat chased away,Candy encounter,9,7560,8,,0E9E
+gameplay/8-chubby-angel/bat-steals-candy.gif,Gameplay,Bat steals candy,Candy encounter,10,8590,8,,0E9E
+gameplay/8-chubby-angel/jump.gif,Gameplay,Jump,Opening and first jump,30,5330,8,,064C
+gameplay/8-chubby-angel/late-ending.gif,Gameplay,Late ending,Full ending sequence,74,12270,8,,0382
+gameplay/8-chubby-angel/early-ending.gif,Gameplay,Early ending,Full ending sequence,83,25390,8,,0382
+gameplay/9-tarakotchi-angel/meal.gif,Gameplay,Meal,Action 2 · Effect 8,6,4350,9,,08BB
+gameplay/9-tarakotchi-angel/candy.gif,Gameplay,Candy,Action 2 · Effect 10,6,4350,9,,08BB
+gameplay/9-tarakotchi-angel/happy.gif,Gameplay,Happy,Action 7 · Effect 6,5,4140,9,,08BB
+gameplay/9-tarakotchi-angel/upset.gif,Gameplay,Upset,Action 8 · Effect 3,5,4330,9,,08BB
+gameplay/9-tarakotchi-angel/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,10,7210,9,,034E
+gameplay/9-tarakotchi-angel/sleep.gif,Gameplay,Sleep,Sleeping with the animated overlay,4,2540,9,,0474
+gameplay/9-tarakotchi-angel/illness-and-treatment.gif,Gameplay,Illness and treatment,Illness overlay and medicine,7,6290,9,,0C7E
+gameplay/9-tarakotchi-angel/cleaning.gif,Gameplay,Cleaning,Three droppings and the cleaning sweep,41,6770,9,,0B5F
+gameplay/9-tarakotchi-angel/prayer.gif,Gameplay,Prayer,Attention sparkles and response,14,7630,9,,0B1E
+gameplay/9-tarakotchi-angel/door.gif,Gameplay,Door,Door and successful tap,8,6410,9,,0A11
+gameplay/9-tarakotchi-angel/bat-chased-away.gif,Gameplay,Bat chased away,Candy encounter,9,7080,9,,0E9E
+gameplay/9-tarakotchi-angel/bat-steals-candy.gif,Gameplay,Bat steals candy,Candy encounter,10,8100,9,,0E9E
+gameplay/9-tarakotchi-angel/jump.gif,Gameplay,Jump,Opening and first jump,30,5310,9,,064C
+gameplay/9-tarakotchi-angel/late-ending.gif,Gameplay,Late ending,Full ending sequence,74,12260,9,,0382
+gameplay/9-tarakotchi-angel/early-ending.gif,Gameplay,Early ending,Full ending sequence,83,25370,9,,0382
+gameplay/A-oyajitchi-angel/meal.gif,Gameplay,Meal,Action 2 · Effect 8,6,4360,A,,08BB
+gameplay/A-oyajitchi-angel/candy.gif,Gameplay,Candy,Action 2 · Effect 10,6,4360,A,,08BB
+gameplay/A-oyajitchi-angel/happy.gif,Gameplay,Happy,Action 7 · Effect 6,5,4170,A,,08BB
+gameplay/A-oyajitchi-angel/upset.gif,Gameplay,Upset,Action 8 · Effect 3,5,4330,A,,08BB
+gameplay/A-oyajitchi-angel/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,10,7110,A,,034E
+gameplay/A-oyajitchi-angel/sleep.gif,Gameplay,Sleep,Sleeping with the animated overlay,4,2540,A,,0474
+gameplay/A-oyajitchi-angel/illness-and-treatment.gif,Gameplay,Illness and treatment,Illness overlay and medicine,7,6220,A,,0C7E
+gameplay/A-oyajitchi-angel/cleaning.gif,Gameplay,Cleaning,Three droppings and the cleaning sweep,41,6790,A,,0B5F
+gameplay/A-oyajitchi-angel/prayer.gif,Gameplay,Prayer,Attention sparkles and response,14,7620,A,,0B1E
+gameplay/A-oyajitchi-angel/door.gif,Gameplay,Door,Door and successful tap,3,6470,A,,0A11
+gameplay/A-oyajitchi-angel/bat-chased-away.gif,Gameplay,Bat chased away,Candy encounter,9,7060,A,,0E9E
+gameplay/A-oyajitchi-angel/bat-steals-candy.gif,Gameplay,Bat steals candy,Candy encounter,10,8500,A,,0E9E
+gameplay/A-oyajitchi-angel/jump.gif,Gameplay,Jump,Opening and first jump,30,5350,A,,064C
+gameplay/A-oyajitchi-angel/late-ending.gif,Gameplay,Late ending,Full ending sequence,75,12610,A,,0382
+gameplay/A-oyajitchi-angel/early-ending.gif,Gameplay,Early ending,Full ending sequence,82,24300,A,,0382
+gameplay/B-shogun-angel/meal.gif,Gameplay,Meal,Action 2 · Effect 8,6,4350,B,,08BB
+gameplay/B-shogun-angel/candy.gif,Gameplay,Candy,Action 2 · Effect 10,6,4350,B,,08BB
+gameplay/B-shogun-angel/happy.gif,Gameplay,Happy,Action 7 · Effect 6,5,4160,B,,08BB
+gameplay/B-shogun-angel/upset.gif,Gameplay,Upset,Action 8 · Effect 3,5,4330,B,,08BB
+gameplay/B-shogun-angel/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,10,7140,B,,034E
+gameplay/B-shogun-angel/sleep.gif,Gameplay,Sleep,Sleeping with the animated overlay,4,2540,B,,0474
+gameplay/B-shogun-angel/illness-and-treatment.gif,Gameplay,Illness and treatment,Illness overlay and medicine,7,6350,B,,0C7E
+gameplay/B-shogun-angel/cleaning.gif,Gameplay,Cleaning,Three droppings and the cleaning sweep,40,6360,B,,0B5F
+gameplay/B-shogun-angel/prayer.gif,Gameplay,Prayer,Attention sparkles and response,13,7220,B,,0B1E
+gameplay/B-shogun-angel/door.gif,Gameplay,Door,Door and successful tap,8,6530,B,,0A11
+gameplay/B-shogun-angel/bat-chased-away.gif,Gameplay,Bat chased away,Candy encounter,9,7090,B,,0E9E
+gameplay/B-shogun-angel/bat-steals-candy.gif,Gameplay,Bat steals candy,Candy encounter,10,8100,B,,0E9E
+gameplay/B-shogun-angel/jump.gif,Gameplay,Jump,Opening and first jump,30,5340,B,,064C
+gameplay/B-shogun-angel/late-ending.gif,Gameplay,Late ending,Full ending sequence,75,12630,B,,0382
+gameplay/B-shogun-angel/early-ending.gif,Gameplay,Early ending,Full ending sequence,83,25670,B,,0382
+gameplay/C-lucky-unchi-kun/meal.gif,Gameplay,Meal,Action 2 · Effect 8,6,4350,C,,08BB
+gameplay/C-lucky-unchi-kun/candy.gif,Gameplay,Candy,Action 2 · Effect 10,6,4350,C,,08BB
+gameplay/C-lucky-unchi-kun/happy.gif,Gameplay,Happy,Action 7 · Effect 6,5,4150,C,,08BB
+gameplay/C-lucky-unchi-kun/upset.gif,Gameplay,Upset,Action 8 · Effect 3,5,4330,C,,08BB
+gameplay/C-lucky-unchi-kun/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,10,7170,C,,034E
+gameplay/C-lucky-unchi-kun/sleep.gif,Gameplay,Sleep,Sleeping with the animated overlay,4,2550,C,,0474
+gameplay/C-lucky-unchi-kun/illness-and-treatment.gif,Gameplay,Illness and treatment,Illness overlay and medicine,8,6210,C,,0C7E
+gameplay/C-lucky-unchi-kun/cleaning.gif,Gameplay,Cleaning,Three droppings and the cleaning sweep,41,6820,C,,0B5F
+gameplay/C-lucky-unchi-kun/prayer.gif,Gameplay,Prayer,Attention sparkles and response,13,7230,C,,0B1E
+gameplay/C-lucky-unchi-kun/door.gif,Gameplay,Door,Door and successful tap,3,6420,C,,0A11
+gameplay/C-lucky-unchi-kun/bat-chased-away.gif,Gameplay,Bat chased away,Candy encounter,9,7090,C,,0E9E
+gameplay/C-lucky-unchi-kun/bat-steals-candy.gif,Gameplay,Bat steals candy,Candy encounter,10,8130,C,,0E9E
+gameplay/C-lucky-unchi-kun/jump.gif,Gameplay,Jump,Opening and first jump,30,5350,C,,064C
+gameplay/C-lucky-unchi-kun/late-ending.gif,Gameplay,Late ending,Full ending sequence,74,12260,C,,0382
+gameplay/C-lucky-unchi-kun/early-ending.gif,Gameplay,Early ending,Full ending sequence,82,25420,C,,0382
+gameplay/D-cactus-angel/meal.gif,Gameplay,Meal,Action 2 · Effect 8,6,4440,D,,08BB
+gameplay/D-cactus-angel/candy.gif,Gameplay,Candy,Action 2 · Effect 10,6,4440,D,,08BB
+gameplay/D-cactus-angel/happy.gif,Gameplay,Happy,Action 7 · Effect 6,5,4230,D,,08BB
+gameplay/D-cactus-angel/upset.gif,Gameplay,Upset,Action 8 · Effect 3,5,4420,D,,08BB
+gameplay/D-cactus-angel/droppings.gif,Gameplay,Droppings,Action 4 · Effect 2,9,7320,D,,034E
+gameplay/D-cactus-angel/sleep.gif,Gameplay,Sleep,Sleeping with the animated overlay,4,2550,D,,0474
+gameplay/D-cactus-angel/illness-and-treatment.gif,Gameplay,Illness and treatment,Illness overlay and medicine,8,6240,D,,0C7E
+gameplay/D-cactus-angel/cleaning.gif,Gameplay,Cleaning,Three droppings and the cleaning sweep,41,6750,D,,0B5F
+gameplay/D-cactus-angel/prayer.gif,Gameplay,Prayer,Attention sparkles and response,14,7650,D,,0B1E
+gameplay/D-cactus-angel/door.gif,Gameplay,Door,Door and successful tap,8,6550,D,,0A11
+gameplay/D-cactus-angel/bat-chased-away.gif,Gameplay,Bat chased away,Candy encounter,9,7090,D,,0E9E
+gameplay/D-cactus-angel/bat-steals-candy.gif,Gameplay,Bat steals candy,Candy encounter,10,8120,D,,0E9E
+gameplay/D-cactus-angel/jump.gif,Gameplay,Jump,Opening and first jump,30,5360,D,,064C
+gameplay/D-cactus-angel/late-ending.gif,Gameplay,Late ending,Full ending sequence,75,12550,D,,0382
+gameplay/D-cactus-angel/early-ending.gif,Gameplay,Early ending,Full ending sequence,83,25580,D,,0382

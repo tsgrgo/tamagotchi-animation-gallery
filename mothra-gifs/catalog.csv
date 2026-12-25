@@ -1,0 +1,524 @@
+﻿path,group,name,detail,frames,ms,character,action,source
+actions/1-baby-mothra/0-walk.gif,Actions,Walk,All 32 positions and turns,32,16000,1,0,0A31 / 1F00
+actions/1-baby-mothra/1-idle.gif,Actions,Idle,Poses 0 and 1,2,1000,1,1,1110 / 1124 / 112D
+actions/1-baby-mothra/2-celebrate.gif,Actions,Celebrate,Poses 1 and 2,2,1000,1,2,1111 / 112D / 1135
+actions/1-baby-mothra/3-eat.gif,Actions,Eat,Poses 3 and 4,2,1000,1,3,1113 / 1143 / 112D
+actions/1-baby-mothra/4-sleep.gif,Actions,Sleep,Poses 5 and 6,2,2000,1,4,1115 / 1150 / 1159
+actions/1-baby-mothra/5-refuse.gif,Actions,Refuse,Pose 7 and its reflection,2,1000,1,5,1117 / 1163 / 12EB
+actions/1-baby-mothra/6-upset.gif,Actions,Upset,Poses 8 and 9,2,1000,1,6,1118 / 117F / 116D
+actions/1-baby-mothra/7-sick.gif,Actions,Sick,Poses A and B,2,1000,1,7,111A / 117F / 1188
+poses/1-baby-mothra/0-idle.gif,Poses,Idle,Drawing routine 1124,1,500,1,0,1110 / 1124
+poses/1-baby-mothra/1-step.gif,Poses,Step,Drawing routine 112D,1,500,1,1,1111 / 112D
+poses/1-baby-mothra/2-celebrate.gif,Poses,Celebrate,Drawing routine 1135,1,500,1,2,1112 / 1135
+poses/1-baby-mothra/3-bite.gif,Poses,Bite,Drawing routine 1143,1,500,1,3,1113 / 1143
+poses/1-baby-mothra/4-chew.gif,Poses,Chew,Drawing routine 112D,1,500,1,4,1114 / 112D
+poses/1-baby-mothra/5-sleep-a.gif,Poses,Sleep A,Drawing routine 1150,1,500,1,5,1115 / 1150
+poses/1-baby-mothra/6-sleep-b.gif,Poses,Sleep B,Drawing routine 1159,1,500,1,6,1116 / 1159
+poses/1-baby-mothra/7-refuse.gif,Poses,Refuse,Drawing routine 1163,1,500,1,7,1117 / 1163
+poses/1-baby-mothra/8-upset-a.gif,Poses,Upset A,Drawing routine 117F,1,500,1,8,1118 / 117F
+poses/1-baby-mothra/9-upset-b.gif,Poses,Upset B,Drawing routine 116D,1,500,1,9,1119 / 116D
+poses/1-baby-mothra/A-sick-a.gif,Poses,Sick A,Drawing routine 117F,1,500,1,A,111A / 117F
+poses/1-baby-mothra/B-sick-b.gif,Poses,Sick B,Drawing routine 1188,1,500,1,B,111B / 1188
+poses/1-baby-mothra/C-skull-alert.gif,Poses,Skull alert,Drawing routine 117F,1,500,1,C,111C / 117F
+poses/1-baby-mothra/D-pose-d.gif,Poses,Pose D,Drawing routine 1135,1,500,1,D,111D / 1135
+poses/1-baby-mothra/E-pose-e.gif,Poses,Pose E,Drawing routine 1135,1,500,1,E,111E / 1135
+poses/1-baby-mothra/F-turn.gif,Poses,Turn,Drawing routine 1135,1,500,1,F,111F / 1135
+actions/2-mothra-larva/0-walk.gif,Actions,Walk,All 32 positions and turns,32,16000,2,0,0A31 / 1F00
+actions/2-mothra-larva/1-idle.gif,Actions,Idle,Poses 0 and 1,2,1000,2,1,1300 / 1314 / 1320
+actions/2-mothra-larva/2-celebrate.gif,Actions,Celebrate,Poses 1 and 2,2,1000,2,2,1301 / 1320 / 132C
+actions/2-mothra-larva/3-eat.gif,Actions,Eat,Poses 3 and 4,2,1000,2,3,1303 / 133C / 1320
+actions/2-mothra-larva/4-sleep.gif,Actions,Sleep,Poses 5 and 6,2,2000,2,4,1305 / 134F / 135C
+actions/2-mothra-larva/5-refuse.gif,Actions,Refuse,Pose 7 and its reflection,2,1000,2,5,1307 / 1369 / 12EB
+actions/2-mothra-larva/6-upset.gif,Actions,Upset,Poses 8 and 9,2,1000,2,6,1308 / 1369 / 1377
+actions/2-mothra-larva/7-sick.gif,Actions,Sick,Poses A and B,2,1000,2,7,130A / 1389 / 1395
+poses/2-mothra-larva/0-idle.gif,Poses,Idle,Drawing routine 1314,1,500,2,0,1300 / 1314
+poses/2-mothra-larva/1-step.gif,Poses,Step,Drawing routine 1320,1,500,2,1,1301 / 1320
+poses/2-mothra-larva/2-celebrate.gif,Poses,Celebrate,Drawing routine 132C,1,500,2,2,1302 / 132C
+poses/2-mothra-larva/3-bite.gif,Poses,Bite,Drawing routine 133C,1,500,2,3,1303 / 133C
+poses/2-mothra-larva/4-chew.gif,Poses,Chew,Drawing routine 1320,1,500,2,4,1304 / 1320
+poses/2-mothra-larva/5-sleep-a.gif,Poses,Sleep A,Drawing routine 134F,1,500,2,5,1305 / 134F
+poses/2-mothra-larva/6-sleep-b.gif,Poses,Sleep B,Drawing routine 135C,1,500,2,6,1306 / 135C
+poses/2-mothra-larva/7-refuse.gif,Poses,Refuse,Drawing routine 1369,1,500,2,7,1307 / 1369
+poses/2-mothra-larva/8-upset-a.gif,Poses,Upset A,Drawing routine 1369,1,500,2,8,1308 / 1369
+poses/2-mothra-larva/9-upset-b.gif,Poses,Upset B,Drawing routine 1377,1,500,2,9,1309 / 1377
+poses/2-mothra-larva/A-sick-a.gif,Poses,Sick A,Drawing routine 1389,1,500,2,A,130A / 1389
+poses/2-mothra-larva/B-sick-b.gif,Poses,Sick B,Drawing routine 1395,1,500,2,B,130B / 1395
+poses/2-mothra-larva/C-skull-alert.gif,Poses,Skull alert,Drawing routine 1389,1,500,2,C,130C / 1389
+poses/2-mothra-larva/D-pose-d.gif,Poses,Pose D,Drawing routine 132C,1,500,2,D,130D / 132C
+poses/2-mothra-larva/E-pose-e.gif,Poses,Pose E,Drawing routine 132C,1,500,2,E,130E / 132C
+poses/2-mothra-larva/F-turn.gif,Poses,Turn,Drawing routine 132C,1,500,2,F,130F / 132C
+actions/3-mothra-grub/0-walk.gif,Actions,Walk,All 32 positions and turns,32,16000,3,0,0A31 / 1F00
+actions/3-mothra-grub/1-idle.gif,Actions,Idle,Poses 0 and 1,2,1000,3,1,1400 / 1414 / 1425
+actions/3-mothra-grub/2-celebrate.gif,Actions,Celebrate,Poses 1 and 2,2,1000,3,2,1401 / 1425 / 1435
+actions/3-mothra-grub/3-eat.gif,Actions,Eat,Poses 3 and 4,2,1000,3,3,1403 / 144E / 1425
+actions/3-mothra-grub/4-sleep.gif,Actions,Sleep,Poses 5 and 6,2,2000,3,4,1405 / 146A / 147E
+actions/3-mothra-grub/5-refuse.gif,Actions,Refuse,Pose 7 and its reflection,2,1000,3,5,1407 / 1497 / 12EB
+actions/3-mothra-grub/6-upset.gif,Actions,Upset,Poses 8 and 9,2,1000,3,6,1408 / 1497 / 14A6
+actions/3-mothra-grub/7-sick.gif,Actions,Sick,Poses A and B,2,1000,3,7,140A / 14BD / 14CD
+poses/3-mothra-grub/0-idle.gif,Poses,Idle,Drawing routine 1414,1,500,3,0,1400 / 1414
+poses/3-mothra-grub/1-step.gif,Poses,Step,Drawing routine 1425,1,500,3,1,1401 / 1425
+poses/3-mothra-grub/2-celebrate.gif,Poses,Celebrate,Drawing routine 1435,1,500,3,2,1402 / 1435
+poses/3-mothra-grub/3-bite.gif,Poses,Bite,Drawing routine 144E,1,500,3,3,1403 / 144E
+poses/3-mothra-grub/4-chew.gif,Poses,Chew,Drawing routine 1425,1,500,3,4,1404 / 1425
+poses/3-mothra-grub/5-sleep-a.gif,Poses,Sleep A,Drawing routine 146A,1,500,3,5,1405 / 146A
+poses/3-mothra-grub/6-sleep-b.gif,Poses,Sleep B,Drawing routine 147E,1,500,3,6,1406 / 147E
+poses/3-mothra-grub/7-refuse.gif,Poses,Refuse,Drawing routine 1497,1,500,3,7,1407 / 1497
+poses/3-mothra-grub/8-upset-a.gif,Poses,Upset A,Drawing routine 1497,1,500,3,8,1408 / 1497
+poses/3-mothra-grub/9-upset-b.gif,Poses,Upset B,Drawing routine 14A6,1,500,3,9,1409 / 14A6
+poses/3-mothra-grub/A-sick-a.gif,Poses,Sick A,Drawing routine 14BD,1,500,3,A,140A / 14BD
+poses/3-mothra-grub/B-sick-b.gif,Poses,Sick B,Drawing routine 14CD,1,500,3,B,140B / 14CD
+poses/3-mothra-grub/C-skull-alert.gif,Poses,Skull alert,Drawing routine 14BD,1,500,3,C,140C / 14BD
+poses/3-mothra-grub/D-pose-d.gif,Poses,Pose D,Drawing routine 1435,1,500,3,D,140D / 1435
+poses/3-mothra-grub/E-pose-e.gif,Poses,Pose E,Drawing routine 1435,1,500,3,E,140E / 1435
+poses/3-mothra-grub/F-turn.gif,Poses,Turn,Drawing routine 1435,1,500,3,F,140F / 1435
+actions/4-battra-grub/0-walk.gif,Actions,Walk,All 32 positions and turns,32,16000,4,0,0A31 / 1F00
+actions/4-battra-grub/1-idle.gif,Actions,Idle,Poses 0 and 1,2,1000,4,1,1500 / 1513 / 1564
+actions/4-battra-grub/2-celebrate.gif,Actions,Celebrate,Poses 1 and 2,2,1000,4,2,1501 / 1564 / 152E
+actions/4-battra-grub/3-eat.gif,Actions,Eat,Poses 3 and 4,2,1000,4,3,1503 / 1548 / 1564
+actions/4-battra-grub/4-sleep.gif,Actions,Sleep,Poses 5 and 6,2,2000,4,4,1505 / 157E / 1595
+actions/4-battra-grub/5-refuse.gif,Actions,Refuse,Pose 7 and its reflection,2,1000,4,5,1507 / 15AB / 12EB
+actions/4-battra-grub/6-upset.gif,Actions,Upset,Poses 8 and 9,2,1000,4,6,1508 / 15E1 / 15C4
+actions/4-battra-grub/7-sick.gif,Actions,Sick,Poses A and B,2,1000,4,7,150A / 15E1 / 15F9
+poses/4-battra-grub/0-idle.gif,Poses,Idle,Drawing routine 1513,1,500,4,0,1500 / 1513
+poses/4-battra-grub/1-step.gif,Poses,Step,Drawing routine 1564,1,500,4,1,1501 / 1564
+poses/4-battra-grub/2-celebrate.gif,Poses,Celebrate,Drawing routine 152E,1,500,4,2,1502 / 152E
+poses/4-battra-grub/3-bite.gif,Poses,Bite,Drawing routine 1548,1,500,4,3,1503 / 1548
+poses/4-battra-grub/4-chew.gif,Poses,Chew,Drawing routine 1564,1,500,4,4,1504 / 1564
+poses/4-battra-grub/5-sleep-a.gif,Poses,Sleep A,Drawing routine 157E,1,500,4,5,1505 / 157E
+poses/4-battra-grub/6-sleep-b.gif,Poses,Sleep B,Drawing routine 1595,1,500,4,6,1506 / 1595
+poses/4-battra-grub/7-refuse.gif,Poses,Refuse,Drawing routine 15AB,1,500,4,7,1507 / 15AB
+poses/4-battra-grub/8-upset-a.gif,Poses,Upset A,Drawing routine 15E1,1,500,4,8,1508 / 15E1
+poses/4-battra-grub/9-upset-b.gif,Poses,Upset B,Drawing routine 15C4,1,500,4,9,1509 / 15C4
+poses/4-battra-grub/A-sick-a.gif,Poses,Sick A,Drawing routine 15E1,1,500,4,A,150A / 15E1
+poses/4-battra-grub/B-sick-b.gif,Poses,Sick B,Drawing routine 15F9,1,500,4,B,150B / 15F9
+poses/4-battra-grub/C-skull-alert.gif,Poses,Skull alert,Drawing routine 15E1,1,500,4,C,150C / 15E1
+poses/4-battra-grub/D-pose-d.gif,Poses,Pose D,Drawing routine 152E,1,500,4,D,150D / 152E
+poses/4-battra-grub/E-pose-e.gif,Poses,Pose E,Drawing routine 152E,1,500,4,E,150E / 152E
+poses/4-battra-grub/F-turn.gif,Poses,Turn,Drawing routine 152E,1,500,4,F,150F / 152E
+actions/7-mothra-leo/0-walk.gif,Actions,Walk,All 32 positions and turns,32,16000,7,0,0A31 / 1F00
+actions/7-mothra-leo/1-idle.gif,Actions,Idle,Poses 0 and 1,2,1000,7,1,1600 / 1613 / 1634
+actions/7-mothra-leo/2-celebrate.gif,Actions,Celebrate,Poses 1 and 2,2,1000,7,2,1601 / 1634 / 164C
+actions/7-mothra-leo/3-eat.gif,Actions,Eat,Poses 3 and 4,2,1000,7,3,1603 / 166C / 1634
+actions/7-mothra-leo/4-sleep.gif,Actions,Sleep,Poses 5 and 6,2,2000,7,4,1605 / 168C / 16A1
+actions/7-mothra-leo/5-refuse.gif,Actions,Refuse,Pose 7 and its reflection,2,1000,7,5,1607 / 16BB / 12EB
+actions/7-mothra-leo/6-upset.gif,Actions,Upset,Poses 8 and 9,2,1000,7,6,1608 / 16BB / 16D6
+actions/7-mothra-leo/7-sick.gif,Actions,Sick,Poses A and B,2,1000,7,7,160A / 16F4 / 16F6
+poses/7-mothra-leo/0-idle.gif,Poses,Idle,Drawing routine 1613,1,500,7,0,1600 / 1613
+poses/7-mothra-leo/1-step.gif,Poses,Step,Drawing routine 1634,1,500,7,1,1601 / 1634
+poses/7-mothra-leo/2-celebrate.gif,Poses,Celebrate,Drawing routine 164C,1,500,7,2,1602 / 164C
+poses/7-mothra-leo/3-bite.gif,Poses,Bite,Drawing routine 166C,1,500,7,3,1603 / 166C
+poses/7-mothra-leo/4-chew.gif,Poses,Chew,Drawing routine 1634,1,500,7,4,1604 / 1634
+poses/7-mothra-leo/5-sleep-a.gif,Poses,Sleep A,Drawing routine 168C,1,500,7,5,1605 / 168C
+poses/7-mothra-leo/6-sleep-b.gif,Poses,Sleep B,Drawing routine 16A1,1,500,7,6,1606 / 16A1
+poses/7-mothra-leo/7-refuse.gif,Poses,Refuse,Drawing routine 16BB,1,500,7,7,1607 / 16BB
+poses/7-mothra-leo/8-upset-a.gif,Poses,Upset A,Drawing routine 16BB,1,500,7,8,1608 / 16BB
+poses/7-mothra-leo/9-upset-b.gif,Poses,Upset B,Drawing routine 16D6,1,500,7,9,1609 / 16D6
+poses/7-mothra-leo/A-sick-a.gif,Poses,Sick A,Drawing routine 16F4,1,500,7,A,160A / 16F4
+poses/7-mothra-leo/B-sick-b.gif,Poses,Sick B,Drawing routine 16F6,1,500,7,B,160B / 16F6
+poses/7-mothra-leo/C-skull-alert.gif,Poses,Skull alert,Drawing routine 16F4,1,500,7,C,160C / 16F4
+poses/7-mothra-leo/D-pose-d.gif,Poses,Pose D,Drawing routine 164C,1,500,7,D,160D / 164C
+poses/7-mothra-leo/E-pose-e.gif,Poses,Pose E,Drawing routine 164C,1,500,7,E,160E / 164C
+poses/7-mothra-leo/F-turn.gif,Poses,Turn,Drawing routine 164C,1,500,7,F,160F / 164C
+actions/8-fairy/0-walk.gif,Actions,Walk,All 32 positions and turns,32,16000,8,0,0A31 / 1F00
+actions/8-fairy/1-idle.gif,Actions,Idle,Poses 0 and 1,2,1000,8,1,1700 / 1713 / 176E
+actions/8-fairy/2-celebrate.gif,Actions,Celebrate,Poses 1 and 2,2,1000,8,2,1701 / 176E / 1730
+actions/8-fairy/3-eat.gif,Actions,Eat,Poses 3 and 4,2,1000,8,3,1703 / 174F / 176E
+actions/8-fairy/4-sleep.gif,Actions,Sleep,Poses 5 and 6,2,2000,8,4,1705 / 1787 / 1798
+actions/8-fairy/5-refuse.gif,Actions,Refuse,Pose 7 and its reflection,2,1000,8,5,1707 / 17AB / 12EB
+actions/8-fairy/6-upset.gif,Actions,Upset,Poses 8 and 9,2,1000,8,6,1708 / 17AB / 17C9
+actions/8-fairy/7-sick.gif,Actions,Sick,Poses A and B,2,1000,8,7,170A / 17E3 / 17F7
+poses/8-fairy/0-idle.gif,Poses,Idle,Drawing routine 1713,1,500,8,0,1700 / 1713
+poses/8-fairy/1-step.gif,Poses,Step,Drawing routine 176E,1,500,8,1,1701 / 176E
+poses/8-fairy/2-celebrate.gif,Poses,Celebrate,Drawing routine 1730,1,500,8,2,1702 / 1730
+poses/8-fairy/3-bite.gif,Poses,Bite,Drawing routine 174F,1,500,8,3,1703 / 174F
+poses/8-fairy/4-chew.gif,Poses,Chew,Drawing routine 176E,1,500,8,4,1704 / 176E
+poses/8-fairy/5-sleep-a.gif,Poses,Sleep A,Drawing routine 1787,1,500,8,5,1705 / 1787
+poses/8-fairy/6-sleep-b.gif,Poses,Sleep B,Drawing routine 1798,1,500,8,6,1706 / 1798
+poses/8-fairy/7-refuse.gif,Poses,Refuse,Drawing routine 17AB,1,500,8,7,1707 / 17AB
+poses/8-fairy/8-upset-a.gif,Poses,Upset A,Drawing routine 17AB,1,500,8,8,1708 / 17AB
+poses/8-fairy/9-upset-b.gif,Poses,Upset B,Drawing routine 17C9,1,500,8,9,1709 / 17C9
+poses/8-fairy/A-sick-a.gif,Poses,Sick A,Drawing routine 17E3,1,500,8,A,170A / 17E3
+poses/8-fairy/B-sick-b.gif,Poses,Sick B,Drawing routine 17F7,1,500,8,B,170B / 17F7
+poses/8-fairy/C-skull-alert.gif,Poses,Skull alert,Drawing routine 17E3,1,500,8,C,170C / 17E3
+poses/8-fairy/D-pose-d.gif,Poses,Pose D,Drawing routine 1730,1,500,8,D,170D / 1730
+poses/8-fairy/E-pose-e.gif,Poses,Pose E,Drawing routine 1730,1,500,8,E,170E / 1730
+poses/8-fairy/F-turn.gif,Poses,Turn,Drawing routine 1730,1,500,8,F,170F / 1730
+actions/9-battra/0-walk.gif,Actions,Walk,All 32 positions and turns,32,16000,9,0,0A31 / 1F00
+actions/9-battra/1-idle.gif,Actions,Idle,Poses 0 and 1,2,1000,9,1,1800 / 1814 / 1834
+actions/9-battra/2-celebrate.gif,Actions,Celebrate,Poses 1 and 2,2,1000,9,2,1801 / 1834 / 184F
+actions/9-battra/3-eat.gif,Actions,Eat,Poses 3 and 4,2,1000,9,3,1803 / 186F / 1834
+actions/9-battra/4-sleep.gif,Actions,Sleep,Poses 5 and 6,2,2000,9,4,1805 / 188E / 18A1
+actions/9-battra/5-refuse.gif,Actions,Refuse,Pose 7 and its reflection,2,1000,9,5,1807 / 18B5 / 12EB
+actions/9-battra/6-upset.gif,Actions,Upset,Poses 8 and 9,2,1000,9,6,1808 / 18B5 / 18D5
+actions/9-battra/7-sick.gif,Actions,Sick,Poses A and B,2,1000,9,7,180A / 18F5 / 18F7
+poses/9-battra/0-idle.gif,Poses,Idle,Drawing routine 1814,1,500,9,0,1800 / 1814
+poses/9-battra/1-step.gif,Poses,Step,Drawing routine 1834,1,500,9,1,1801 / 1834
+poses/9-battra/2-celebrate.gif,Poses,Celebrate,Drawing routine 184F,1,500,9,2,1802 / 184F
+poses/9-battra/3-bite.gif,Poses,Bite,Drawing routine 186F,1,500,9,3,1803 / 186F
+poses/9-battra/4-chew.gif,Poses,Chew,Drawing routine 1834,1,500,9,4,1804 / 1834
+poses/9-battra/5-sleep-a.gif,Poses,Sleep A,Drawing routine 188E,1,500,9,5,1805 / 188E
+poses/9-battra/6-sleep-b.gif,Poses,Sleep B,Drawing routine 18A1,1,500,9,6,1806 / 18A1
+poses/9-battra/7-refuse.gif,Poses,Refuse,Drawing routine 18B5,1,500,9,7,1807 / 18B5
+poses/9-battra/8-upset-a.gif,Poses,Upset A,Drawing routine 18B5,1,500,9,8,1808 / 18B5
+poses/9-battra/9-upset-b.gif,Poses,Upset B,Drawing routine 18D5,1,500,9,9,1809 / 18D5
+poses/9-battra/A-sick-a.gif,Poses,Sick A,Drawing routine 18F5,1,500,9,A,180A / 18F5
+poses/9-battra/B-sick-b.gif,Poses,Sick B,Drawing routine 18F7,1,500,9,B,180B / 18F7
+poses/9-battra/C-skull-alert.gif,Poses,Skull alert,Drawing routine 18F5,1,500,9,C,180C / 18F5
+poses/9-battra/D-pose-d.gif,Poses,Pose D,Drawing routine 184F,1,500,9,D,180D / 184F
+poses/9-battra/E-pose-e.gif,Poses,Pose E,Drawing routine 184F,1,500,9,E,180E / 184F
+poses/9-battra/F-turn.gif,Poses,Turn,Drawing routine 18D5,1,500,9,F,180F / 18D5
+actions/A-mayura/0-walk.gif,Actions,Walk,All 32 positions and turns,32,16000,A,0,0A31 / 1F00
+actions/A-mayura/1-idle.gif,Actions,Idle,Poses 0 and 1,2,1000,A,1,1900 / 1964 / 1913
+actions/A-mayura/2-celebrate.gif,Actions,Celebrate,Poses 1 and 2,2,1000,A,2,1901 / 1913 / 192F
+actions/A-mayura/3-eat.gif,Actions,Eat,Poses 3 and 4,2,1000,A,3,1903 / 1947 / 1964
+actions/A-mayura/4-sleep.gif,Actions,Sleep,Poses 5 and 6,2,2000,A,4,1905 / 1976 / 1990
+actions/A-mayura/5-refuse.gif,Actions,Refuse,Pose 7 and its reflection,2,1000,A,5,1907 / 199C / 12EB
+actions/A-mayura/6-upset.gif,Actions,Upset,Poses 8 and 9,2,1000,A,6,1908 / 199C / 19B3
+actions/A-mayura/7-sick.gif,Actions,Sick,Poses A and B,2,1000,A,7,190A / 19CE / 19E3
+poses/A-mayura/0-idle.gif,Poses,Idle,Drawing routine 1964,1,500,A,0,1900 / 1964
+poses/A-mayura/1-step.gif,Poses,Step,Drawing routine 1913,1,500,A,1,1901 / 1913
+poses/A-mayura/2-celebrate.gif,Poses,Celebrate,Drawing routine 192F,1,500,A,2,1902 / 192F
+poses/A-mayura/3-bite.gif,Poses,Bite,Drawing routine 1947,1,500,A,3,1903 / 1947
+poses/A-mayura/4-chew.gif,Poses,Chew,Drawing routine 1964,1,500,A,4,1904 / 1964
+poses/A-mayura/5-sleep-a.gif,Poses,Sleep A,Drawing routine 1976,1,500,A,5,1905 / 1976
+poses/A-mayura/6-sleep-b.gif,Poses,Sleep B,Drawing routine 1990,1,500,A,6,1906 / 1990
+poses/A-mayura/7-refuse.gif,Poses,Refuse,Drawing routine 199C,1,500,A,7,1907 / 199C
+poses/A-mayura/8-upset-a.gif,Poses,Upset A,Drawing routine 199C,1,500,A,8,1908 / 199C
+poses/A-mayura/9-upset-b.gif,Poses,Upset B,Drawing routine 19B3,1,500,A,9,1909 / 19B3
+poses/A-mayura/A-sick-a.gif,Poses,Sick A,Drawing routine 19CE,1,500,A,A,190A / 19CE
+poses/A-mayura/B-sick-b.gif,Poses,Sick B,Drawing routine 19E3,1,500,A,B,190B / 19E3
+poses/A-mayura/C-skull-alert.gif,Poses,Skull alert,Drawing routine 19CE,1,500,A,C,190C / 19CE
+poses/A-mayura/D-pose-d.gif,Poses,Pose D,Drawing routine 192F,1,500,A,D,190D / 192F
+poses/A-mayura/E-pose-e.gif,Poses,Pose E,Drawing routine 192F,1,500,A,E,190E / 192F
+poses/A-mayura/F-turn.gif,Poses,Turn,Drawing routine 192F,1,500,A,F,190F / 192F
+actions/B-ghogo/0-walk.gif,Actions,Walk,All 32 positions and turns,32,16000,B,0,0A31 / 1F00
+actions/B-ghogo/1-idle.gif,Actions,Idle,Poses 0 and 1,2,1000,B,1,1A00 / 1A14 / 1A27
+actions/B-ghogo/2-celebrate.gif,Actions,Celebrate,Poses 1 and 2,2,1000,B,2,1A01 / 1A27 / 1A3E
+actions/B-ghogo/3-eat.gif,Actions,Eat,Poses 3 and 4,2,1000,B,3,1A03 / 1A57 / 1A14
+actions/B-ghogo/4-sleep.gif,Actions,Sleep,Poses 5 and 6,2,2000,B,4,1A05 / 1A6E / 1A87
+actions/B-ghogo/5-refuse.gif,Actions,Refuse,Pose 7 and its reflection,2,1000,B,5,1A07 / 1A9F / 12EB
+actions/B-ghogo/6-upset.gif,Actions,Upset,Poses 8 and 9,2,1000,B,6,1A08 / 1AB6 / 1AD3
+actions/B-ghogo/7-sick.gif,Actions,Sick,Poses A and B,2,1000,B,7,1A0A / 1A14 / 1AF1
+poses/B-ghogo/0-idle.gif,Poses,Idle,Drawing routine 1A14,1,500,B,0,1A00 / 1A14
+poses/B-ghogo/1-step.gif,Poses,Step,Drawing routine 1A27,1,500,B,1,1A01 / 1A27
+poses/B-ghogo/2-celebrate.gif,Poses,Celebrate,Drawing routine 1A3E,1,500,B,2,1A02 / 1A3E
+poses/B-ghogo/3-bite.gif,Poses,Bite,Drawing routine 1A57,1,500,B,3,1A03 / 1A57
+poses/B-ghogo/4-chew.gif,Poses,Chew,Drawing routine 1A14,1,500,B,4,1A04 / 1A14
+poses/B-ghogo/5-sleep-a.gif,Poses,Sleep A,Drawing routine 1A6E,1,500,B,5,1A05 / 1A6E
+poses/B-ghogo/6-sleep-b.gif,Poses,Sleep B,Drawing routine 1A87,1,500,B,6,1A06 / 1A87
+poses/B-ghogo/7-refuse.gif,Poses,Refuse,Drawing routine 1A9F,1,500,B,7,1A07 / 1A9F
+poses/B-ghogo/8-upset-a.gif,Poses,Upset A,Drawing routine 1AB6,1,500,B,8,1A08 / 1AB6
+poses/B-ghogo/9-upset-b.gif,Poses,Upset B,Drawing routine 1AD3,1,500,B,9,1A09 / 1AD3
+poses/B-ghogo/A-sick-a.gif,Poses,Sick A,Drawing routine 1A14,1,500,B,A,1A0A / 1A14
+poses/B-ghogo/B-sick-b.gif,Poses,Sick B,Drawing routine 1AF1,1,500,B,B,1A0B / 1AF1
+poses/B-ghogo/C-skull-alert.gif,Poses,Skull alert,Drawing routine 1AF3,1,500,B,C,1A0C / 1AF3
+poses/B-ghogo/D-pose-d.gif,Poses,Pose D,Drawing routine 1A3E,1,500,B,D,1A0D / 1A3E
+poses/B-ghogo/E-pose-e.gif,Poses,Pose E,Drawing routine 1A3E,1,500,B,E,1A0E / 1A3E
+poses/B-ghogo/F-turn.gif,Poses,Turn,Drawing routine 1A3E,1,500,B,F,1A0F / 1A3E
+actions/C-godzilla/0-walk.gif,Actions,Walk,All 32 positions and turns,32,16000,C,0,0A31 / 1F00
+actions/C-godzilla/1-idle.gif,Actions,Idle,Poses 0 and 1,2,1000,C,1,1B00 / 1B14 / 1B35
+actions/C-godzilla/2-celebrate.gif,Actions,Celebrate,Poses 1 and 2,2,1000,C,2,1B01 / 1B35 / 1B56
+actions/C-godzilla/3-eat.gif,Actions,Eat,Poses 3 and 4,2,1000,C,3,1B03 / 1B77 / 1B14
+actions/C-godzilla/4-sleep.gif,Actions,Sleep,Poses 5 and 6,2,2000,C,4,1B05 / 1B99 / 1BBA
+actions/C-godzilla/5-refuse.gif,Actions,Refuse,Pose 7 and its reflection,2,1000,C,5,1B07 / 1BD6 / 12EB
+actions/C-godzilla/6-upset.gif,Actions,Upset,Poses 8 and 9,2,1000,C,6,1B08 / 1B35 / 1BF7
+actions/C-godzilla/7-sick.gif,Actions,Sick,Poses A and B,2,1000,C,7,1B0A / 1BF9 / 1BFB
+poses/C-godzilla/0-idle.gif,Poses,Idle,Drawing routine 1B14,1,500,C,0,1B00 / 1B14
+poses/C-godzilla/1-step.gif,Poses,Step,Drawing routine 1B35,1,500,C,1,1B01 / 1B35
+poses/C-godzilla/2-celebrate.gif,Poses,Celebrate,Drawing routine 1B56,1,500,C,2,1B02 / 1B56
+poses/C-godzilla/3-bite.gif,Poses,Bite,Drawing routine 1B77,1,500,C,3,1B03 / 1B77
+poses/C-godzilla/4-chew.gif,Poses,Chew,Drawing routine 1B14,1,500,C,4,1B04 / 1B14
+poses/C-godzilla/5-sleep-a.gif,Poses,Sleep A,Drawing routine 1B99,1,500,C,5,1B05 / 1B99
+poses/C-godzilla/6-sleep-b.gif,Poses,Sleep B,Drawing routine 1BBA,1,500,C,6,1B06 / 1BBA
+poses/C-godzilla/7-refuse.gif,Poses,Refuse,Drawing routine 1BD6,1,500,C,7,1B07 / 1BD6
+poses/C-godzilla/8-upset-a.gif,Poses,Upset A,Drawing routine 1B35,1,500,C,8,1B08 / 1B35
+poses/C-godzilla/9-upset-b.gif,Poses,Upset B,Drawing routine 1BF7,1,500,C,9,1B09 / 1BF7
+poses/C-godzilla/A-sick-a.gif,Poses,Sick A,Drawing routine 1BF9,1,500,C,A,1B0A / 1BF9
+poses/C-godzilla/B-sick-b.gif,Poses,Sick B,Drawing routine 1BFB,1,500,C,B,1B0B / 1BFB
+poses/C-godzilla/C-skull-alert.gif,Poses,Skull alert,Drawing routine 1BF9,1,500,C,C,1B0C / 1BF9
+poses/C-godzilla/D-pose-d.gif,Poses,Pose D,Drawing routine 1B56,1,500,C,D,1B0D / 1B56
+poses/C-godzilla/E-pose-e.gif,Poses,Pose E,Drawing routine 1B56,1,500,C,E,1B0E / 1B56
+poses/C-godzilla/F-turn.gif,Poses,Turn,Drawing routine 1BF7,1,500,C,F,1B0F / 1BF7
+actions/D-moll-and-lora/0-walk.gif,Actions,Walk,All 32 positions and turns,32,16000,D,0,0A31 / 1F00
+actions/D-moll-and-lora/1-idle.gif,Actions,Idle,Poses 0 and 1,2,1000,D,1,1C00 / 1C13 / 1C33
+actions/D-moll-and-lora/2-celebrate.gif,Actions,Celebrate,Poses 1 and 2,2,1000,D,2,1C01 / 1C33 / 1C54
+actions/D-moll-and-lora/3-eat.gif,Actions,Eat,Poses 3 and 4,2,1000,D,3,1C03 / 1C76 / 1C96
+actions/D-moll-and-lora/4-sleep.gif,Actions,Sleep,Poses 5 and 6,2,2000,D,4,1C05 / 1CB7 / 1CD8
+actions/D-moll-and-lora/5-refuse.gif,Actions,Refuse,Pose 7 and its reflection,2,1000,D,5,1C07 / 1C76 / 12EB
+actions/D-moll-and-lora/6-upset.gif,Actions,Upset,Poses 8 and 9,2,1000,D,6,1C08 / 1C33 / 1CF9
+actions/D-moll-and-lora/7-sick.gif,Actions,Sick,Poses A and B,2,1000,D,7,1C0A / 1CFB / 1CF9
+poses/D-moll-and-lora/0-idle.gif,Poses,Idle,Drawing routine 1C13,1,500,D,0,1C00 / 1C13
+poses/D-moll-and-lora/1-step.gif,Poses,Step,Drawing routine 1C33,1,500,D,1,1C01 / 1C33
+poses/D-moll-and-lora/2-celebrate.gif,Poses,Celebrate,Drawing routine 1C54,1,500,D,2,1C02 / 1C54
+poses/D-moll-and-lora/3-bite.gif,Poses,Bite,Drawing routine 1C76,1,500,D,3,1C03 / 1C76
+poses/D-moll-and-lora/4-chew.gif,Poses,Chew,Drawing routine 1C96,1,500,D,4,1C04 / 1C96
+poses/D-moll-and-lora/5-sleep-a.gif,Poses,Sleep A,Drawing routine 1CB7,1,500,D,5,1C05 / 1CB7
+poses/D-moll-and-lora/6-sleep-b.gif,Poses,Sleep B,Drawing routine 1CD8,1,500,D,6,1C06 / 1CD8
+poses/D-moll-and-lora/7-refuse.gif,Poses,Refuse,Drawing routine 1C76,1,500,D,7,1C07 / 1C76
+poses/D-moll-and-lora/8-upset-a.gif,Poses,Upset A,Drawing routine 1C33,1,500,D,8,1C08 / 1C33
+poses/D-moll-and-lora/9-upset-b.gif,Poses,Upset B,Drawing routine 1CF9,1,500,D,9,1C09 / 1CF9
+poses/D-moll-and-lora/A-sick-a.gif,Poses,Sick A,Drawing routine 1CFB,1,500,D,A,1C0A / 1CFB
+poses/D-moll-and-lora/B-sick-b.gif,Poses,Sick B,Drawing routine 1CF9,1,500,D,B,1C0B / 1CF9
+poses/D-moll-and-lora/C-skull-alert.gif,Poses,Skull alert,Drawing routine 1CFB,1,500,D,C,1C0C / 1CFB
+poses/D-moll-and-lora/D-pose-d.gif,Poses,Pose D,Drawing routine 1C54,1,500,D,D,1C0D / 1C54
+poses/D-moll-and-lora/E-pose-e.gif,Poses,Pose E,Drawing routine 1C54,1,500,D,E,1C0E / 1C54
+poses/D-moll-and-lora/F-turn.gif,Poses,Turn,Drawing routine 1C54,1,500,D,F,1C0F / 1C54
+actions/E-grave-monster/0-walk.gif,Actions,Walk,32 steps × 15 cycles to align both timers,444,240000,E,0,1F00 / 1FB1
+poses/E-grave-monster/0-idle.gif,Poses,Idle,Shared grave artwork,1,500,E,0,1FB1
+poses/E-grave-monster/1-shifted.gif,Poses,Shifted,Shared grave artwork,1,500,E,1,1FB1
+actions/E-grave-monster/1-idle.gif,Actions,Idle,Phase shift with movement disabled,2,7500,E,1,1FB1
+actions/0-egg-and-special-art/0-egg.gif,Actions,Egg,Before hatching,2,1000,0,0,1D7B
+poses/0-egg-and-special-art/0-egg.gif,Poses,Egg,Before hatching,1,500,0,0,1D7B
+actions/0-egg-and-special-art/1-twins-at-the-egg.gif,Actions,Twins at the egg,Moll and Lora,2,1000,0,1,1D81 / 1DCC
+poses/0-egg-and-special-art/1-twins-at-the-egg.gif,Poses,Twins at the egg,Moll and Lora,1,500,0,1,1D81 / 1DCC
+actions/0-egg-and-special-art/2-hatch.gif,Actions,Hatch,The shell opens,1,500,0,2,1DB4
+poses/0-egg-and-special-art/2-hatch.gif,Poses,Hatch,The shell opens,1,500,0,2,1DB4
+actions/0-egg-and-special-art/3-cocoon.gif,Actions,Cocoon,IDs 5 and 6,4,7500,0,3,1E00
+poses/0-egg-and-special-art/3-cocoon.gif,Poses,Cocoon,IDs 5 and 6,1,500,0,3,1E00
+actions/0-egg-and-special-art/4-grave.gif,Actions,Grave,End screen · ID F,2,7500,0,4,1FB1
+poses/0-egg-and-special-art/4-grave.gif,Poses,Grave,End screen · ID F,1,500,0,4,1FB1
+poses/0-egg-and-special-art/5-egg-alternate.gif,Poses,Egg · alternate,Before hatching,1,500,0,5,1D7B
+poses/0-egg-and-special-art/6-twins-at-the-egg-alternate.gif,Poses,Twins at the egg · alternate,Moll and Lora,1,500,0,6,1D81 / 1DCC
+poses/0-egg-and-special-art/7-cocoon-alternate.gif,Poses,Cocoon · alternate,IDs 5 and 6,1,500,0,7,1E00
+poses/0-egg-and-special-art/8-grave-alternate.gif,Poses,Grave · alternate,End screen · ID F,1,500,0,8,1FB1
+motions/motion-0.gif,Motions,Motion 0,Mothra Larva · pose 0 · 32 × 500 ms,25,16000,,,1F00–1F3F
+patterns/pattern-0.gif,Patterns,Pattern 0,"Mothra Larva · poses 0, 1 and F",26,16000,,,1F01–1F3F
+effects/leaf.gif,Effects,Leaf,Isolated overlay,5,4000,,,1D00
+effects/apple.gif,Effects,Apple,Isolated overlay,5,4000,,,1D00
+effects/meat.gif,Effects,Meat,Isolated overlay,5,4000,,,1D00
+effects/cupcake.gif,Effects,Cupcake,Isolated overlay,5,4000,,,1D00
+effects/sparkle.gif,Effects,Sparkle,Isolated overlay,2,1000,,,1051
+effects/tears.gif,Effects,Tears,Isolated overlay,2,1000,,,1E8F
+effects/skull-alert.gif,Effects,Skull alert,Isolated overlay,2,1000,,,1098
+effects/sleep-marks.gif,Effects,Sleep marks,Isolated overlay,2,2000,,,1E75
+effects/moll-and-lora.gif,Effects,Moll and Lora,Isolated overlay,2,1000,,,1DCC
+effects/tokyo-tower.gif,Effects,Tokyo Tower,The tower falls in four stages,4,4000,,,1F69
+effects/droppings-1.gif,Effects,Droppings × 1,Two motion phases,2,1000,,,12C8 / 1EA1
+effects/droppings-8.gif,Effects,Droppings × 8,Two motion phases,2,1000,,,12C8 / 1EA1
+effects/lights-out.gif,Effects,Lights out,Inverted sleep animation,3,2000,,,1F48
+scenes/start-and-hatch.gif,Scenes,Start and hatch,Clock setup to Baby Mothra · waiting period shortened,75,24200,,,0100 / 0837
+scenes/hatch-from-the-clock.gif,Scenes,Hatch from the clock,Alternate clock exit · waiting period shortened,62,17660,,,083F / 053B
+scenes/status-pages.gif,Scenes,Status pages,"Age, weight, hunger, happiness and Justice",4,5000,,,0432
+scenes/hunger.gif,Scenes,Hunger,Meter levels,5,2500,,,0432 / 055E
+scenes/happiness.gif,Scenes,Happiness,Meter levels,5,2500,,,0432 / 055E
+scenes/justice-meter.gif,Scenes,Justice meter,Meter levels,5,2500,,,0445
+scenes/food-menu.gif,Scenes,Food menu,Choose a meal or cupcake,2,1500,,,048F
+scenes/light-switch.gif,Scenes,Light switch,On and off selections,2,1500,,,04C6
+scenes/12-hour-clock.gif,Scenes,12-hour clock,Noon rollover,10,10000,,,0544 / 0F78
+scenes/24-hour-clock.gif,Scenes,24-hour clock,Noon rollover,10,10000,,,0544 / 0F78
+scenes/find-the-larva-scores.gif,Scenes,Find the larva scores,Zero through five correct guesses,6,4500,,,0D80
+scenes/room-fills-up.gif,Scenes,Room fills up,All nine levels of crowding,17,9000,,,126C / 12C8
+scenes/bedtime-and-waking.gif,Scenes,Bedtime and waking,Fairy settles down and wakes up,14,10000,,,09C2 / 1F48
+scenes/battery-warning.gif,Scenes,Battery warning,Low battery display,1,1000,,,1FD3
+scenes/lcd-test.gif,Scenes,LCD test,"All pixels, checkerboards and border",4,3000,,,0181 / 018D / 019E / 01B0
+scenes/find-the-larva-5-of-5.gif,Scenes,Find the larva · 5 of 5,Five guesses with preset outcomes,56,17160,,,0374 / 0D5E
+scenes/find-the-larva-0-of-5.gif,Scenes,Find the larva · 0 of 5,Five guesses with preset outcomes,56,17160,,,0374 / 0D5E
+scenes/find-the-larva-3-of-5.gif,Scenes,Find the larva · 3 of 5,Five guesses with preset outcomes,56,17160,,,0374 / 0D5E
+scenes/final-illness.gif,Scenes,Final illness,Full ending without an egg,105,53160,,,0724 / 0CF2 / 0734
+scenes/leave-an-egg.gif,Scenes,Leave an egg,Full ending with the egg sequence,107,56590,,,0724 / 0CE9 / 03D8
+scenes/egg-sequence.gif,Scenes,Egg sequence,After the skull alert,3,3780,,,03D8 / 1EA9
+gameplay/1-baby-mothra/leaf.gif,Gameplay,Leaf,Meal,7,4000,1,,0311 / 0A76 / 1D00
+gameplay/1-baby-mothra/cupcake.gif,Gameplay,Cupcake,Snack,7,4000,1,,0311 / 0A76 / 1D00
+gameplay/1-baby-mothra/refuse-food.gif,Gameplay,Refuse food,Full hunger meter,7,3500,1,,0342 / 12EB
+gameplay/1-baby-mothra/attack-tokyo-tower.gif,Gameplay,Attack Tokyo Tower,Four stages of the attack,8,4000,1,,0A47 / 1F69
+gameplay/1-baby-mothra/discipline.gif,Gameplay,Discipline,Interrupt the tower attack,8,4000,1,,0396 / 0A71
+gameplay/1-baby-mothra/mistimed-discipline.gif,Gameplay,Mistimed discipline,No attack in progress,8,4000,1,,0396 / 0A71
+gameplay/1-baby-mothra/sleep.gif,Gameplay,Sleep,With LCD overlays,3,2000,1,,0A4F / 1E75
+gameplay/1-baby-mothra/sick.gif,Gameplay,Sick,With LCD overlays,2,1000,1,,0A42 / 1098
+gameplay/1-baby-mothra/skull-alert.gif,Gameplay,Skull alert,With LCD overlays,2,1000,1,,0724 / 10AB
+gameplay/1-baby-mothra/refuse-treatment.gif,Gameplay,Refuse treatment,Already healthy,8,4000,1,,0355 / 0A6C
+gameplay/1-baby-mothra/win-the-game.gif,Gameplay,Win the game,Reaction after five rounds,8,4000,1,,0D68 / 0B7F
+gameplay/1-baby-mothra/lose-the-game.gif,Gameplay,Lose the game,Reaction after five rounds,8,4000,1,,0D68 / 0B7F
+gameplay/1-baby-mothra/twins-heal.gif,Gameplay,Twins heal,Moll and Lora visit,18,9660,1,,0359 / 1DCC / 04B5
+gameplay/1-baby-mothra/another-treatment-needed.gif,Gameplay,Another treatment needed,Moll and Lora visit,10,5550,1,,0359 / 1DCC / 04B5
+gameplay/1-baby-mothra/toilet.gif,Gameplay,Toilet,The first mess appears,10,2570,1,,04CD / 1FEB
+gameplay/1-baby-mothra/clean-up.gif,Gameplay,Clean up,Sweep the screen and celebrate,40,5620,1,,0FE3 / 049F / 0FAC
+gameplay/2-mothra-larva/leaf.gif,Gameplay,Leaf,Meal,7,4000,2,,0311 / 0A76 / 1D00
+gameplay/2-mothra-larva/cupcake.gif,Gameplay,Cupcake,Snack,7,4000,2,,0311 / 0A76 / 1D00
+gameplay/2-mothra-larva/refuse-food.gif,Gameplay,Refuse food,Full hunger meter,7,3500,2,,0342 / 12EB
+gameplay/2-mothra-larva/attack-tokyo-tower.gif,Gameplay,Attack Tokyo Tower,Four stages of the attack,8,4000,2,,0A47 / 1F69
+gameplay/2-mothra-larva/discipline.gif,Gameplay,Discipline,Interrupt the tower attack,8,4000,2,,0396 / 0A71
+gameplay/2-mothra-larva/mistimed-discipline.gif,Gameplay,Mistimed discipline,No attack in progress,8,4000,2,,0396 / 0A71
+gameplay/2-mothra-larva/sleep.gif,Gameplay,Sleep,With LCD overlays,3,2000,2,,0A4F / 1E75
+gameplay/2-mothra-larva/sick.gif,Gameplay,Sick,With LCD overlays,2,1000,2,,0A42 / 1098
+gameplay/2-mothra-larva/skull-alert.gif,Gameplay,Skull alert,With LCD overlays,2,1000,2,,0724 / 10AB
+gameplay/2-mothra-larva/refuse-treatment.gif,Gameplay,Refuse treatment,Already healthy,8,4000,2,,0355 / 0A6C
+gameplay/2-mothra-larva/win-the-game.gif,Gameplay,Win the game,Reaction after five rounds,8,4000,2,,0D68 / 0B7F
+gameplay/2-mothra-larva/lose-the-game.gif,Gameplay,Lose the game,Reaction after five rounds,8,4000,2,,0D68 / 0B7F
+gameplay/2-mothra-larva/twins-heal.gif,Gameplay,Twins heal,Moll and Lora visit,18,9650,2,,0359 / 1DCC / 04B5
+gameplay/2-mothra-larva/another-treatment-needed.gif,Gameplay,Another treatment needed,Moll and Lora visit,10,5550,2,,0359 / 1DCC / 04B5
+gameplay/2-mothra-larva/toilet.gif,Gameplay,Toilet,The first mess appears,10,2570,2,,04CD / 1FEB
+gameplay/2-mothra-larva/clean-up.gif,Gameplay,Clean up,Sweep the screen and celebrate,40,5620,2,,0FE3 / 049F / 0FAC
+gameplay/3-mothra-grub/leaf.gif,Gameplay,Leaf,Meal,5,3000,3,,0311 / 0A76 / 1D00
+gameplay/3-mothra-grub/cupcake.gif,Gameplay,Cupcake,Snack,5,3000,3,,0311 / 0A76 / 1D00
+gameplay/3-mothra-grub/refuse-food.gif,Gameplay,Refuse food,Full hunger meter,7,3500,3,,0342 / 12EB
+gameplay/3-mothra-grub/attack-tokyo-tower.gif,Gameplay,Attack Tokyo Tower,Four stages of the attack,8,4000,3,,0A47 / 1F69
+gameplay/3-mothra-grub/discipline.gif,Gameplay,Discipline,Interrupt the tower attack,8,4000,3,,0396 / 0A71
+gameplay/3-mothra-grub/mistimed-discipline.gif,Gameplay,Mistimed discipline,No attack in progress,8,4000,3,,0396 / 0A71
+gameplay/3-mothra-grub/sleep.gif,Gameplay,Sleep,With LCD overlays,3,2000,3,,0A4F / 1E75
+gameplay/3-mothra-grub/sick.gif,Gameplay,Sick,With LCD overlays,2,1000,3,,0A42 / 1098
+gameplay/3-mothra-grub/skull-alert.gif,Gameplay,Skull alert,With LCD overlays,2,1000,3,,0724 / 10AB
+gameplay/3-mothra-grub/refuse-treatment.gif,Gameplay,Refuse treatment,Already healthy,8,4000,3,,0355 / 0A6C
+gameplay/3-mothra-grub/win-the-game.gif,Gameplay,Win the game,Reaction after five rounds,8,4000,3,,0D68 / 0B7F
+gameplay/3-mothra-grub/lose-the-game.gif,Gameplay,Lose the game,Reaction after five rounds,8,4000,3,,0D68 / 0B7F
+gameplay/3-mothra-grub/twins-heal.gif,Gameplay,Twins heal,Moll and Lora visit,18,9650,3,,0359 / 1DCC / 04B5
+gameplay/3-mothra-grub/another-treatment-needed.gif,Gameplay,Another treatment needed,Moll and Lora visit,10,5540,3,,0359 / 1DCC / 04B5
+gameplay/3-mothra-grub/toilet.gif,Gameplay,Toilet,The first mess appears,10,2590,3,,04CD / 1FEB
+gameplay/3-mothra-grub/clean-up.gif,Gameplay,Clean up,Sweep the screen and celebrate,40,5620,3,,0FE3 / 049F / 0FAC
+gameplay/4-battra-grub/leaf.gif,Gameplay,Leaf,Meal,7,4000,4,,0311 / 0A76 / 1D00
+gameplay/4-battra-grub/cupcake.gif,Gameplay,Cupcake,Snack,7,4000,4,,0311 / 0A76 / 1D00
+gameplay/4-battra-grub/refuse-food.gif,Gameplay,Refuse food,Full hunger meter,7,3500,4,,0342 / 12EB
+gameplay/4-battra-grub/attack-tokyo-tower.gif,Gameplay,Attack Tokyo Tower,Four stages of the attack,8,4000,4,,0A47 / 1F69
+gameplay/4-battra-grub/discipline.gif,Gameplay,Discipline,Interrupt the tower attack,8,4000,4,,0396 / 0A71
+gameplay/4-battra-grub/mistimed-discipline.gif,Gameplay,Mistimed discipline,No attack in progress,8,4000,4,,0396 / 0A71
+gameplay/4-battra-grub/sleep.gif,Gameplay,Sleep,With LCD overlays,3,2000,4,,0A4F / 1E75
+gameplay/4-battra-grub/sick.gif,Gameplay,Sick,With LCD overlays,2,1000,4,,0A42 / 1098
+gameplay/4-battra-grub/skull-alert.gif,Gameplay,Skull alert,With LCD overlays,2,1000,4,,0724 / 10AB
+gameplay/4-battra-grub/refuse-treatment.gif,Gameplay,Refuse treatment,Already healthy,8,4000,4,,0355 / 0A6C
+gameplay/4-battra-grub/win-the-game.gif,Gameplay,Win the game,Reaction after five rounds,8,4000,4,,0D68 / 0B7F
+gameplay/4-battra-grub/lose-the-game.gif,Gameplay,Lose the game,Reaction after five rounds,8,4000,4,,0D68 / 0B7F
+gameplay/4-battra-grub/twins-heal.gif,Gameplay,Twins heal,Moll and Lora visit,18,9650,4,,0359 / 1DCC / 04B5
+gameplay/4-battra-grub/another-treatment-needed.gif,Gameplay,Another treatment needed,Moll and Lora visit,10,5540,4,,0359 / 1DCC / 04B5
+gameplay/4-battra-grub/toilet.gif,Gameplay,Toilet,The first mess appears,10,2580,4,,04CD / 1FEB
+gameplay/4-battra-grub/clean-up.gif,Gameplay,Clean up,Sweep the screen and celebrate,40,5620,4,,0FE3 / 049F / 0FAC
+gameplay/7-mothra-leo/apple.gif,Gameplay,Apple,Meal,5,3000,7,,0311 / 0A76 / 1D00
+gameplay/7-mothra-leo/cupcake.gif,Gameplay,Cupcake,Snack,5,3000,7,,0311 / 0A76 / 1D00
+gameplay/7-mothra-leo/refuse-food.gif,Gameplay,Refuse food,Full hunger meter,7,3500,7,,0342 / 12EB
+gameplay/7-mothra-leo/attack-tokyo-tower.gif,Gameplay,Attack Tokyo Tower,Four stages of the attack,8,4000,7,,0A47 / 1F69
+gameplay/7-mothra-leo/discipline.gif,Gameplay,Discipline,Interrupt the tower attack,8,4000,7,,0396 / 0A71
+gameplay/7-mothra-leo/mistimed-discipline.gif,Gameplay,Mistimed discipline,No attack in progress,8,4000,7,,0396 / 0A71
+gameplay/7-mothra-leo/sleep.gif,Gameplay,Sleep,With LCD overlays,3,2000,7,,0A4F / 1E75
+gameplay/7-mothra-leo/sick.gif,Gameplay,Sick,With LCD overlays,2,1000,7,,0A42 / 1098
+gameplay/7-mothra-leo/skull-alert.gif,Gameplay,Skull alert,With LCD overlays,2,1000,7,,0724 / 10AB
+gameplay/7-mothra-leo/refuse-treatment.gif,Gameplay,Refuse treatment,Already healthy,8,4000,7,,0355 / 0A6C
+gameplay/7-mothra-leo/win-the-game.gif,Gameplay,Win the game,Reaction after five rounds,8,4000,7,,0D68 / 0B7F
+gameplay/7-mothra-leo/lose-the-game.gif,Gameplay,Lose the game,Reaction after five rounds,8,4000,7,,0D68 / 0B7F
+gameplay/7-mothra-leo/twins-heal.gif,Gameplay,Twins heal,Moll and Lora visit,18,9650,7,,0359 / 1DCC / 04B5
+gameplay/7-mothra-leo/another-treatment-needed.gif,Gameplay,Another treatment needed,Moll and Lora visit,10,5540,7,,0359 / 1DCC / 04B5
+gameplay/7-mothra-leo/toilet.gif,Gameplay,Toilet,The first mess appears,10,2590,7,,04CD / 1FEB
+gameplay/7-mothra-leo/clean-up.gif,Gameplay,Clean up,Sweep the screen and celebrate,40,5620,7,,0FE3 / 049F / 0FAC
+gameplay/8-fairy/apple.gif,Gameplay,Apple,Meal,7,4000,8,,0311 / 0A76 / 1D00
+gameplay/8-fairy/cupcake.gif,Gameplay,Cupcake,Snack,7,4000,8,,0311 / 0A76 / 1D00
+gameplay/8-fairy/refuse-food.gif,Gameplay,Refuse food,Full hunger meter,7,3500,8,,0342 / 12EB
+gameplay/8-fairy/attack-tokyo-tower.gif,Gameplay,Attack Tokyo Tower,Four stages of the attack,8,4000,8,,0A47 / 1F69
+gameplay/8-fairy/discipline.gif,Gameplay,Discipline,Interrupt the tower attack,8,4000,8,,0396 / 0A71
+gameplay/8-fairy/mistimed-discipline.gif,Gameplay,Mistimed discipline,No attack in progress,8,4000,8,,0396 / 0A71
+gameplay/8-fairy/sleep.gif,Gameplay,Sleep,With LCD overlays,3,2000,8,,0A4F / 1E75
+gameplay/8-fairy/sick.gif,Gameplay,Sick,With LCD overlays,2,1000,8,,0A42 / 1098
+gameplay/8-fairy/skull-alert.gif,Gameplay,Skull alert,With LCD overlays,2,1000,8,,0724 / 10AB
+gameplay/8-fairy/refuse-treatment.gif,Gameplay,Refuse treatment,Already healthy,8,4000,8,,0355 / 0A6C
+gameplay/8-fairy/win-the-game.gif,Gameplay,Win the game,Reaction after five rounds,8,4000,8,,0D68 / 0B7F
+gameplay/8-fairy/lose-the-game.gif,Gameplay,Lose the game,Reaction after five rounds,8,4000,8,,0D68 / 0B7F
+gameplay/8-fairy/twins-heal.gif,Gameplay,Twins heal,Moll and Lora visit,18,9650,8,,0359 / 1DCC / 04B5
+gameplay/8-fairy/another-treatment-needed.gif,Gameplay,Another treatment needed,Moll and Lora visit,10,5540,8,,0359 / 1DCC / 04B5
+gameplay/8-fairy/toilet.gif,Gameplay,Toilet,The first mess appears,10,2590,8,,04CD / 1FEB
+gameplay/8-fairy/clean-up.gif,Gameplay,Clean up,Sweep the screen and celebrate,40,5620,8,,0FE3 / 049F / 0FAC
+gameplay/9-battra/meat.gif,Gameplay,Meat,Meal,5,3000,9,,0311 / 0A76 / 1D00
+gameplay/9-battra/cupcake.gif,Gameplay,Cupcake,Snack,5,3000,9,,0311 / 0A76 / 1D00
+gameplay/9-battra/refuse-food.gif,Gameplay,Refuse food,Full hunger meter,7,3500,9,,0342 / 12EB
+gameplay/9-battra/attack-tokyo-tower.gif,Gameplay,Attack Tokyo Tower,Four stages of the attack,8,4000,9,,0A47 / 1F69
+gameplay/9-battra/discipline.gif,Gameplay,Discipline,Interrupt the tower attack,8,4000,9,,0396 / 0A71
+gameplay/9-battra/mistimed-discipline.gif,Gameplay,Mistimed discipline,No attack in progress,8,4000,9,,0396 / 0A71
+gameplay/9-battra/sleep.gif,Gameplay,Sleep,With LCD overlays,3,2000,9,,0A4F / 1E75
+gameplay/9-battra/sick.gif,Gameplay,Sick,With LCD overlays,2,1000,9,,0A42 / 1098
+gameplay/9-battra/skull-alert.gif,Gameplay,Skull alert,With LCD overlays,2,1000,9,,0724 / 10AB
+gameplay/9-battra/refuse-treatment.gif,Gameplay,Refuse treatment,Already healthy,8,4000,9,,0355 / 0A6C
+gameplay/9-battra/win-the-game.gif,Gameplay,Win the game,Reaction after five rounds,8,4000,9,,0D68 / 0B7F
+gameplay/9-battra/lose-the-game.gif,Gameplay,Lose the game,Reaction after five rounds,8,4000,9,,0D68 / 0B7F
+gameplay/9-battra/twins-heal.gif,Gameplay,Twins heal,Moll and Lora visit,18,9650,9,,0359 / 1DCC / 04B5
+gameplay/9-battra/another-treatment-needed.gif,Gameplay,Another treatment needed,Moll and Lora visit,10,5540,9,,0359 / 1DCC / 04B5
+gameplay/9-battra/toilet.gif,Gameplay,Toilet,The first mess appears,10,2590,9,,04CD / 1FEB
+gameplay/9-battra/clean-up.gif,Gameplay,Clean up,Sweep the screen and celebrate,40,5620,9,,0FE3 / 049F / 0FAC
+gameplay/A-mayura/meat.gif,Gameplay,Meat,Meal,5,3000,A,,0311 / 0A76 / 1D00
+gameplay/A-mayura/cupcake.gif,Gameplay,Cupcake,Snack,5,3000,A,,0311 / 0A76 / 1D00
+gameplay/A-mayura/refuse-food.gif,Gameplay,Refuse food,Full hunger meter,7,3500,A,,0342 / 12EB
+gameplay/A-mayura/attack-tokyo-tower.gif,Gameplay,Attack Tokyo Tower,Four stages of the attack,8,4000,A,,0A47 / 1F69
+gameplay/A-mayura/discipline.gif,Gameplay,Discipline,Interrupt the tower attack,8,4000,A,,0396 / 0A71
+gameplay/A-mayura/mistimed-discipline.gif,Gameplay,Mistimed discipline,No attack in progress,8,4000,A,,0396 / 0A71
+gameplay/A-mayura/sleep.gif,Gameplay,Sleep,With LCD overlays,3,2000,A,,0A4F / 1E75
+gameplay/A-mayura/sick.gif,Gameplay,Sick,With LCD overlays,2,1000,A,,0A42 / 1098
+gameplay/A-mayura/skull-alert.gif,Gameplay,Skull alert,With LCD overlays,2,1000,A,,0724 / 10AB
+gameplay/A-mayura/refuse-treatment.gif,Gameplay,Refuse treatment,Already healthy,8,4000,A,,0355 / 0A6C
+gameplay/A-mayura/win-the-game.gif,Gameplay,Win the game,Reaction after five rounds,8,4000,A,,0D68 / 0B7F
+gameplay/A-mayura/lose-the-game.gif,Gameplay,Lose the game,Reaction after five rounds,8,4000,A,,0D68 / 0B7F
+gameplay/A-mayura/twins-heal.gif,Gameplay,Twins heal,Moll and Lora visit,18,9650,A,,0359 / 1DCC / 04B5
+gameplay/A-mayura/another-treatment-needed.gif,Gameplay,Another treatment needed,Moll and Lora visit,10,5540,A,,0359 / 1DCC / 04B5
+gameplay/A-mayura/toilet.gif,Gameplay,Toilet,The first mess appears,10,2600,A,,04CD / 1FEB
+gameplay/A-mayura/clean-up.gif,Gameplay,Clean up,Sweep the screen and celebrate,40,5620,A,,0FE3 / 049F / 0FAC
+gameplay/B-ghogo/apple.gif,Gameplay,Apple,Meal,7,4000,B,,0311 / 0A76 / 1D00
+gameplay/B-ghogo/cupcake.gif,Gameplay,Cupcake,Snack,7,4000,B,,0311 / 0A76 / 1D00
+gameplay/B-ghogo/refuse-food.gif,Gameplay,Refuse food,Full hunger meter,7,3500,B,,0342 / 12EB
+gameplay/B-ghogo/attack-tokyo-tower.gif,Gameplay,Attack Tokyo Tower,Four stages of the attack,8,4000,B,,0A47 / 1F69
+gameplay/B-ghogo/discipline.gif,Gameplay,Discipline,Interrupt the tower attack,8,4000,B,,0396 / 0A71
+gameplay/B-ghogo/mistimed-discipline.gif,Gameplay,Mistimed discipline,No attack in progress,8,4000,B,,0396 / 0A71
+gameplay/B-ghogo/sleep.gif,Gameplay,Sleep,With LCD overlays,3,2000,B,,0A4F / 1E75
+gameplay/B-ghogo/sick.gif,Gameplay,Sick,With LCD overlays,2,1000,B,,0A42 / 1098
+gameplay/B-ghogo/skull-alert.gif,Gameplay,Skull alert,With LCD overlays,2,1000,B,,0724 / 10AB
+gameplay/B-ghogo/refuse-treatment.gif,Gameplay,Refuse treatment,Already healthy,8,4000,B,,0355 / 0A6C
+gameplay/B-ghogo/win-the-game.gif,Gameplay,Win the game,Reaction after five rounds,8,4000,B,,0D68 / 0B7F
+gameplay/B-ghogo/lose-the-game.gif,Gameplay,Lose the game,Reaction after five rounds,8,4000,B,,0D68 / 0B7F
+gameplay/B-ghogo/twins-heal.gif,Gameplay,Twins heal,Moll and Lora visit,18,9650,B,,0359 / 1DCC / 04B5
+gameplay/B-ghogo/another-treatment-needed.gif,Gameplay,Another treatment needed,Moll and Lora visit,10,5540,B,,0359 / 1DCC / 04B5
+gameplay/B-ghogo/toilet.gif,Gameplay,Toilet,The first mess appears,11,2690,B,,04CD / 1FEB
+gameplay/B-ghogo/clean-up.gif,Gameplay,Clean up,Sweep the screen and celebrate,40,5620,B,,0FE3 / 049F / 0FAC
+gameplay/C-godzilla/meat.gif,Gameplay,Meat,Meal,5,3000,C,,0311 / 0A76 / 1D00
+gameplay/C-godzilla/cupcake.gif,Gameplay,Cupcake,Snack,5,3000,C,,0311 / 0A76 / 1D00
+gameplay/C-godzilla/refuse-food.gif,Gameplay,Refuse food,Full hunger meter,7,3500,C,,0342 / 12EB
+gameplay/C-godzilla/attack-tokyo-tower.gif,Gameplay,Attack Tokyo Tower,Four stages of the attack,8,4000,C,,0A47 / 1F69
+gameplay/C-godzilla/discipline.gif,Gameplay,Discipline,Interrupt the tower attack,8,4000,C,,0396 / 0A71
+gameplay/C-godzilla/mistimed-discipline.gif,Gameplay,Mistimed discipline,No attack in progress,8,4000,C,,0396 / 0A71
+gameplay/C-godzilla/sleep.gif,Gameplay,Sleep,With LCD overlays,3,2000,C,,0A4F / 1E75
+gameplay/C-godzilla/sick.gif,Gameplay,Sick,With LCD overlays,2,1000,C,,0A42 / 1098
+gameplay/C-godzilla/skull-alert.gif,Gameplay,Skull alert,With LCD overlays,2,1000,C,,0724 / 10AB
+gameplay/C-godzilla/refuse-treatment.gif,Gameplay,Refuse treatment,Already healthy,8,4000,C,,0355 / 0A6C
+gameplay/C-godzilla/win-the-game.gif,Gameplay,Win the game,Reaction after five rounds,8,4000,C,,0D68 / 0B7F
+gameplay/C-godzilla/lose-the-game.gif,Gameplay,Lose the game,Reaction after five rounds,8,4000,C,,0D68 / 0B7F
+gameplay/C-godzilla/twins-heal.gif,Gameplay,Twins heal,Moll and Lora visit,18,9650,C,,0359 / 1DCC / 04B5
+gameplay/C-godzilla/another-treatment-needed.gif,Gameplay,Another treatment needed,Moll and Lora visit,10,5540,C,,0359 / 1DCC / 04B5
+gameplay/C-godzilla/toilet.gif,Gameplay,Toilet,The first mess appears,10,2590,C,,04CD / 1FEB
+gameplay/C-godzilla/clean-up.gif,Gameplay,Clean up,Sweep the screen and celebrate,40,5620,C,,0FE3 / 049F / 0FAC
+gameplay/D-moll-and-lora/apple.gif,Gameplay,Apple,Meal,7,4000,D,,0311 / 0A76 / 1D00
+gameplay/D-moll-and-lora/cupcake.gif,Gameplay,Cupcake,Snack,7,4000,D,,0311 / 0A76 / 1D00
+gameplay/D-moll-and-lora/refuse-food.gif,Gameplay,Refuse food,Full hunger meter,7,3500,D,,0342 / 12EB
+gameplay/D-moll-and-lora/attack-tokyo-tower.gif,Gameplay,Attack Tokyo Tower,Four stages of the attack,8,4000,D,,0A47 / 1F69
+gameplay/D-moll-and-lora/discipline.gif,Gameplay,Discipline,Interrupt the tower attack,8,4000,D,,0396 / 0A71
+gameplay/D-moll-and-lora/mistimed-discipline.gif,Gameplay,Mistimed discipline,No attack in progress,8,4000,D,,0396 / 0A71
+gameplay/D-moll-and-lora/sleep.gif,Gameplay,Sleep,With LCD overlays,3,2000,D,,0A4F / 1E75
+gameplay/D-moll-and-lora/sick.gif,Gameplay,Sick,With LCD overlays,2,1000,D,,0A42 / 1098
+gameplay/D-moll-and-lora/skull-alert.gif,Gameplay,Skull alert,With LCD overlays,2,1000,D,,0724 / 10AB
+gameplay/D-moll-and-lora/refuse-treatment.gif,Gameplay,Refuse treatment,Already healthy,8,4000,D,,0355 / 0A6C
+gameplay/D-moll-and-lora/win-the-game.gif,Gameplay,Win the game,Reaction after five rounds,8,4000,D,,0D68 / 0B7F
+gameplay/D-moll-and-lora/lose-the-game.gif,Gameplay,Lose the game,Reaction after five rounds,8,4000,D,,0D68 / 0B7F
+gameplay/D-moll-and-lora/twins-heal.gif,Gameplay,Twins heal,Moll and Lora visit,18,9650,D,,0359 / 1DCC / 04B5
+gameplay/D-moll-and-lora/another-treatment-needed.gif,Gameplay,Another treatment needed,Moll and Lora visit,10,5540,D,,0359 / 1DCC / 04B5
+gameplay/D-moll-and-lora/toilet.gif,Gameplay,Toilet,The first mess appears,10,2590,D,,04CD / 1FEB
+gameplay/D-moll-and-lora/clean-up.gif,Gameplay,Clean up,Sweep the screen and celebrate,40,5620,D,,0FE3 / 049F / 0FAC
+gameplay/E-grave-monster/apple.gif,Gameplay,Apple,Meal,5,4000,E,,0311 / 0A76 / 1D00
+gameplay/E-grave-monster/cupcake.gif,Gameplay,Cupcake,Snack,5,4000,E,,0311 / 0A76 / 1D00
+gameplay/E-grave-monster/refuse-food.gif,Gameplay,Refuse food,Full hunger meter,7,3500,E,,0342 / 12EB
+gameplay/E-grave-monster/attack-tokyo-tower.gif,Gameplay,Attack Tokyo Tower,Four stages of the attack,4,4000,E,,0A47 / 1F69
+gameplay/E-grave-monster/discipline.gif,Gameplay,Discipline,Interrupt the tower attack,8,4000,E,,0396 / 0A71
+gameplay/E-grave-monster/mistimed-discipline.gif,Gameplay,Mistimed discipline,No attack in progress,8,4000,E,,0396 / 0A71
+gameplay/E-grave-monster/sleep.gif,Gameplay,Sleep,With LCD overlays,3,2000,E,,0A4F / 1E75
+gameplay/E-grave-monster/sick.gif,Gameplay,Sick,With LCD overlays,2,1000,E,,0A42 / 1098
+gameplay/E-grave-monster/skull-alert.gif,Gameplay,Skull alert,With LCD overlays,2,1000,E,,0724 / 10AB
+gameplay/E-grave-monster/refuse-treatment.gif,Gameplay,Refuse treatment,Already healthy,7,4000,E,,0355 / 0A6C
+gameplay/E-grave-monster/win-the-game.gif,Gameplay,Win the game,Reaction after five rounds,8,4000,E,,0D68 / 0B7F
+gameplay/E-grave-monster/lose-the-game.gif,Gameplay,Lose the game,Reaction after five rounds,8,4000,E,,0D68 / 0B7F
+gameplay/E-grave-monster/twins-heal.gif,Gameplay,Twins heal,Moll and Lora visit,18,9650,E,,0359 / 1DCC / 04B5
+gameplay/E-grave-monster/another-treatment-needed.gif,Gameplay,Another treatment needed,Moll and Lora visit,10,5540,E,,0359 / 1DCC / 04B5
+gameplay/E-grave-monster/toilet.gif,Gameplay,Toilet,The first mess appears,9,2330,E,,04CD / 1FEB
+gameplay/E-grave-monster/clean-up.gif,Gameplay,Clean up,Sweep the screen and celebrate,40,5620,E,,0FE3 / 049F / 0FAC
+evolution/baby-mothra-to-mothra-larva.gif,Evolution,Baby Mothra to Mothra Larva,IDs 1 to 2 · misses 0 · Justice 0,61,6560,,,05B3 / 0D10 / 0574
+evolution/mothra-larva-to-mothra-grub.gif,Evolution,Mothra Larva to Mothra Grub,IDs 2 to 3 · misses 0 · Justice 2,61,6580,,,05B3 / 0D10 / 0574
+evolution/mothra-larva-to-battra-grub.gif,Evolution,Mothra Larva to Battra Grub,IDs 2 to 4 · misses 3 · Justice 2,61,6570,,,05B3 / 0D10 / 0574
+evolution/mothra-grub-to-cocoon.gif,Evolution,Mothra Grub to Cocoon,IDs 3 to 5 · misses 0 · Justice 4,61,6430,,,05B3 / 0D10 / 0574
+evolution/battra-grub-to-cocoon.gif,Evolution,Battra Grub to Cocoon,IDs 4 to 5 · misses 2 · Justice 2,61,6410,,,05B3 / 0D10 / 0574
+evolution/cocoon-to-mothra-leo.gif,Evolution,Cocoon to Mothra Leo,Cocoon opens · saved ID 7,61,6420,,,0FF6 / 0574
+evolution/cocoon-to-fairy.gif,Evolution,Cocoon to Fairy,Cocoon opens · saved ID 8,61,6420,,,0FF6 / 0574
+evolution/cocoon-to-battra.gif,Evolution,Cocoon to Battra,Cocoon opens · saved ID 9,61,6420,,,0FF6 / 0574
+evolution/cocoon-to-mayura.gif,Evolution,Cocoon to Mayura,Cocoon opens · saved ID A,61,6430,,,0FF6 / 0574
+evolution/mothra-leo-to-moll-and-lora.gif,Evolution,Mothra Leo to Moll and Lora,IDs 7 to D · misses 0 · Justice 4 · weight 70 · counter 1,61,6590,,,05B3 / 0D10 / 0574
+evolution/mothra-leo-to-grave-monster.gif,Evolution,Mothra Leo to Grave monster,IDs 7 to E · misses 0 · Justice 4 · weight 70 · counter 4,61,6580,,,05B3 / 0D10 / 0574
+evolution/fairy-to-ghogo.gif,Evolution,Fairy to Ghogo,IDs 8 to B · misses 0 · Justice 4,61,6680,,,05B3 / 0D10 / 0574
+evolution/mayura-to-godzilla.gif,Evolution,Mayura to Godzilla,IDs A to C · misses 0 · Justice 4,61,6600,,,05B3 / 0D10 / 0574
